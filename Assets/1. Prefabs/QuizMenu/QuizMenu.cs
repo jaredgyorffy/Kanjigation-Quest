@@ -9,7 +9,6 @@ public class QuizMenu : MonoBehaviour
     [SerializeField] private UIDocument quizMenu;
     private VisualElement quizMenuRoot;
     private Button submitButton;
-    private Button restartButton;
     private Button hintButton;
     private TextField textField;
     private KanaRomajiTranslator textConverter;
@@ -22,7 +21,7 @@ public class QuizMenu : MonoBehaviour
     private VisualElement MultipleChoice;
     private VisualElement TextAnswer;
     private string[] MultipleChoiceAnswers;
-    [CreateProperty] public string PreviousAnswer => informationText;
+    [CreateProperty] public string InformationText => informationText;
     private string informationText;
 
     [CreateProperty] public string CurrentKanji => currentKanji;
@@ -37,8 +36,6 @@ public class QuizMenu : MonoBehaviour
 
     private bool hintVisible = false;
 
-    private bool useKanaKeyboard = true;
-    private bool confirmAnswer = false;
     private bool useEnglishCharacters = false;
 
     public Action<bool> HintPressed;
@@ -46,7 +43,7 @@ public class QuizMenu : MonoBehaviour
     public bool Initialized { get; private set; }
     private PlayerInventory playerInventory;
 
-    private void Awake()
+    private void Start()
     {
         TryInitialize();
     }
@@ -64,8 +61,6 @@ public class QuizMenu : MonoBehaviour
         QuestionImageElement = quizMenuRoot.MQ<VisualElement>("QuestionImage");
         hintButton = quizMenuRoot.MQ<Button>("Hint");
         hintButton.clicked += ToggleHint;
-
-        restartButton = quizMenuRoot.MQ<Button>("Restart");
 
         textConverter = quizMenu.GetComponent<KanaRomajiTranslator>();
         textConverter.InputChanged += OnInputChanged;
@@ -92,11 +87,13 @@ public class QuizMenu : MonoBehaviour
 
         TextAnswer = quizMenuRoot.MQ<VisualElement>("TextAnswer");
 
-        restartButton.SetEnabled(true);
-        restartButton.visible = false;
-
         SetInformationText("");
         Initialized = true;
+    }
+
+    public void SetUseEnglishCharacters(bool value)
+    {
+        useEnglishCharacters = value;
     }
 
     public void SetMenuType(MenuType type)
@@ -212,7 +209,6 @@ public class QuizMenu : MonoBehaviour
 
     private void OnInputChanged()
     {
-        confirmAnswer = false;
         textField.style.color = Color.black;
     }
 
@@ -242,10 +238,19 @@ public class QuizMenu : MonoBehaviour
                 return;
             }
         }
+        else
+        {
+            if (textField.value.ContainsEnglishCharacters() == true)
+            {
+                SetInformationText("please answer in japanese");
+                textField.style.color = Color.maroon;
+                textField.Focus();
+                return;
+            }
+        }
 
         SubmitButtonPressed?.Invoke(textField.value);
-        textField.value = "";
-        confirmAnswer = false;
+        textField.Focus();
     }
 
     public void SetKanaKeyboard(bool useKanaKeyboard)
@@ -304,6 +309,7 @@ public class QuizMenu : MonoBehaviour
     }
     public void SetTextQuestion(string question)
     {
+        textField.value = "";
         textField.Focus();
         this.question = question;
     }

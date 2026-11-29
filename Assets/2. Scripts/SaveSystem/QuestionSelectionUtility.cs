@@ -23,6 +23,10 @@ public static class QuestionSelectionUtility
     {
         return new QuestionOptions(QuestionSelectionMode.Difficulty, 50, TOLERANCE);
     }
+    public static QuestionOptions FallbackOptions()
+    {
+        return new QuestionOptions(QuestionSelectionMode.UnseenWord, 50, TOLERANCE);
+    }
     public static QuestionOptions GetOptionsByDifficulty(QuestionDifficulty difficulty)
     {
         return difficulty switch
@@ -124,7 +128,13 @@ public static class QuestionSelectionUtility
         if (candidates.Count == 0)
         {
             if (nearestDifference == int.MaxValue)
-                return null;
+            {
+                return SelectWordByOptions(
+                    words,
+                    category,
+                    FallbackOptions()
+                );
+            }
 
             foreach (T word in words)
             {

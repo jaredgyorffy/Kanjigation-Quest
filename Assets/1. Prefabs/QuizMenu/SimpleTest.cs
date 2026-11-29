@@ -5,7 +5,7 @@ using UnityEngine;
 public class SimpleTest : MonoBehaviour, IQuiz
 {
     QuizMenu quizMenu;
-    public event Action<bool, string> AnswerSubmitted;
+    public event Action<bool, bool, string> AnswerSubmitted;
 
     private QuestionType questionType;
     private Question currentQuestion;
@@ -19,6 +19,9 @@ public class SimpleTest : MonoBehaviour, IQuiz
     private bool PracticeMode = false;
     private bool studyNewItems = false;
     private bool useKanaKeyboard;
+    private string previousAnswer;
+
+    private List<Question> incorrectlyAnsweredQuestions = new();
 
     public bool Initialized { get; private set; }
 
@@ -57,7 +60,7 @@ public class SimpleTest : MonoBehaviour, IQuiz
         quizMenu.SetInformationText(text);
     }
 
-    public (bool, string) OnPressSubmit(string answer)
+    public (bool, bool, string) OnPressSubmit(string answer)
     {
         ToggleHint(false);
 
@@ -67,13 +70,15 @@ public class SimpleTest : MonoBehaviour, IQuiz
             {
                 SetInformationText("Correct");
                 confirmAnswer = true;
-                return (true, answer);
+                previousAnswer = answer;
+                return (true, false, answer);
             }
             else
             {
                 SetInformationText("Wrong! Try again?");
                 confirmAnswer = true;
-                return (false, "");
+                previousAnswer = answer;
+                return (false, false, "");
             }
         }
         else
@@ -82,23 +87,31 @@ public class SimpleTest : MonoBehaviour, IQuiz
             if (CheckAnswer(answer))
             {
                 SetInformationText("");
-                AnswerSubmitted?.Invoke(true, answer);
+                AnswerSubmitted?.Invoke(true, true, answer);
                 if (!PracticeMode && !string.IsNullOrEmpty(currentQuestion.GUID))
                 {
-                    QuestionStatisticsManager.RecordAnswer(currentQuestion.GUID, QuestionCategory.Vocab, true);
+                    QuestionStatisticsManager.RecordAnswer(currentQuestion.GUID, currentQuestion.Category, true);
                 }
 
-                return (true, answer);
+                return (true, true, answer);
             }
             else
             {
-                SetInformationText("");
-                AnswerSubmitted?.Invoke(false, "");
-                if (!PracticeMode && !string.IsNullOrEmpty(currentQuestion.GUID))
+                if (PracticeMode && previousAnswer != answer)
                 {
-                    QuestionStatisticsManager.RecordAnswer(currentQuestion.GUID, QuestionCategory.Vocab, false);
+                    SetInformationText("Still Wrong! Submit the same answer twice when you are done guessing");
+                    confirmAnswer = true;
+                    previousAnswer = answer;
+                    return (false, false, "");
                 }
-                return (false, GetAnswer());
+                SetInformationText("");
+                AnswerSubmitted?.Invoke(false, true, "");
+                if (!PracticeMode && !studyNewItems && !string.IsNullOrEmpty(currentQuestion.GUID))
+                {
+                    QuestionStatisticsManager.RecordAnswer(currentQuestion.GUID, currentQuestion.Category, false);
+                }
+                incorrectlyAnsweredQuestions.Add(currentQuestion);
+                return (false, true, GetAnswer());
             }
         }
     }
@@ -124,6 +137,15 @@ public class SimpleTest : MonoBehaviour, IQuiz
         if (question.Category != QuestionCategory.KoSoADo)
         {
             SetKana(question.Word);
+        }
+
+        if (question.Category == QuestionCategory.Vocab)
+        {
+            quizMenu.SetUseEnglishCharacters(true);
+        }
+        else
+        {
+            quizMenu.SetUseEnglishCharacters(false);
         }
 
         if (question.Category == QuestionCategory.Reading)

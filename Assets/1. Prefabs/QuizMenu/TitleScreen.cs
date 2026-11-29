@@ -6,6 +6,11 @@ public class TitleScreen : MonoBehaviour
     private UIDocument titleScreen;
     private VisualElement root;
     private VisualElement tapToContinue;
+    private void Awake()
+    {
+        PlayerInventory playerInventory = new PlayerInventory();
+        playerInventory.Initialize();
+    }
     private void Start()
     {
         titleScreen = GetComponent<UIDocument>();

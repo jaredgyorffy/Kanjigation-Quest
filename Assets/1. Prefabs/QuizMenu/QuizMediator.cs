@@ -7,7 +7,7 @@ public class QuizMediator : MonoBehaviour
     public IQuiz CurrentQuiz {get; private set;}
     [SerializeField] SimpleTest defaultQuiz;
     private IQuiz vocabQuiz;
-    public Action<bool, string> AnswerSubmitted;
+    public Action<bool, bool, string> AnswerSubmitted;
     void Start()
     {
         quizMenu.TryInitialize();
@@ -41,8 +41,8 @@ public class QuizMediator : MonoBehaviour
 
     private void OnSubmitButtonPressed(string answer)
     {
-        (bool, string) verdict = CurrentQuiz.OnPressSubmit(answer);
-        AnswerSubmitted?.Invoke(verdict.Item1, verdict.Item2);
+        (bool, bool, string) verdict = CurrentQuiz.OnPressSubmit(answer);
+        AnswerSubmitted?.Invoke(verdict.Item1, verdict.Item2, verdict.Item3);
     }
 
     private void OnHintPressed(bool hintVisible)

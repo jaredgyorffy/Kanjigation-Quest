@@ -137,10 +137,30 @@ public static class QuestionStatisticsManager
             Load();
     }
 
+    public static void DebugSaveSystem()
+    {
+        Debug.Log($"Platform: {Application.platform}");
+        Debug.Log($"Save directory: {Application.persistentDataPath}");
+        Debug.Log($"Save file: {SavePath}");
+        Debug.Log($"File exists: {File.Exists(SavePath)}");
+
+        if (File.Exists(SavePath))
+        {
+            try
+            {
+                Debug.Log($"Saved JSON:\n{File.ReadAllText(SavePath)}");
+            }
+            catch (Exception e)
+            {
+                Debug.LogError($"Cannot read save file: {e}");
+            }
+        }
+    }
+
     public static QuestionStatistics Get(string questionId)
     {
         if (string.IsNullOrEmpty(questionId))
-            throw new ArgumentException("Invalid question ID.");
+            return null;
 
         EnsureLoaded();
 

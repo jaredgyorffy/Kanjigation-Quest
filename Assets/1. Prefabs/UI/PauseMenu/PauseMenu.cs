@@ -29,6 +29,8 @@ public class PauseMenu : MonoBehaviour
     Slider volumeSliderSFX;
     Slider volumeSliderEnvironment;*/
 
+    [SerializeField] private MainMenu mainMenu;
+
 
     private void Awake()
     {
@@ -118,8 +120,9 @@ public class PauseMenu : MonoBehaviour
 
     private void ExitToStartScreen()
     {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        mainMenu.Restart();
         UnpauseTime();
+        HideUI();
     }
 
     private void ExitGame()
@@ -147,11 +150,13 @@ public class PauseMenu : MonoBehaviour
     private void PauseTime()
     {
         Time.timeScale = 0;
+        isGamePaused = true;
     }
 
     private void UnpauseTime()
     {
         Time.timeScale = 1;
+        isGamePaused = false;
     }
 
     public bool GetIsGamePaused()
@@ -171,14 +176,11 @@ public class PauseMenu : MonoBehaviour
 
         resumeButton = pauseMenuElement.MQ<Button>("Resume");
         resumeButton.clicked += OnResumeButtonClicked;
-
-        settingsButton = pauseMenuElement.MQ<Button>("Settings");
-        settingsButton.clicked += OnSettingsButtonClicked;
         
-        exitButton = pauseMenuElement.MQ<Button>("Exit", "Button");
+        exitButton = pauseMenuElement.MQ<Button>("Exit");
         exitButton.clicked += OnExitButtonClicked;
 
-        quitButton = pauseMenuElement.MQ<Button>("Quit", "Button");
+        quitButton = pauseMenuElement.MQ<Button>("Quit");
         quitButton.clicked += OnQuitButtonClicked;
     }
 

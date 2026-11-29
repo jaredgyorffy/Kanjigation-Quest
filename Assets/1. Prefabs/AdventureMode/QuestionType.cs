@@ -20,12 +20,6 @@ public enum QuestionCategory
     Polite = 100,
     Standard = 101,
 
-
-    Past = 200,
-    Negative = 201,
-    Te = 203,
-
-
     Vocab = 300,
     Expression = 301,
 

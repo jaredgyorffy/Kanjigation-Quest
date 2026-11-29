@@ -318,6 +318,7 @@ public class AdventureMode : MonoBehaviour
             quizMediator.CurrentQuiz.SetQuestionType(GetRandomQuestionType(config.questionTypes));
         }
 
+        SetDialogueBoxText("");
         quizMediator.CurrentQuiz.PrepareNextQuestion(GetQuestionDifficulty());
         SetTestVisible(true);
     }
@@ -569,8 +570,12 @@ public class AdventureMode : MonoBehaviour
         restartAction.Invoke();
     }
 
-    private void ResolveBattle(bool answerCorrect, string answer)
+    private void ResolveBattle(bool answerCorrect, bool shouldContinue, string answer)
     {
+        if (!shouldContinue)
+        {
+            return;
+        }
         uiMonsterSprite.Focus();
         SetTestVisible(false);
         if (answerCorrect)

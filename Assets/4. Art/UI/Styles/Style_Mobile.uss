@@ -1,6 +1,15 @@
 VisualElement {
 }
 
+.Hidden {
+    opacity: 0;
+    display: none;
+}
+
+.Visible {
+    opacity: 1;
+}
+
 .Pressed {
     color: rgb(255, 255, 255);
     transition-duration: 0.25s;
@@ -31,6 +40,51 @@ VisualElement {
 .ToggleList {
 }
 
+.DialogueBox {
+    flex-grow: 0;
+    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/RoyalBlueUISheet.png?fileID=1442199244&guid=9b8bd7c2f9638764ab2226431eae409c&type=3#Box_Filled");
+    -unity-slice-scale: 2px;
+    -unity-slice-left: 6;
+    height: auto;
+    margin-top: 0%;
+    margin-right: 0%;
+    margin-bottom: 0%;
+    margin-left: 0%;
+    padding-top: 5%;
+    padding-right: 5%;
+    padding-bottom: 5%;
+    padding-left: 5%;
+    width: 100%;
+    flex-shrink: 1;
+    -unity-slice-type: sliced;
+    -unity-slice-top: 6;
+    -unity-slice-right: 6;
+    -unity-slice-bottom: 6;
+}
+
+.BigButton {
+    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/RoyalBlueUISheet.png?fileID=-1920948203&guid=9b8bd7c2f9638764ab2226431eae409c&type=3#RoyalBlueUISheet_21");
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    -unity-slice-left: 8;
+    -unity-slice-top: 8;
+    -unity-slice-right: 8;
+    -unity-slice-bottom: 8;
+    -unity-slice-scale: 2px;
+    color: rgb(255, 255, 255);
+    -unity-font-definition: url("project://database/Assets/4.%20Art/Fonts/DotGothic16-Regular.ttf?fileID=12800000&guid=b453dfa22041ecd42bd87cff4ce4aa64&type=3#DotGothic16-Regular");
+    -unity-text-generator: advanced;
+    -unity-text-auto-size: best-fit 10px 25px;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
+    background-color: rgba(0, 0, 0, 0);
+}
+
 .unity-progress-bar__progress {
     background-color: rgb(255, 0, 0);
     transition-duration: 1s;
@@ -39,14 +93,6 @@ VisualElement {
     -unity-slice-right: 0;
     -unity-slice-bottom: 0;
     -unity-slice-type: sliced;
-}
-
-.Hidden {
-    opacity: 0;
-}
-
-.Visible {
-    opacity: 1;
 }
 
 .DungeonText {
@@ -82,5 +128,66 @@ VisualElement {
     -unity-font-definition: url("project://database/Assets/4.%20Art/Fonts/EnkaDotGothic24.ttf?fileID=12800000&guid=3f1f45f3d7e637345b21c4ce748e2d38&type=3#EnkaDotGothic24");
 }
 
+.unity-text-field {
+}
+
+.unity-base-field__input {
+    color: rgb(0, 0, 0);
+}
+
 .unity-progress-bar {
+}
+
+.unity-progress-bar__progress {
+    background-color: rgb(255, 0, 0);
+    transition-duration: 1s;
+}
+
+.white {
+    color: rgb(255, 255, 255);
+}
+
+.QuestionBox {
+    flex-grow: 0;
+    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/RoyalBlueUISheet.png?fileID=1442199244&guid=9b8bd7c2f9638764ab2226431eae409c&type=3#Box_Filled");
+    -unity-slice-scale: 2px;
+    -unity-slice-left: 60;
+    height: auto;
+    margin-top: 0%;
+    margin-right: 0%;
+    margin-bottom: 0%;
+    margin-left: 0%;
+    padding-top: 5%;
+    padding-right: 5%;
+    padding-bottom: 5%;
+    padding-left: 5%;
+    width: 100%;
+    flex-shrink: 1;
+    -unity-slice-type: sliced;
+    -unity-slice-top: 60;
+    -unity-slice-right: 60;
+    -unity-slice-bottom: 60;
+}
+
+.FullScreenButton {
+    width: 34%;
+    height: 100%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: flex-start;
+    transition-duration: 0.5s;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    padding-top: 33.33333%;
+    padding-right: 0;
+    padding-bottom: 25%;
+    padding-left: 0;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    -unity-text-generator: advanced;
+    -unity-text-auto-size: best-fit 10px 100px;
+    white-space: pre-wrap;
+    -unity-text-align: middle-center;
 }
