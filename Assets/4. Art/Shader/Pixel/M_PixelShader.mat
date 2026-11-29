@@ -162,7 +162,7 @@ Material:
     - _StencilWriteMask: 255
     - _Surface: 0
     - _Tiling: 1
-    - _Tiling_1: 10
+    - _Tiling_1: 5
     - _UIMaskSoftnessX: 1
     - _UIMaskSoftnessY: 1
     - _UseTexture: 0

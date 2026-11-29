@@ -1,6 +1,27 @@
 :root {
 }
 
+.unity-foldout {
+    color: rgb(255, 255, 255);
+}
+
+.unity-foldout--depth-0 {
+    color: rgb(255, 255, 255);
+    -unity-font-style: normal;
+}
+
 .unity-base-field__input {
     -unity-text-align: upper-center;
+    flex-grow: 1;
+    flex-shrink: 0;
+    aspect-ratio: auto;
+}
+
+.unity-foldout__checkmark {
+    -unity-background-image-tint-color: rgb(189, 189, 189);
+    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/BlackWhiteUISheet.png?fileID=-1938882611&guid=521c2714e2143f743aa3c488f5e0232f&type=3#BlackWhiteUISheet_25");
+    background-size: 75% 75%;
+}
+
+.unity-base-text-field__label {
 }

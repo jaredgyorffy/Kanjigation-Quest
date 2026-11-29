@@ -91,7 +91,7 @@ public class MainMenu : MonoBehaviour
             subjectToggles.Add(sourceToggle);
             content.Add(toggleBox);
             Foldout section = new Foldout();
-            section.AddToClassList("SubToggle");
+            section.AddToClassList("Foldout");
             section.value = false;
             content.Add(section);
             section.name = globalVariables.WordLists[i].SourceName;
@@ -204,8 +204,6 @@ public class MainMenu : MonoBehaviour
             }
         }
 
-
-
         config.PracticeMode = optionsToggles[0].value;
         config.StudyNewItems = optionsToggles[1].value;
         config.UseKanaKeyboard = optionsToggles[2].value;
@@ -226,9 +224,10 @@ public class MainMenu : MonoBehaviour
         PlayerPrefs.SetInt("StartingHealth", StartingHealth.value);
 
         PlayerPrefs.SetInt("PracticeMode", optionsToggles[0].value ? 1 : 0);
-        PlayerPrefs.SetInt("AutoKeyboard", optionsToggles[1].value ? 1 : 0);
-        PlayerPrefs.SetInt("DebugEnemyHealth", optionsToggles[2].value ? 1 : 0);
-        PlayerPrefs.SetInt("togglePrefab", optionsToggles[3].value ? 1 : 0);
+        PlayerPrefs.SetInt("PlacementTest", optionsToggles[1].value ? 1 : 0);
+        PlayerPrefs.SetInt("AutoKeyboard", optionsToggles[2].value ? 1 : 0);
+        PlayerPrefs.SetInt("DebugEnemyHealth", optionsToggles[3].value ? 1 : 0);
+        PlayerPrefs.SetInt("EndlessMode", optionsToggles[3].value ? 1 : 0);
     }
 
     public void Restart()

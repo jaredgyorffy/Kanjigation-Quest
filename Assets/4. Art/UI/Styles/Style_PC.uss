@@ -108,6 +108,4 @@ VisualElement {
     white-space: pre-wrap;
 }
 
-.SubToggle {
-    background-color: rgb(191, 191, 191);
-}
+

@@ -45,18 +45,6 @@
     height: 100px;
 }
 
-.FadeOut {
-    transition-duration: 0.25s;
-    opacity: 0;
-    transition-property: opacity;
-}
-
-.FadeIn {
-    transition-duration: 0.25s;
-    opacity: 1;
-    transition-property: opacity;
-}
-
 .BounceStart {
     transition-property: scale;
     transition-duration: 0.25s;
@@ -186,16 +174,4 @@
     margin-left: 2.5%;
 }
 
-.SlowFadeIn {
-    transition-delay: 0s;
-    transition-property: opacity;
-    transition-duration: 1s;
-    opacity: 1;
-}
 
-.SlowFadeOut {
-    transition-delay: 0s;
-    transition-property: opacity;
-    transition-duration: 1s;
-    opacity: 0;
-}

@@ -1,31 +1,18 @@
 VisualElement {
 }
 
-.Hidden {
-    opacity: 0;
-    display: none;
-}
-
-.Visible {
-    opacity: 1;
-}
-
-.Pressed {
-    color: rgb(255, 255, 255);
-    transition-duration: 0.25s;
-    -unity-background-image-tint-color: rgb(127, 127, 127);
-}
-
 .Button {
     font-size: 14%;
 }
 
 .Title {
-    font-size: 124%;
+    font-size: 188%;
     align-self: center;
     -unity-font-style: bold;
     align-items: center;
     -unity-font-definition: url("project://database/Assets/4.%20Art/Fonts/DotGothic16-Regular.ttf?fileID=12800000&guid=b453dfa22041ecd42bd87cff4ce4aa64&type=3#DotGothic16-Regular");
+    -unity-text-generator: advanced;
+    -unity-text-auto-size: best-fit 20px 30px;
 }
 
 .Paragraph {
@@ -42,7 +29,7 @@ VisualElement {
 
 .DialogueBox {
     flex-grow: 0;
-    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/RoyalBlueUISheet.png?fileID=1442199244&guid=9b8bd7c2f9638764ab2226431eae409c&type=3#Box_Filled");
+    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/YellowSheet.png?fileID=-1926428315&guid=11afec88915b7fc4686138c34cd887c4&type=3#YellowSheet_1");
     -unity-slice-scale: 2px;
     -unity-slice-left: 6;
     height: auto;
@@ -63,13 +50,12 @@ VisualElement {
 }
 
 .BigButton {
-    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/RoyalBlueUISheet.png?fileID=-1920948203&guid=9b8bd7c2f9638764ab2226431eae409c&type=3#RoyalBlueUISheet_21");
-    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/BlackWhiteUISheet.png?fileID=-1378027541&guid=521c2714e2143f743aa3c488f5e0232f&type=3#BlackWhiteUISheet_31");
     -unity-slice-left: 8;
     -unity-slice-top: 8;
     -unity-slice-right: 8;
     -unity-slice-bottom: 8;
-    -unity-slice-scale: 2px;
+    -unity-slice-scale: 1.5px;
     color: rgb(255, 255, 255);
     -unity-font-definition: url("project://database/Assets/4.%20Art/Fonts/DotGothic16-Regular.ttf?fileID=12800000&guid=b453dfa22041ecd42bd87cff4ce4aa64&type=3#DotGothic16-Regular");
     -unity-text-generator: advanced;
@@ -83,6 +69,27 @@ VisualElement {
     border-top-color: rgba(0, 0, 0, 0);
     border-bottom-color: rgba(0, 0, 0, 0);
     background-color: rgba(0, 0, 0, 0);
+    transition-timing-function: ease-out-back;
+    margin-top: 2.5%;
+    margin-right: 2.5%;
+    margin-bottom: 2.5%;
+    margin-left: 2.5%;
+    transition-duration: 0.1s;
+    padding-top: 2%;
+    padding-right: 3%;
+    padding-bottom: 3%;
+    padding-left: 3%;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+    -unity-font-style: bold;
+    -unity-background-image-tint-color: rgb(255, 214, 132);
+}
+
+.Pressed {
+    color: rgb(0, 0, 0);
+    transition-duration: 0.1s;
+    transition-timing-function: ease-out-back;
+    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/BlackWhiteUISheet.png?fileID=-215924339&guid=521c2714e2143f743aa3c488f5e0232f&type=3#BlackWhiteUISheet_32");
 }
 
 .unity-progress-bar__progress {
@@ -143,14 +150,14 @@ VisualElement {
     transition-duration: 1s;
 }
 
-.white {
+.WhiteText {
     color: rgb(255, 255, 255);
 }
 
 .QuestionBox {
     flex-grow: 0;
     background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/RoyalBlueUISheet.png?fileID=1442199244&guid=9b8bd7c2f9638764ab2226431eae409c&type=3#Box_Filled");
-    -unity-slice-scale: 2px;
+    -unity-slice-scale: 1.5px;
     -unity-slice-left: 60;
     height: auto;
     margin-top: 0%;
@@ -191,3 +198,57 @@ VisualElement {
     white-space: pre-wrap;
     -unity-text-align: middle-center;
 }
+
+.Foldout {
+    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/White.png?fileID=1609804711&guid=061ff019e62a03841ae9eac20c5dc38e&type=3#White_2");
+    -unity-background-scale-mode: scale-and-crop;
+    -unity-background-image-tint-color: rgb(128, 107, 66);
+    color: rgb(255, 255, 255);
+    -unity-font-style: normal;
+    flex-grow: 1;
+    flex-shrink: 0;
+    width: 100%;
+    align-self: center;
+    transition-duration: 0.5s;
+}
+
+.FadeOut {
+    transition-duration: 0.25s;
+    opacity: 0;
+    transition-property: opacity;
+}
+
+.FadeIn {
+    transition-duration: 0.25s;
+    opacity: 1;
+    transition-property: opacity;
+}
+
+.Visible {
+    opacity: 1;
+}
+
+.Hidden {
+    opacity: 0;
+    display: none;
+}
+
+.SlowFadeIn {
+    transition-delay: 0s;
+    transition-property: opacity;
+    transition-duration: 1s;
+    opacity: 1;
+}
+
+.SlowFadeOut {
+    transition-delay: 0s;
+    transition-property: opacity;
+    transition-duration: 1s;
+    opacity: 0;
+}
+
+.Toggle {
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+

@@ -1,0 +1,29 @@
+.unity-toggle__input {
+    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/BlackWhiteUISheet.png?fileID=1153885782&guid=521c2714e2143f743aa3c488f5e0232f&type=3#BlackWhiteUISheet_34");
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
+    color: rgba(27, 27, 27, 0);
+}
+
+.Toggle:checked > .unity-toggle__input > .unity-toggle__checkmark {
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-image: url("project://database/Packages/com.unity.render-pipelines.core/Runtime/Debugging/Prefabs/Textures/UICheckMark.png?fileID=2800000&guid=b346b2a2df1d290438be3287b6419408&type=3#UICheckMark");
+}
+
+.Toggle > .unity-toggle__input > .unity-toggle__checkmark {
+    background-image: none;
+}
+
+.Toggle #unity-checkmark {
+    background-color: transparent;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
