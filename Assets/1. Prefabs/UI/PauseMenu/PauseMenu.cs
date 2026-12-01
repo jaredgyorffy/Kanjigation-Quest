@@ -180,8 +180,8 @@ public class PauseMenu : MonoBehaviour
         exitButton = pauseMenuElement.MQ<Button>("Exit");
         exitButton.clicked += OnExitButtonClicked;
 
-        quitButton = pauseMenuElement.MQ<Button>("Quit");
-        quitButton.clicked += OnQuitButtonClicked;
+        //quitButton = pauseMenuElement.MQ<Button>("Quit");
+        //quitButton.clicked += OnQuitButtonClicked;
     }
 
     /*private void BindSettingsMenuEvents()
@@ -249,8 +249,8 @@ public class PauseMenu : MonoBehaviour
     private void OnDisable()
     {
         resumeButton.clicked -= OnResumeButtonClicked;
-        settingsButton.clicked -= OnSettingsButtonClicked;
+        //settingsButton.clicked -= OnSettingsButtonClicked;
         exitButton.clicked -= OnExitButtonClicked;
-        quitButton.clicked -= OnQuitButtonClicked;
+        //quitButton.clicked -= OnQuitButtonClicked;
     }
 }

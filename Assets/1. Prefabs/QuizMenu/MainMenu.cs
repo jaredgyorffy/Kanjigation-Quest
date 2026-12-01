@@ -75,6 +75,30 @@ public class MainMenu : MonoBehaviour
     {
         QuizConfiguration config = new QuizConfiguration();
 
+        InitializeToggles();
+
+        int adventureLength = PlayerPrefs.GetInt("AdventureLength", 4);
+        AdventureLength.value = adventureLength;
+        config.AdventureLength = adventureLength;
+        int startingHealth = PlayerPrefs.GetInt("StartingHealth", 6);
+        StartingHealth.value = startingHealth;
+
+
+        VisualElement option = root.MQ<VisualElement>("Options");
+
+        CreateOption("PracticeMode", "Practice Mode", option);
+
+        CreateOption("PlacementTest", "Study New Items", option);
+
+        CreateOption("AutoKeyboard", "Use Kana Keyboard", option);
+
+        CreateOption("DebugEnemyHealth", "Debug Enemy Health", option);
+
+        CreateOption("EndlessMode", "Endless Mode", option);
+    }
+
+    private void InitializeToggles()
+    {
         VisualElement content = root.MQ<VisualElement>("Content");
         for (int i = 0; i < globalVariables.WordLists.Count; i++)
         {
@@ -96,11 +120,12 @@ public class MainMenu : MonoBehaviour
             content.Add(section);
             section.name = globalVariables.WordLists[i].SourceName;
 
-            foreach (QuestionType quesiton in globalVariables.WordLists[i].QuestionTypes)
+            for(int j = 0; j < globalVariables.WordLists[i].QuestionTypes.Count; j++)
             {
                 var subject = togglePrefab.Instantiate();
-                string title = quesiton.Title;
-                List<IWord> questions = QuestionUnlockManager.GetRelevantWordsFromList(globalVariables.WordLists[i].VocabData, quesiton.Category);
+                string title = globalVariables.WordLists[i].QuestionTypes[j].Title;
+                List<IWord> questions = QuestionUnlockManager.GetRelevantWordsFromList(globalVariables.WordLists[i].VocabData, globalVariables.WordLists[i].QuestionTypes[j].Category);
+
                 if (questions != null && questions.Count > 0)
                 {
                     int questionCount = questions.Count;
@@ -108,32 +133,39 @@ public class MainMenu : MonoBehaviour
                     string completion = $" ({amountUnlocked} / {questionCount})";
                     title += completion;
                 }
-                subject.MQ<Label>().text = title;
+                Label label = subject.MQ<Label>();
+                label.text = title;
+                label.name = globalVariables.WordLists[i] + globalVariables.WordLists[i].QuestionTypes[j].Title;
                 var toggle = subject.MQ<Toggle>();
-                toggle.value = quesiton.EnabledByDefault;
+                toggle.value = globalVariables.WordLists[i].QuestionTypes[j].EnabledByDefault;
                 subjectToggles.Add(toggle);
                 section.Add(subject);
             }
         }
+    }
 
-        int adventureLength = PlayerPrefs.GetInt("AdventureLength", 4);
-        AdventureLength.value = adventureLength;
-        config.AdventureLength = adventureLength;
-        int startingHealth = PlayerPrefs.GetInt("StartingHealth", 6);
-        StartingHealth.value = startingHealth;
+    private void UpdateStats()
+    {
+        QuestionStatisticsManager.Load();
+        for (int i = 0; i < globalVariables.WordLists.Count; i++)
+        {
+            for (int j = 0; j < globalVariables.WordLists[i].QuestionTypes.Count; j++)
+            {
+                string title = globalVariables.WordLists[i].QuestionTypes[j].Title;
+                List<IWord> questions = QuestionUnlockManager.GetRelevantWordsFromList(globalVariables.WordLists[i].VocabData, globalVariables.WordLists[i].QuestionTypes[j].Category);
 
-
-        VisualElement option = root.MQ<VisualElement>("Options");
-
-        CreateOption("PracticeMode", "Practice Mode", option);
-
-        CreateOption("PlacementTest", "Study New Items", option);
-
-        CreateOption("AutoKeyboard", "Use Kana Keyboard", option);
-
-        CreateOption("DebugEnemyHealth", "Debug Enemy Health", option);
-
-        CreateOption("EndlessMode", "Endless Mode", option);
+                if (questions != null && questions.Count > 0)
+                {
+                    int questionCount = questions.Count;
+                    int amountUnlocked = QuestionUnlockManager.GetAmountUnlocked(questions);
+                    string completion = $" ({amountUnlocked} / {questionCount})";
+                    title += completion;
+                }
+                VisualElement content = root.MQ<VisualElement>("Content");
+                Label label = content.MQ<Label>(globalVariables.WordLists[i] + globalVariables.WordLists[i].QuestionTypes[j].Title);
+                label.text = title;
+            }
+        }
     }
 
     private void CreateOption(string playerPrefsID, string optionName, VisualElement optionsRoot)
@@ -232,6 +264,7 @@ public class MainMenu : MonoBehaviour
 
     public void Restart()
     {
+        UpdateStats();
         root.visible = true;
     }
 }

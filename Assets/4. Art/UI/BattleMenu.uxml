@@ -1,5 +1,5 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
-    <Style src="project://database/Assets/4.%20Art/UI/Styles/Style_Mobile.uss?fileID=7433441132597879392&amp;guid=805c508d13f039945a26e84fa781adcf&amp;type=3"/>
+    <Style src="project://database/Assets/4.%20Art/UI/Styles/Style_Mobile.uss?fileID=7433441132597879392&amp;guid=805c508d13f039945a26e84fa781adcf&amp;type=3#Style_Mobile"/>
     <Style src="project://database/Assets/4.%20Art/UI/Styles/Style_PC.uss?fileID=7433441132597879392&amp;guid=2a25d9aa4030f1f42a59a0d75a5e1857&amp;type=3#Style_PC"/>
     <ui:VisualElement name="MonsterSceneLayer" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0;">
         <ui:VisualElement name="EnemyAnchor" style="left: 50%; top: 14%; width: 65%; height: 38%; align-items: center; justify-content: center; position: absolute; right: auto; bottom: auto; flex-shrink: 0;">
@@ -23,7 +23,7 @@
         <ui:VisualElement name="EnemySpriteSpacer" style="flex-grow: 0; position: relative; width: 100%; height: 35%; align-items: center; justify-content: center; align-self: flex-start; align-content: flex-start;"/>
         <ui:VisualElement name="DialogueBox" class="DialogueBox" style="flex-grow: 0; height: 25%; justify-content: space-around; align-items: auto; align-self: center; align-content: auto; margin-top: 0%; margin-right: 0%; margin-bottom: 0%; margin-left: 0%; padding-top: 0%; padding-right: 0%; padding-bottom: 0%; padding-left: 0%; width: 100%; transition-duration: 0.5s; -unity-slice-scale: 2px;">
             <ui:VisualElement style="width: 96%; height: 85%; align-self: center; top: 0%; justify-content: center; align-items: center;">
-                <ui:Label text="Incorrect.The Answer was うえでした" name="BattleText" class="Title" style="flex-grow: 1; flex-shrink: 0; white-space: pre-wrap; margin-top: 0%; margin-right: 0%; margin-bottom: 0%; margin-left: 0%; -unity-font-style: normal; color: rgb(255, 255, 255); font-size: 33%; -unity-text-generator: advanced; -unity-text-auto-size: best-fit 5px 100px; overflow: visible; padding-top: 3%; padding-right: 3%; padding-bottom: 3%; padding-left: 3%; -unity-text-align: upper-center; width: 100%;">
+                <ui:Label text="Incorrect.The Answer was うえでした" name="BattleText" class="Title" style="flex-grow: 1; flex-shrink: 0; white-space: pre-wrap; margin-top: 0%; margin-right: 0%; margin-bottom: 0%; margin-left: 0%; -unity-font-style: normal; color: rgb(255, 255, 255); font-size: 33%; -unity-text-generator: advanced; -unity-text-auto-size: best-fit 5px 100px; overflow: visible; padding-top: 3%; padding-right: 3%; padding-bottom: 3%; padding-left: 3%; -unity-text-align: middle-center; width: 100%;">
                     <Bindings>
                         <ui:DataBinding property="text" data-source-path="BattleText" binding-mode="ToTarget"/>
                     </Bindings>
@@ -31,7 +31,7 @@
             </ui:VisualElement>
         </ui:VisualElement>
         <ui:VisualElement name="Player" style="flex-grow: 0; align-self: center; align-content: flex-end; align-items: stretch; flex-direction: column; justify-content: flex-end; position: relative; margin-top: 5%; margin-right: 5%; margin-bottom: 5%; margin-left: 5%; width: 100%;">
-            <ui:Label text="Player HP" name="PlayerHPTitle" class="Title" style="align-self: flex-start; flex-shrink: 1; height: auto; width: auto; flex-grow: 0; -unity-text-align: upper-left; -unity-text-generator: advanced; -unity-text-auto-size: best-fit 10px 75px; padding-top: 2%; padding-right: 2%; padding-bottom: 2%; padding-left: 2%; margin-top: 0%; margin-right: 0%; margin-bottom: 0%; margin-left: 0%;"/>
+            <ui:Label text="Player HP" name="PlayerHPTitle" class="Title WhiteText" style="align-self: flex-start; flex-shrink: 1; height: auto; width: auto; flex-grow: 0; -unity-text-align: upper-left; -unity-text-generator: advanced; -unity-text-auto-size: best-fit 10px 75px; padding-top: 2%; padding-right: 2%; padding-bottom: 2%; padding-left: 2%; margin-top: 0%; margin-right: 0%; margin-bottom: 0%; margin-left: 0%;"/>
             <ui:ProgressBar value="75" title="" name="PlayerHP" style="flex-direction: column-reverse; align-self: auto; flex-grow: 1; width: 100%; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; height: 5%;">
                 <Bindings>
                     <ui:DataBinding property="value" data-source-path="PlayerCurrentHP" binding-mode="ToTarget" update-trigger="OnSourceChanged"/>
