@@ -163,6 +163,10 @@ public class MainMenu : MonoBehaviour
                 }
                 VisualElement content = root.MQ<VisualElement>("Content");
                 Label label = content.MQ<Label>(globalVariables.WordLists[i] + globalVariables.WordLists[i].QuestionTypes[j].Title);
+                if (label.text != title)
+                {
+                    title += " (Updated!)";
+                }
                 label.text = title;
             }
         }
