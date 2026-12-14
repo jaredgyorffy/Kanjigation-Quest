@@ -40,6 +40,7 @@ public static class QuizUtility
         {
             foreach (string answer in question.Answers)
             {
+                userAnswer = userAnswer.Trim();
                 double score = Fuzzy.Ratio(userAnswer, answer);
                 if (score > 0.85)
                 {
@@ -66,9 +67,45 @@ public static class QuizUtility
         }
     }
 
-    public static string GetAnswer(List<string> correctAnswers)
+    public static string GetAnswer(List<string> correctAnswers, int extraAnswers = 2)
     {
-            return correctAnswers[0];
+        string answerPhrase = "";
+        List<string> answersCopy = new List<string>(correctAnswers);
+        answerPhrase += answersCopy[0];
+        answersCopy.Remove(answersCopy[0]);
+
+        if (answersCopy.Count < extraAnswers)
+        {
+            extraAnswers = answersCopy.Count;
+        }
+
+        if (answersCopy.Count == 0)
+        {
+            return answerPhrase;
+        }
+
+        answerPhrase += ". Also: ";
+        for (int i = 0; i < extraAnswers; i++)
+        {
+            int randomIndex = UnityEngine.Random.Range(0, answersCopy.Count);
+
+            if (extraAnswers == 1 && i < extraAnswers)
+            {
+                answerPhrase += answersCopy[randomIndex];
+                return answerPhrase;
+            }
+
+            if (i < extraAnswers - 1)
+            {
+                answerPhrase += answersCopy[randomIndex] + ", ";
+            }
+            else
+            {
+                answerPhrase += "and " + answersCopy[randomIndex];
+            }
+            answersCopy.Remove(answersCopy[randomIndex]);
+        }
+        return answerPhrase;
     }
 
     public static (Question, Texture) GetKoSOADoQuestion(WordLists wordlist)

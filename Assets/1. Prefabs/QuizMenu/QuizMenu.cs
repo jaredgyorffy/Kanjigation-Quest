@@ -102,15 +102,19 @@ public class QuizMenu : MonoBehaviour
         {
         case MenuType.TextAnswer:
             MultipleChoice.RemoveFromClassList("Visible");
-            MultipleChoice.AddToClassList("Hidden");
-            TextAnswer.RemoveFromClassList("Hidden");
+            MultipleChoice.AddToClassList("Disabled");
+            TextAnswer.RemoveFromClassList("Disabled");
             TextAnswer.AddToClassList("Visible");
+            submitButton.AddToClassList("Visible");
+            submitButton.RemoveFromClassList("Disabled");
             break;
         case MenuType.MultipleChoice:
             TextAnswer.RemoveFromClassList("Visible");
-            TextAnswer.AddToClassList("Hidden");
-            MultipleChoice.RemoveFromClassList("Hidden");
+            TextAnswer.AddToClassList("Disabled");
+            MultipleChoice.RemoveFromClassList("Disabled");
             MultipleChoice.AddToClassList("Visible");
+            submitButton.RemoveFromClassList("Visible");
+            submitButton.AddToClassList("Disabled");
             break;
         default:
             break;
@@ -129,6 +133,7 @@ public class QuizMenu : MonoBehaviour
             arrayCopy.RemoveAt(random);
             answers[i] = answer;
         }
+
         answers[3] = correctAnswer;
         answers.Shuffle();
         MultipleChoiceAnswers = answers;

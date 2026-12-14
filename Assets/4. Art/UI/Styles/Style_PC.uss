@@ -38,7 +38,7 @@ VisualElement {
 
 .Hidden {
     opacity: 0;
-    display: none;
+    visibility: hidden;
 }
 
 .Visible {
@@ -107,5 +107,3 @@ VisualElement {
     transition-duration: 0.5s;
     white-space: pre-wrap;
 }
-
-

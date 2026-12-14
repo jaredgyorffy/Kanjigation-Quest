@@ -1,5 +1,5 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
-    <Style src="project://database/Assets/4.%20Art/UI/Styles/Style_Mobile.uss?fileID=7433441132597879392&amp;guid=805c508d13f039945a26e84fa781adcf&amp;type=3"/>
+    <Style src="project://database/Assets/4.%20Art/UI/Styles/Style_Mobile.uss?fileID=7433441132597879392&amp;guid=805c508d13f039945a26e84fa781adcf&amp;type=3#Style_Mobile"/>
     <ui:VisualElement name="Panel" style="flex-grow: 0; margin-left: 0%; margin-top: 0%; margin-right: 0%; margin-bottom: 0%; background-color: rgba(202, 202, 202, 0.27); flex-shrink: 1; padding-top: 5%; padding-right: 5%; padding-bottom: 5%; padding-left: 5%; width: 100%; height: 100%; justify-content: flex-start;">
         <ui:VisualElement name="Question" class="QuestionBox" style="justify-content: flex-end; background-image: url(&quot;project://database/Assets/4.%20Art/Textures/UI/Ornate/YellowSheet.png?fileID=-856019784&amp;guid=11afec88915b7fc4686138c34cd887c4&amp;type=3#YellowSheet_0&quot;);">
             <ui:VisualElement name="UsableSpace" style="flex-grow: 0; flex-shrink: 1; flex-direction: column; top: auto; width: 100%; height: auto; position: relative; -unity-text-align: upper-left; padding-top: 5%; padding-right: 5%; padding-bottom: 5%; padding-left: 5%; -unity-text-auto-size: none; justify-content: flex-end; align-items: stretch;">
@@ -24,7 +24,7 @@
             </ui:VisualElement>
         </ui:VisualElement>
         <ui:Button name="Hint" text="Hint" class="BigButton" style="width: 25%; transition-duration: 0.5s; margin-top: 1%; margin-right: 0%; margin-bottom: 1%; margin-left: 0%; padding-top: 2.5%; padding-right: 5%; padding-bottom: 5%; padding-left: 5%; -unity-text-auto-size: best-fit 0 25px;"/>
-        <ui:VisualElement name="MultipleChoice" class="Hidden" style="color: rgb(255, 255, 255); -unity-text-auto-size: best-fit 9px 15px; -unity-text-generator: advanced; white-space: pre-wrap; text-overflow: ellipsis;">
+        <ui:VisualElement name="MultipleChoice" class="Disabled" style="color: rgb(255, 255, 255); -unity-text-auto-size: best-fit 9px 15px; -unity-text-generator: advanced; white-space: pre-wrap; text-overflow: ellipsis;">
             <ui:Button name="Option1" text="" enabled="true" class="BigButton" style="margin-top: 0%; margin-right: 0%; margin-bottom: 0%; margin-left: 0%; width: 100%; align-items: center; justify-content: center; align-self: center; overflow: visible; visibility: visible; display: flex; padding-top: 15px; padding-right: 15px; padding-bottom: 15px; padding-left: 15px; height: 25%;">
                 <ui:Label text="もう すこし ゆっくり はなして いただけます か もう すこし ゆっくり はなして いただけます か" style="margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; text-overflow: clip; flex-grow: 1; white-space: normal;"/>
             </ui:Button>

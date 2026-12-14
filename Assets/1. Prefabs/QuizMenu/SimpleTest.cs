@@ -104,6 +104,7 @@ public class SimpleTest : MonoBehaviour, IQuiz
                     previousAnswer = answer;
                     return (false, false, "");
                 }
+
                 SetInformationText("");
                 AnswerSubmitted?.Invoke(false, true, "");
                 if (!PracticeMode && !studyNewItems && !string.IsNullOrEmpty(currentQuestion.GUID))

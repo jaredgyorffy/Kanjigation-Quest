@@ -413,7 +413,7 @@ MonoBehaviour:
   testScreen: {fileID: 543165418}
   quizMediator: {fileID: 689657738}
   battleMenu: {fileID: 1169017270}
-  inputDelay: 3
+  inputDelay: 5
   monster: {fileID: 1255470992}
   monsterLibrary: {fileID: 11400000, guid: cd4e58cfc7e89b645958adbed3160838, type: 2}
   dungeonGenerator: {fileID: 1649793489}

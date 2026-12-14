@@ -9,8 +9,7 @@ public static class StringUtility
         (c >= 'a' && c <= 'z') ||
         (c >= 'A' && c <= 'Z'));
 
-        bool isNumber = text.Any(char.IsDigit);
-        return isEnglishCharacter || isNumber;
+        return isEnglishCharacter;
     }
 
     public static string KatakanaToHiragana(string text)

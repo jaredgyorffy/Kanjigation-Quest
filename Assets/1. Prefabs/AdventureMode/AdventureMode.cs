@@ -94,12 +94,12 @@ public class AdventureMode : MonoBehaviour
         {
             battleText = "";
             dialogueBox.RemoveFromClassList("Visible");
-            dialogueBox.AddToClassList("Hidden");
+            dialogueBox.AddToClassList("Disabled");
         }
         else
         {
             battleText = text;
-            dialogueBox.RemoveFromClassList("Hidden");
+            dialogueBox.RemoveFromClassList("Disabled");
             dialogueBox.AddToClassList("Visible");
         }
     }
@@ -189,12 +189,12 @@ public class AdventureMode : MonoBehaviour
         Queue<MonsterDifficulty> monsters = new Queue<MonsterDifficulty>();
         for (int i = 1; i <= monsterCount; i++)
         {
-            if (i <= Mathf.Floor(monsterCount * 0.33f))
+            if (i <= Mathf.Floor(monsterCount * 0.34f))
             {
                 Debug.Log($"{i}: easy");
                 monsters.Enqueue(MonsterDifficulty.Easy);
             }
-            else if (i <= Mathf.Floor(monsterCount * 0.66f))
+            else if (i <= Mathf.Floor(monsterCount * 0.67f))
             {
                 Debug.Log($"{i}: medium");
                 monsters.Enqueue(MonsterDifficulty.Medium);
@@ -245,12 +245,12 @@ public class AdventureMode : MonoBehaviour
         if (visible)
         {
             testScreenRoot.AddToClassList("Visible");
-            testScreenRoot.RemoveFromClassList("Hidden");
+            testScreenRoot.RemoveFromClassList("Disabled");
             testScreen.sortingOrder = 3;
         }
         else
         {
-            testScreenRoot.AddToClassList("Hidden");
+            testScreenRoot.AddToClassList("Disabled");
             testScreenRoot.RemoveFromClassList("Visible");
             testScreen.sortingOrder = 0;
         }
@@ -258,21 +258,29 @@ public class AdventureMode : MonoBehaviour
 
     IEnumerator WaitForInputBeforeProceeding()
     {
-        bool inBattle = true;
+        float timeDelay = inputDelay;
         if (enemyCurrentHP == 0)
         {
-            inBattle = false;
             SetBattleUIVisibility(false);
+        }
+        else if (enemyCurrentHP != enemyMaxHP)
+        {
+            timeDelay = 999;
         }
 
         float time = 0;
         currentDirectionInput = DungeonDirection.None;
-        while (time < inputDelay)
+        while (time < timeDelay)
         {
             time += Time.deltaTime;
-            if (currentDirectionInput != DungeonDirection.None && inBattle)
+            if (currentDirectionInput != DungeonDirection.None)
             {
-                time = inputDelay;
+                time = timeDelay;
+                if (enemyCurrentHP == 0)
+                {
+                    uiMonsterSprite.AddToClassList("Hidden");
+                    uiMonsterSprite.RemoveFromClassList("Visible");
+                }
             }
             yield return null;
         }
@@ -296,7 +304,7 @@ public class AdventureMode : MonoBehaviour
             }
             else
             {
-                SetDialogueBoxText("");
+                //SetDialogueBoxText("");
                 SetQuizQuestionType(GetRandomQuestionType(config.questionTypes));
                 if (TryGenerateRandomMonster() == false)
                 {
@@ -493,6 +501,8 @@ public class AdventureMode : MonoBehaviour
     {
         if (visibility)
         {
+            uiMonsterSprite.AddToClassList("Visible");
+            uiMonsterSprite.RemoveFromClassList("Hidden");
             enemy.AddToClassList("Visible");
             enemy.RemoveFromClassList("Hidden");
             player.AddToClassList("Visible");
@@ -504,9 +514,7 @@ public class AdventureMode : MonoBehaviour
             enemy.RemoveFromClassList("Visible");
             player.AddToClassList("Hidden");
             player.RemoveFromClassList("Visible");
-            SetDialogueBoxText("");
         }
-
     }
     private void DeployMonster()
     {
@@ -598,12 +606,12 @@ public class AdventureMode : MonoBehaviour
         if (enemyCurrentHP <= 0)
         {
             animator.SetBool("Death", true);
-            SetDialogueBoxText($"You defeated the {enemyName}!");
+            SetDialogueBoxText($"{answer} is Correct! You defeated the {enemyName}!");
         }
 
         if (playerCurrentHP <= 0)
         {
-            SetDialogueBoxText($"Defeat: You have been Conjugated.");
+            SetDialogueBoxText($"Defeat: You have been Conjugated. The correct answer was {answer}.");
         }
 
         StartCoroutine("WaitForInputBeforeProceeding");
