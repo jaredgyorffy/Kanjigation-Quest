@@ -23,7 +23,7 @@
                 </ui:Label>
             </ui:VisualElement>
         </ui:VisualElement>
-        <ui:Button name="Hint" text="Hint" class="BigButton" style="width: 25%; transition-duration: 0.5s; margin-top: 1%; margin-right: 0%; margin-bottom: 1%; margin-left: 0%; padding-top: 2.5%; padding-right: 5%; padding-bottom: 5%; padding-left: 5%; -unity-text-auto-size: best-fit 0 25px;"/>
+        <ui:Button name="Hint" text="Hint" class="BigButton" style="width: 25%; transition-duration: 0.5s; margin-top: 1%; margin-right: 0%; margin-bottom: 1%; margin-left: 0%; padding-top: 2.5%; padding-right: 5%; padding-bottom: 5%; padding-left: 5%; -unity-text-auto-size: best-fit 0 25px; -unity-slice-left: 8; -unity-slice-top: 8; -unity-slice-right: 8; -unity-slice-bottom: 8;"/>
         <ui:VisualElement name="MultipleChoice" class="Disabled" style="color: rgb(255, 255, 255); -unity-text-auto-size: best-fit 9px 15px; -unity-text-generator: advanced; white-space: pre-wrap; text-overflow: ellipsis;">
             <ui:Button name="Option1" text="" enabled="true" class="BigButton" style="margin-top: 0%; margin-right: 0%; margin-bottom: 0%; margin-left: 0%; width: 100%; align-items: center; justify-content: center; align-self: center; overflow: visible; visibility: visible; display: flex; padding-top: 15px; padding-right: 15px; padding-bottom: 15px; padding-left: 15px; height: 25%;">
                 <ui:Label text="もう すこし ゆっくり はなして いただけます か もう すこし ゆっくり はなして いただけます か" style="margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; text-overflow: clip; flex-grow: 1; white-space: normal;"/>

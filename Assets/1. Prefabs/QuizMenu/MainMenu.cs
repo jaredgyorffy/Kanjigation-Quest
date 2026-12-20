@@ -102,25 +102,23 @@ public class MainMenu : MonoBehaviour
         VisualElement content = root.MQ<VisualElement>("Content");
         for (int i = 0; i < globalVariables.WordLists.Count; i++)
         {
-            var toggleBox = togglePrefab.Instantiate();
-            toggleBox.MQ<Label>().text = globalVariables.WordLists[i].SourceName;
-            var sourceToggle = toggleBox.MQ<Toggle>();
-
             int SavedSourceEnabled = PlayerPrefs.GetInt($"Source.{globalVariables.WordLists[i].SourceName}", 1);
             bool sourceEnabled = SavedSourceEnabled == 1 ? true : false;
-            sourceToggle.value = sourceEnabled;
 
             List<Toggle> subjectToggles = new List<Toggle>();
             contentToggles.Add(subjectToggles);
-            subjectToggles.Add(sourceToggle);
-            content.Add(toggleBox);
-            Foldout section = new Foldout();
+
+            AnimatedFoldout section = new AnimatedFoldout();
+            subjectToggles.Add(section.Toggle);
             section.AddToClassList("Foldout");
-            section.value = false;
+            section.value = sourceEnabled;
+
             content.Add(section);
             section.name = globalVariables.WordLists[i].SourceName;
+            section.text = globalVariables.WordLists[i].SourceName;
+            section.Toggle.AddToClassList("FoldoutToggle");
 
-            for(int j = 0; j < globalVariables.WordLists[i].QuestionTypes.Count; j++)
+            for (int j = 0; j < globalVariables.WordLists[i].QuestionTypes.Count; j++)
             {
                 var subject = togglePrefab.Instantiate();
                 string title = globalVariables.WordLists[i].QuestionTypes[j].Title;
@@ -139,7 +137,7 @@ public class MainMenu : MonoBehaviour
                 var toggle = subject.MQ<Toggle>();
                 toggle.value = globalVariables.WordLists[i].QuestionTypes[j].EnabledByDefault;
                 subjectToggles.Add(toggle);
-                section.Add(subject);
+                section.contentContainer.Add(subject);
             }
         }
     }

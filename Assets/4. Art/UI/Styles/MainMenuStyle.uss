@@ -25,3 +25,42 @@
 
 .unity-base-text-field__label {
 }
+
+.animated-foldout {
+    flex-direction: column;
+    width: 100%;
+}
+
+.animated-foldout__header {
+    flex-direction: row;
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.animated-foldout__wrapper {
+    position: relative;
+    height: 0;
+    overflow: hidden;
+    flex-shrink: 0;
+    transition-property: height;
+    transition-duration: 250ms;
+    transition-timing-function: ease-in-out;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 10px;
+}
+
+.animated-foldout__content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    flex-shrink: 0;
+    width: 100%;
+}
+
+.unity-toggle__text {
+    color: rgb(255, 255, 255);
+}

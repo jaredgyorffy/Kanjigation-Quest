@@ -19,9 +19,15 @@
                 </ui:VisualElement>
             </ui:VisualElement>
             <ui:VisualElement name="Test" style="flex-grow: 1; width: 100%; flex-shrink: 0;"/>
-            <ui:Button name="Adventure" double-click-selects-word="false" triple-click-selects-line="false" display-tooltip-when-elided="false" text="Set Forth" class="Title white BigButton" style="flex-grow: 1; flex-shrink: 0; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; width: 75%; align-items: center; justify-content: center; align-self: center; padding-top: 5px; padding-right: 15px; padding-bottom: 15px; padding-left: 15px; font-size: 30%; -unity-font-style: bold; text-overflow: clip;"/>
+            <ui:Button name="Adventure" double-click-selects-word="false" triple-click-selects-line="false" display-tooltip-when-elided="false" text="Set Forth" class="Title white BigButton" style="flex-grow: 1; flex-shrink: 0; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; width: 75%; align-items: center; justify-content: center; align-self: center; padding-top: 5px; padding-right: 15px; padding-bottom: 15px; padding-left: 15px; font-size: 30%; -unity-font-style: bold; text-overflow: clip; -unity-slice-left: 8; -unity-slice-top: 8; -unity-slice-right: 8; -unity-slice-bottom: 8; -unity-slice-scale: 1.5px;"/>
             <ui:VisualElement name="Spacer" style="flex-grow: 1; flex-shrink: 0; height: 5%; width: 100%;"/>
+            <ui:Toggle label="Toggle" value="true" class="Toggle"/>
             <ui:Label text="Warning" name="Warning" class="Title" style="align-self: center; color: rgb(255, 0, 0); visibility: visible; -unity-text-generator: advanced; -unity-text-auto-size: best-fit 10px 30px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="animated-foldout__wrapper" style="flex-grow: 1; height: 297px;">
+            <ui:VisualElement class="animated-foldout__content" style="flex-grow: 1;">
+                <ui:Label text="Label"/>
+            </ui:VisualElement>
         </ui:VisualElement>
     </ui:ScrollView>
 </ui:UXML>

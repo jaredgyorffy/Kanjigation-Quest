@@ -51,10 +51,6 @@ VisualElement {
 
 .BigButton {
     background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/BlackWhiteUISheet.png?fileID=-1378027541&guid=521c2714e2143f743aa3c488f5e0232f&type=3#BlackWhiteUISheet_31");
-    -unity-slice-left: 8;
-    -unity-slice-top: 8;
-    -unity-slice-right: 8;
-    -unity-slice-bottom: 8;
     -unity-slice-scale: 1.5px;
     color: rgb(255, 255, 255);
     -unity-font-definition: url("project://database/Assets/4.%20Art/Fonts/DotGothic16-Regular.ttf?fileID=12800000&guid=b453dfa22041ecd42bd87cff4ce4aa64&type=3#DotGothic16-Regular");
@@ -74,7 +70,7 @@ VisualElement {
     margin-right: 2.5%;
     margin-bottom: 2.5%;
     margin-left: 2.5%;
-    transition-duration: 0.1s;
+    transition-duration: 0.5s;
     padding-top: 2%;
     padding-right: 3%;
     padding-bottom: 3%;
@@ -85,11 +81,22 @@ VisualElement {
     -unity-background-image-tint-color: rgb(255, 214, 132);
 }
 
+.BigButton:active {
+    color: rgb(0, 0, 0);
+    transition-duration: 0.5s;
+    transition-timing-function: ease-out-back;
+    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/BlackWhiteUISheet.png?fileID=-215924339&guid=521c2714e2143f743aa3c488f5e0232f&type=3#BlackWhiteUISheet_32");
+    background-color: rgba(0, 0, 0, 0);
+    bottom: -2px;
+    right: -2px;
+}
+
 .Pressed {
     color: rgb(0, 0, 0);
     transition-duration: 0.1s;
     transition-timing-function: ease-out-back;
     background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/BlackWhiteUISheet.png?fileID=-215924339&guid=521c2714e2143f743aa3c488f5e0232f&type=3#BlackWhiteUISheet_32");
+    background-color: rgba(0, 0, 0, 0);
 }
 
 .unity-progress-bar__progress {
@@ -262,4 +269,53 @@ VisualElement {
 
 .Toggle {
     -unity-background-scale-mode: stretch-to-fill;
+}
+
+.unity-toggle__input {
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
+    color: rgba(27, 27, 27, 0);
+}
+
+.FoldoutToggle:checked > .unity-toggle__input > .unity-toggle__checkmark {
+    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/White.png?fileID=492250048&guid=061ff019e62a03841ae9eac20c5dc38e&type=3#White_4");
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    rotate: 90deg;
+    transition-property: rotate;
+    transition-duration: 0.1s;
+}
+
+.FoldoutToggle > .unity-toggle__input > .unity-toggle__checkmark {
+    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/White.png?fileID=492250048&guid=061ff019e62a03841ae9eac20c5dc38e&type=3#White_4");
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    transition-duration: 0.25s;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    margin-top: 5px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    margin-left: 15px;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.Toggle #unity-checkmark {
+    background-color: transparent;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
 }
