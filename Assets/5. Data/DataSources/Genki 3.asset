@@ -97,6 +97,7 @@ MonoBehaviour:
       - to move
       - to head
       - to leave
+      guid: 88401a9c-7909-4c31-8a0b-953919181fe6
       politeNonpast: 
       politePast: 
       politeNonPastNegative: 
@@ -116,6 +117,7 @@ MonoBehaviour:
       - to come home
       - to go home
       - "to go back\u200B"
+      guid: 220b6358-345b-49cd-a0af-5fda116e6e85
       politeNonpast: 
       politePast: 
       politeNonPastNegative: 
@@ -139,6 +141,7 @@ MonoBehaviour:
       - to query
       - to hear about
       - to hear of
+      guid: 3ca10d29-5adc-45eb-a6df-c8b7f4808d15
       politeNonpast: 
       politePast: 
       politeNonPastNegative: 
@@ -157,6 +160,7 @@ MonoBehaviour:
       - to drink
       - to swallow
       - to take
+      guid: e19ace3e-bf11-4710-b1d8-7313911edc7d
       politeNonpast: 
       politePast: 
       politeNonPastNegative: 
@@ -183,6 +187,7 @@ MonoBehaviour:
       - to mention
       - to describe
       - to discuss
+      guid: 1a4edc9a-3d35-4b52-a879-1aec3f5cd3a2
       politeNonpast: 
       politePast: 
       politeNonPastNegative: 
@@ -204,6 +209,7 @@ MonoBehaviour:
       - to predict
       - to guess
       - to forecast
+      guid: d58f454d-c177-431f-b2aa-ffb1cda298c2
       politeNonpast: 
       politePast: 
       politeNonPastNegative: 
@@ -224,6 +230,7 @@ MonoBehaviour:
       - to wake up
       - to be awake
       - "to stay awake\u200B"
+      guid: 5f7a2f41-daea-4e7f-8aca-1002ac48dde2
       politeNonpast: 
       politePast: 
       politeNonPastNegative: 
@@ -240,6 +247,7 @@ MonoBehaviour:
       meaningFull: 'to eat '
       meaning:
       - to eat
+      guid: 55378b12-f104-4d2a-aba0-11bafb1b99c0
       politeNonpast: 
       politePast: 
       politeNonPastNegative: 
@@ -261,6 +269,7 @@ MonoBehaviour:
       - to go to bed
       - "to lie in bed\u200B"
       - "to lie down\u200B"
+      guid: 378c8677-9034-41aa-8764-a84c23f25973
       politeNonpast: 
       politePast: 
       politeNonPastNegative: 
@@ -283,6 +292,7 @@ MonoBehaviour:
       - to view
       - "to observe\u200B"
       - to look at
+      guid: 1cd9e686-5123-41e6-936e-d41d3ae34036
       politeNonpast: 
       politePast: 
       politeNonPastNegative: 
@@ -301,6 +311,7 @@ MonoBehaviour:
       - to come
       - to approach
       - "to arrive\u200B"
+      guid: a47c84c8-facd-4790-817e-7490a29c448a
       politeNonpast: 
       politePast: 
       politeNonPastNegative: 
@@ -319,6 +330,7 @@ MonoBehaviour:
       - to do
       - to carry out
       - "to perform\u200B"
+      guid: 5f9eb81d-9071-4eb4-b79c-00108f042af5
       politeNonpast: 
       politePast: 
       politeNonPastNegative: 
@@ -335,6 +347,7 @@ MonoBehaviour:
       meaningFull: to study
       meaning:
       - to study
+      guid: ef899870-43fb-45d7-8254-4bdeff6df59c
       politeNonpast: 
       politePast: 
       politeNonPastNegative: 
@@ -351,17 +364,20 @@ MonoBehaviour:
       meaningFull: ice cream
       meaning:
       - ice cream
+      guid: b8d49bfd-9e72-438d-b14b-5a2c148e22f0
     - kana: "\u3042\u3055"
       kanji: "\u671D"
       meaningFull: morning, breakfast
       meaning:
       - morning
       - breakfast
+      guid: 4fc4c074-27ef-4cfd-a534-b4cd31b9ed3a
     - kana: "\u3042\u3055\u3054\u306F\u3093"
       kanji: "\u671D\u3054\u98EF"
       meaningFull: breakfast
       meaning:
       - breakfast
+      guid: 9331ea52-2edb-4452-86fa-01fa59ccda4e
     - kana: "\u3044\u3048"
       kanji: "\u5BB6"
       meaningFull: "house; residence; dwelling; home\u200B"
@@ -370,6 +386,7 @@ MonoBehaviour:
       - residence
       - dwelling
       - "home\u200B"
+      guid: 5395086d-71c9-4446-8bfb-8e21325e013a
     - kana: "\u3044\u3064"
       kanji: 
       meaningFull: "when; at what time; how soon\u200B"
@@ -377,6 +394,7 @@ MonoBehaviour:
       - when
       - at what time
       - "how soon\u200B"
+      guid: deb0578d-43f9-414b-98ad-6e7d315a29e1
     - kana: "\u3046\u3061"
       kanji: "\u5BB6"
       meaningFull: home, house, my place, one's house; one's home; one's family;
@@ -389,6 +407,7 @@ MonoBehaviour:
       - one's home
       - one's family
       - one's household
+      guid: cba47f1c-2fa8-402a-8c65-242627790604
     - kana: "\u3048\u3044\u304C"
       kanji: "\u6620\u753B"
       meaningFull: "movie; film; motion picture\u200B"
@@ -396,6 +415,7 @@ MonoBehaviour:
       - movie
       - film
       - "motion picture\u200B"
+      guid: 9366388b-bf4c-4902-b416-5327b21f45ee
     - kana: "\u304A\u3055\u3051"
       kanji: "\u304A\u9152"
       meaningFull: alcohol, sake, Alcoholic beverage, alcoholic drink
@@ -404,6 +424,7 @@ MonoBehaviour:
       - sake
       - Alcoholic beverage
       - alcoholic drink
+      guid: a7803cd9-269d-435e-910f-ce0f63105ea8
     - kana: "\u304A\u3061\u3083"
       kanji: "\u304A\u8336"
       meaningFull: green tea, tea, barley tea
@@ -411,32 +432,38 @@ MonoBehaviour:
       - green tea
       - tea
       - barley tea
+      guid: 9926ea29-d6a9-4054-967a-9388e0a348c3
     - kana: "\u304A\u3093\u304C\u304F"
       kanji: "\u97F3\u697D"
       meaningFull: music
       meaning:
       - music
+      guid: 21eb5cb8-b8b0-4eb0-94d8-59d9772d0802
     - kana: "\u304C\u3063\u3053\u3046"
       kanji: "\u5B66\u6821"
       meaningFull: school
       meaning:
       - school
+      guid: c6632771-a3d8-4d26-9d50-a2a5aa9d40e7
     - kana: "\u30AB\u30D5\u30A7"
       kanji: 
       meaningFull: cafe
       meaning:
       - cafe
+      guid: 5f10bc0a-32eb-4eb6-bd68-da328cf67bab
     - kana: "\u30B3\u30FC\u30D2\u30FC"
       kanji: 
       meaningFull: coffee
       meaning:
       - coffee
+      guid: 520e608f-7343-4ddc-a8f3-1730b798701e
     - kana: "\u3053\u3093\u3070\u3093"
       kanji: "\u4ECA\u6669"
       meaningFull: "tonight; this evening\u200B"
       meaning:
       - tonight
       - "this evening\u200B"
+      guid: f0af1ce8-1ac8-4833-ae27-ebf0fc2863b7
     - kana: "\u3055\u3051"
       kanji: "\u9152"
       meaningFull: alcohol, sake, Alcoholic beverage, alcoholic drink
@@ -445,6 +472,7 @@ MonoBehaviour:
       - sake
       - Alcoholic beverage
       - alcoholic drink
+      guid: cd827315-cf87-4f6e-8e06-6f6fa387af2c
     - kana: "\u3056\u3063\u3057"
       kanji: "\u96D1\u8A8C"
       meaningFull: "magazine; journal; periodical\u200B"
@@ -452,22 +480,26 @@ MonoBehaviour:
       - magazine
       - journal
       - "periodical\u200B"
+      guid: a06987e5-59b7-484d-bac6-ede9bf8f760a
     - kana: "\u3057\u3085\u3046\u307E\u3064"
       kanji: "\u9031\u672B"
       meaningFull: weekend
       meaning:
       - weekend
+      guid: 791dae9a-b424-4fff-81fb-23b68ae80f62
     - kana: "\u30B9\u30DD\u30FC\u30C4"
       kanji: 
       meaningFull: sports
       meaning:
       - sports
+      guid: 8747143d-4835-498c-b415-2ace2324ab53
     - kana: "\u3061\u3083"
       kanji: "\u8336"
       meaningFull: green tea, tea
       meaning:
       - green tea
       - tea
+      guid: 39b94a47-3779-43d5-b78f-cc1d4a18f9bc
     - kana: "\u30C7\u30FC\u30C8"
       kanji: 
       meaningFull: date (romantic, not calendar), date, outing, date night
@@ -477,17 +509,20 @@ MonoBehaviour:
       - date
       - outing
       - date night
+      guid: 0fb3c90b-29d0-40ee-80db-70a9ae259fe5
     - kana: "\u30C6\u30CB\u30B9"
       kanji: 
       meaningFull: tennis
       meaning:
       - tennis
+      guid: 95087ff6-f313-48cd-8ba0-e1f31631f386
     - kana: "\u30C6\u30EC\u30D3"
       kanji: 
       meaningFull: TV, televsion
       meaning:
       - TV
       - televsion
+      guid: 276065a0-f65f-43fe-b12b-60e2ab851030
     - kana: "\u3070\u3093\u3054\u306F\u3093"
       kanji: "\u6669\u3054\u98EF"
       meaningFull: dinner, Supper, evening meal
@@ -495,24 +530,28 @@ MonoBehaviour:
       - dinner
       - Supper
       - evening meal
+      guid: 97e3ff80-4380-4375-a6b0-21ca52f8476e
     - kana: "\u30CF\u30F3\u30D0\u30FC\u30AC\u30FC"
       kanji: 
       meaningFull: hamburger, burger
       meaning:
       - hamburger
       - burger
+      guid: dfdfb8c2-5d52-48e2-b4c1-48cb78502785
     - kana: "\u3072\u308B\u3054\u306F\u3093"
       kanji: "\u663C\u3054\u98EF"
       meaningFull: "lunch; midday meal\u200B"
       meaning:
       - lunch
       - "midday meal\u200B"
+      guid: aeecb08a-14e9-4b2f-a3f5-6a83b75f60e7
     - kana: "\u307E\u3044\u306B\u3061"
       kanji: "\u6BCE\u65E5"
       meaningFull: "every day; daily\u200B"
       meaning:
       - every day
       - "daily\u200B"
+      guid: bfb32e3a-945b-45d1-b92f-410737a9687e
     - kana: "\u307E\u3044\u3070\u3093"
       kanji: "\u6BCE\u6669"
       meaningFull: every night, each evening, every evening
@@ -520,32 +559,38 @@ MonoBehaviour:
       - every night
       - each evening
       - every evening
+      guid: b211de29-16f7-40e2-bffe-a04e965a50ed
     - kana: "\u307F\u305A"
       kanji: "\u6C34"
       meaningFull: water
       meaning:
       - water
+      guid: f9781c98-20b0-4843-af56-19196cdbb9ed
     - kana: "\u3042\u3057\u305F"
       kanji: "\u660E\u65E5"
       meaningFull: tomorrow
       meaning:
       - tomorrow
+      guid: c386dd30-30c5-47c8-b127-ad3ba2a3eee0
     - kana: "\u304D\u3087\u3046"
       kanji: "\u4ECA\u65E5"
       meaningFull: "today; this day\u200B"
       meaning:
       - today
       - "this day\u200B"
+      guid: af7362bd-44f4-4eea-ada4-5badfd8f97e3
     - kana: "\u3069\u3088\u3046\u3073"
       kanji: "\u571F\u66DC\u65E5"
       meaningFull: Saturday
       meaning:
       - Saturday
+      guid: cd6a4254-fda0-4a99-887c-8f7c6b8b30ef
     - kana: "\u306B\u3061\u3088\u3046\u3073"
       kanji: "\u65E5\u66DC\u65E5"
       meaningFull: Sunday
       meaning:
       - Sunday
+      guid: c79e31a4-a983-4f81-8233-bc69c9aa2ded
     AdjectiveList:
     - kana: "\u3044\u3044"
       kanji: 
@@ -563,6 +608,7 @@ MonoBehaviour:
       - enough
       - ready
       - "prepared\u200B"
+      guid: b5079c48-29cf-4fe6-97e6-aec647a74b78
       politePast: 
       standardPast: 
       standardNonpastNegative: 
@@ -585,6 +631,7 @@ MonoBehaviour:
       - early
       - soon
       - "earlier than usual\u200B"
+      guid: a375ef04-a48b-4b5f-9042-972209d50138
       politePast: 
       standardPast: 
       standardNonpastNegative: 
@@ -603,6 +650,7 @@ MonoBehaviour:
       - "toward\u200B"
       - at about
       - at around
+      guid: 17905b41-580c-4901-ad49-32842e4f6671
     - kana: "\u3048\u3048"
       kanji: 
       meaningFull: "yes; that is correct; right;\u200Bum; errr; well"
@@ -613,12 +661,14 @@ MonoBehaviour:
       - "\u200Bum"
       - errr
       - well
+      guid: aac8fa1b-38fa-480d-a9c0-43c4ffdfe5fd
     - kana: "\u305D\u3046\u3067\u3059\u306D"
       kanji: 
       meaningFull: "That\u2019s right., Let me see."
       meaning:
       - "That\u2019s right."
       - Let me see.
+      guid: 4d7e6995-1180-4635-b0cb-cbd964cc8ff7
     - kana: "\u3067\u3082"
       kanji: 
       meaningFull: but, however, though, nevertheless, still, yet, even so, also,
@@ -633,6 +683,7 @@ MonoBehaviour:
       - even so
       - also
       - as well
+      guid: 8daa373e-353c-4a93-9114-8630487b7ae7
     - kana: "\u3069\u3046\u3067\u3059\u304B"
       kanji: 
       meaningFull: 'How about, How is, how is it, how about, what about, '
@@ -641,19 +692,22 @@ MonoBehaviour:
       - How is
       - how is it
       - what about
+      guid: 840da05e-99aa-40a2-ae63-a8da4c6e7d42
     AdverbList:
-    - kana: "\u3042\u307E\u308A (\uFF0B negative)"
+    - kana: "\u3042\u307E\u308A \uFF0B negative"
       kanji: 
       meaningFull: not much, not very
       meaning:
       - not much
       - not very
-    - kana: "\u305C\u3093\u305C\u3093 (\uFF0B negative)"
+      guid: 397da031-fcf0-42c4-a370-9818cfbf5a1c
+    - kana: "\u305C\u3093\u305C\u3093 \uFF0B negative"
       kanji: "\u5168\u7136"
       meaningFull: not at all, not in the slightest
       meaning:
       - not at all
       - not in the slightest
+      guid: e1274080-e90a-4104-af8b-148e73af37f5
     - kana: "\u305F\u3044\u3066\u3044"
       kanji: 
       meaningFull: usually, mostly, ordinarily, generally, probably
@@ -663,6 +717,7 @@ MonoBehaviour:
       - ordinarily
       - generally
       - probably
+      guid: e18999e1-a7a8-4c72-9da4-70cca50d5b23
     - kana: "\u3061\u3087\u3063\u3068"
       kanji: 
       meaningFull: a little, just a minute, short time, just a little, somewhat,
@@ -676,6 +731,7 @@ MonoBehaviour:
       - easily
       - readily
       - rather
+      guid: 74f40e38-1b6c-459c-9ed2-db91c204cecd
     - kana: "\u3068\u304D\u3069\u304D"
       kanji: "\u6642\u3005"
       meaningFull: sometimes, some times, at times
@@ -683,6 +739,7 @@ MonoBehaviour:
       - sometimes
       - some times
       - at times
+      guid: f79e9948-37cf-442c-915f-a5d028328a4e
     - kana: "\u3088\u304F"
       kanji: 
       meaningFull: often, much, nicely, properly, well, skillfully
@@ -693,8 +750,10 @@ MonoBehaviour:
       - properly
       - well
       - skillfully
+      guid: 6fbdd3e8-21c1-460f-aa7c-a45a9ccf2004
     ReadingList:
     - kana: "\u308F\u305F\u3057\u306F \u30B3\u30FC\u30D2\u30FC\u3092 \u306E\u307F\u307E\u3059"
+      guid: 04198750-9629-43ca-8c3a-09514dd6beca
       answer: I drink coffee
       key: I drink coffee
       answers:
@@ -706,6 +765,7 @@ MonoBehaviour:
       - I make coffee at home
     - kana: "\u308F\u305F\u3057\u306F\u306B\u307B\u3093\u306E \u3048\u3044\u304C\u3092
         \u307F\u307E\u3059"
+      guid: fc168855-c3d0-4835-9435-c02ad4a0123b
       answer: I watch Japanese movies
       key: I watch Japanese movies
       answers:
@@ -716,6 +776,7 @@ MonoBehaviour:
       - I make Japanese movies
       - I listen to Japanese music
     - kana: "\u308F\u305F\u3057\u306F \u30B5\u30C3\u30AB\u30FC\u3092 \u3057\u307E\u3059"
+      guid: 90932e01-cc58-43f2-8da3-339abaa01028
       answer: I play soccer
       key: I play soccer
       answers:
@@ -727,6 +788,7 @@ MonoBehaviour:
       - I go to soccer games
     - kana: "\u308F\u305F\u3057\u306E \u3068\u3082\u3060\u3061\u306F \u30B9\u30DD\u30FC\u30C4\u306E\u3056\u3063\u3057\u3092
         \u3088\u307F\u307E\u3059"
+      guid: 5e3ec062-83d3-4bed-85c2-1470e6363567
       answer: My friend reads sports magazines
       key: My friend reads sports magazines
       answers:
@@ -737,6 +799,7 @@ MonoBehaviour:
       - My friend watches sports on TV
       - My friend writes sports magazines
     - kana: "\u308F\u305F\u3057\u306F \u30ED\u30C3\u30AF\u3092 \u304D\u304D\u307E\u3059"
+      guid: 4e9c6695-94d7-42d1-abe2-721b7a05a36b
       answer: I listen to rock music
       key: I listen to rock music
       answers:
@@ -748,6 +811,7 @@ MonoBehaviour:
       - I watch rock concerts
     - kana: "\u305F\u306A\u304B\u3055\u3093\u306F \u3068\u3057\u3087\u304B\u3093\u306B
         \u3044\u304D\u307E\u3059"
+      guid: 33fdac52-4c6f-4e15-8fc6-9fed1ba5717a
       answer: Tanaka-san goes to the library
       key: Tanaka-san goes to the library
       answers:
@@ -759,6 +823,7 @@ MonoBehaviour:
       - I go to the library
     - kana: "\u308F\u305F\u3057\u306E \u3068\u3082\u3060\u3061\u306F \u306B\u307B\u3093\u306B
         \u304D\u307E\u3059"
+      guid: b092ecf1-cdf9-4583-895f-491f20950f5c
       answer: My friend is coming to Japan
       key: My friend is coming to Japan
       answers:
@@ -770,6 +835,7 @@ MonoBehaviour:
       - My friend is studying Japanese
     - kana: "\u3059\u305A\u304D\u3055\u3093\u306F \u3044\u3048\u3067 \u304A\u3093\u304C\u304F\u3092
         \u304D\u304D\u307E\u3059"
+      guid: 63a22a38-e26d-4fbd-88ee-21f8c82d7103
       answer: Suzuki-san listens to music at home
       key: Suzuki-san listens to music at home
       answers:
@@ -781,6 +847,7 @@ MonoBehaviour:
       - "I listen to music at Suzuki-san\u2019s house"
     - kana: "\u308F\u305F\u3057\u306F \u304C\u3063\u3053\u3046\u3067 \u3072\u308B\u3054\u306F\u3093\u3092
         \u305F\u3079\u307E\u305B\u3093"
+      guid: 7cdd64c2-14f8-469a-b7f0-f7e0e4349daa
       answer: I do not eat lunch at school
       key: I do not eat lunch at school
       answers:
@@ -792,6 +859,7 @@ MonoBehaviour:
       - I buy lunch at school
     - kana: "\u308F\u305F\u3057\u306F \u307E\u3044\u306B\u3061 \u306F\u3061\u3058\u306F\u3093\u306B
         \u3060\u3044\u304C\u304F\u306B \u3044\u304D\u307E\u3059"
+      guid: 6e98a5ac-7b49-48e1-b68c-a646e88af52b
       answer: I go to the university at 8:30 every day
       key: I go to the university at 8:30 every day
       answers:
@@ -803,6 +871,7 @@ MonoBehaviour:
       - My friend goes to the university at 8:30 every day
     - kana: "\u308F\u305F\u3057\u306F \u307E\u3044\u306B\u3061 \u3058\u3085\u3046\u306B\u3058\u306B
         \u304C\u3063\u3053\u3046\u3067 \u3072\u308B\u3054\u306F\u3093\u3092 \u305F\u3079\u307E\u3059"
+      guid: 12dcf91f-9d72-4f6d-acb6-757115095157
       answer: I eat lunch at school at 12:00 every day
       key: I eat lunch at school at 12:00 every day
       answers:
@@ -814,6 +883,7 @@ MonoBehaviour:
       - I do not eat lunch at school at noon
     - kana: "\u308F\u305F\u3057\u306F \u305F\u3044\u3066\u3044 \u3058\u3085\u3046\u3044\u3061\u3058\u3054\u308D
         \u306D\u307E\u3059"
+      guid: 2f27b9ba-b8d4-4719-ad0c-a90b253824f6
       answer: I usually go to bed around 11:00
       key: I usually go to bed around 11:00
       answers:
@@ -824,6 +894,7 @@ MonoBehaviour:
       - My friend usually goes to bed around 11:00
       - I usually eat dinner around 11:00
     - kana: "\u3053\u3093\u3070\u3093 \u3048\u3044\u304C\u3092 \u307F\u307E\u305B\u3093\u304B"
+      guid: b586b5d0-fa42-47c3-9b52-8b2e26058425
       answer: Would you like to watch a movie tonight?
       key: Would you like to watch a movie tonight?
       answers:
@@ -834,6 +905,7 @@ MonoBehaviour:
       - Would you like to watch a movie this morning?
       - I do not watch movies at night.
     - kana: "\u3053\u3093\u3070\u3093\u306F \u3061\u3087\u3063\u3068\u2026\u2026"
+      guid: 71f0c05d-c030-49f1-946f-1b751b5a8461
       answer: "Tonight... well, that\u2019s a bit difficult..."
       key: "Tonight... well, that\u2019s a bit difficult..."
       answers:
@@ -844,6 +916,7 @@ MonoBehaviour:
       - Last night was a little difficult
       - Tonight I am going to the library
     - kana: "\u3042\u3057\u305F\u306F \u3069\u3046\u3067\u3059\u304B"
+      guid: 0bc9980f-8089-4c08-bf70-5a3a595f66a1
       answer: How about tomorrow?
       key: How about tomorrow?
       answers:
@@ -855,6 +928,7 @@ MonoBehaviour:
       - Where are you going tomorrow?
     - kana: "\u30A2\u30D6\u30C9\u30A5\u30EB\u3055\u3093\u3001\u3053\u3093\u3070\u3093
         \u3070\u3093\u3054\u306F\u3093\u3092 \u305F\u3079\u307E\u305B\u3093\u304B"
+      guid: cec536c1-f279-4b87-987a-9356a13d7877
       answer: Abdul-san, would you like to have dinner tonight?
       key: Abdul-san, would you like to have dinner tonight?
       answers:
@@ -866,6 +940,7 @@ MonoBehaviour:
       - Abdul-san, I already ate dinner tonight
     - kana: "\u3044\u3044\u3048\u3001\u3042\u307E\u308A \u30B9\u30DD\u30FC\u30C4\u3092
         \u3057\u307E\u305B\u3093"
+      guid: d5d9707b-d283-42c7-92d7-a8030e50e4c8
       answer: "No, I don\u2019t really play sports"
       key: "No, I don\u2019t really play sports"
       answers:
@@ -876,6 +951,7 @@ MonoBehaviour:
       - Yes, I play soccer every day
       - I sometimes read sports magazines
     - kana: "\u306F\u3044\u3001\u3088\u304F \u3048\u3044\u304C\u3092 \u307F\u307E\u3059"
+      guid: e59028c8-6517-4d6e-9f6b-1bd22734d712
       answer: Yes, I watch movies often
       key: Yes, I watch movies often
       answers:
@@ -886,6 +962,7 @@ MonoBehaviour:
       - Yes, I watch movies once a year
       - Yes, I often make movies
     - kana: "\u3068\u3057\u3087\u304B\u3093\u3067 \u3079\u3093\u304D\u3087\u3046\u3057\u307E\u3059"
+      guid: e3221878-3fde-48a3-8536-f583cb87bc78
       answer: I study at the library
       key: I study at the library
       answers:
@@ -896,6 +973,7 @@ MonoBehaviour:
       - I do not study at the library
       - I go to the library to eat lunch
     - kana: "\u3088\u304F\u3068\u3082\u3060\u3061\u306E \u3046\u3061\u306B \u3044\u304D\u307E\u3059"
+      guid: 5e51a2d3-be9c-4d8d-b2d4-c16745eda092
       answer: "I often go to my friend\u2019s house"
       key: "I often go to my friend\u2019s house"
       answers:
@@ -906,590 +984,600 @@ MonoBehaviour:
       - "I rarely go to my friend\u2019s house"
       - "I often go to my parents\u2019 house"
     GrammerList:
-    - Kana: "\u3044\u304D\u307E\u305B\u3093\u304B"
-      Kanji: "\u3044\u304D\u307E\u305B\u3093\u304B"
-      Key: "\u307E\u305B\u3093\u304B"
-      Explanation: 
-      Examples:
-      - Question: "\u5BFF\u53F8\u3092\u98DF\u3079\u306B_____?"
-        Answer: "\u3044\u304D\u307E\u305B\u3093\u304B"
-        Translation: Won't you go eat sushi (with me)?
-        Hint: "Used after verbs as an invitation  (\u3044\u304F)"
-        Key: "\u307E\u305B\u3093\u304B"
-      - Question: "\u30B5\u30C3\u30AB\u30FC\u3092____?"
-        Answer: "\u3057\u307E\u305B\u3093\u304B"
-        Translation: 'Won''t you play soccer (with me)? '
-        Hint: "Used after verbs as an invitation (\u3059\u308B)"
-        Key: "\u307E\u305B\u3093\u304B"
-      - Question: "\u4E00\u7DD2\u306B\u6587\u6CD5\u3092\u52C9\u5F37____?"
-        Answer: "\u3057\u307E\u305B\u3093\u304B"
-        Translation: Won't you study grammar with me?
-        Hint: "Used after verbs as an invitation (\u3059\u308B)"
-        Key: "\u307E\u305B\u3093\u304B"
-      - Question: "\u304A\u98A8\u5442\u306B\u4E00\u7DD2\u306B____?"
-        Answer: "\u306F\u3044\u308A\u307E\u305B\u3093\u304B"
-        Translation: 'Won''t you take a bath with me? '
-        Hint: "Used after verbs as an invitation (\u306F\u3044\u308B)"
-        Key: "\u307E\u305B\u3093\u304B"
-      - Question: "\u91D1\u66DC\u65E5\u306B\u3001\u8CB7\u3044\u7269\u306B____?"
-        Answer: "\u3044\u304D\u307E\u305B\u3093\u304B"
-        Translation: Won't you go shopping (with me) on Friday?
-        Hint: "Used after verbs as an invitation (\u3044\u304F)"
-        Key: "\u307E\u305B\u3093\u304B"
     - Kana: "\u3092"
-      Kanji: "\u3092"
-      Key: "\u3092"
-      Explanation: 
+      Kanji: 
+      Explanation: Indicates "direct objects", the kind of things that are directly
+        involved in or affect by the event.
+      GUID: 51c1eb53-3b74-40df-bdba-57a79749e28f
       Examples:
       - Question: "\u6F22\u5B57__\u899A\u3048\u308B\u3002"
         Answer: "\u3092"
         Translation: To memorize kanji. (object marker)
         Hint: Object marking particle
-        Key: "\u3092"
+        GUID: 51c1eb53-3b74-40df-bdba-57a79749e28f
       - Question: "\u4F55__\u98DF\u3079\u307E\u3059\u304B\u3002"
         Answer: "\u3092"
         Translation: What will you have to eat? (object marker)
         Hint: Object marking particle
-        Key: "\u3092"
+        GUID: 51c1eb53-3b74-40df-bdba-57a79749e28f
       - Question: "\u30D0\u30BF\u30FC__\u98DF\u3079\u308B\u3002"
         Answer: "\u3092"
         Translation: To eat butter. (object marker)
         Hint: Object marking particle
-        Key: "\u3092"
+        GUID: 51c1eb53-3b74-40df-bdba-57a79749e28f
       - Question: "\u30B9\u30DD\u30FC\u30C4__\u898B\u308B\u3002"
         Answer: "\u3092"
         Translation: To watch sports. (object marker)
         Hint: Object marking particle
-        Key: "\u3092"
+        GUID: 51c1eb53-3b74-40df-bdba-57a79749e28f
       - Question: "\u6642\u8A08__\u898B\u308B\u3002"
         Answer: "\u3092"
         Translation: To look at the clock. (object marker)
         Hint: Object marking particle
-        Key: "\u3092"
+        GUID: 51c1eb53-3b74-40df-bdba-57a79749e28f
     - Kana: "\u3067"
-      Kanji: "\u3067"
-      Key: "\u3067"
-      Explanation: 
+      Kanji: 
+      Explanation: This particle indicates where the event described by the verb
+        takes place
+      GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
       Examples:
       - Question: "\u305D\u3053____\u5BDD\u308B\u3002"
         Answer: "\u3067"
         Translation: I sleep (at) there.
         Hint: At, In
-        Key: "\u3067"
+        GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
       - Question: "\u30DB\u30C6\u30EB____\u5BDD\u308B\u3002"
         Answer: "\u3067"
         Translation: To sleep at the hotel.
         Hint: At, In
-        Key: "\u3067"
+        GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
       - Question: "\u3053\u3053____\u66F2\u304C\u308A\u307E\u3059\u3002"
         Answer: "\u3067"
         Translation: To turn (at) here.
         Hint: At, In
-        Key: "\u3067"
+        GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
       - Question: "\u79C1\u306F\u3053\u3053____\u30B5\u30C3\u30AB\u30FC\u3092\u3059\u308B\u3002"
         Answer: "\u3067"
         Translation: I play soccer (at) here.
         Hint: At, In
-        Key: "\u3067"
+        GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
       - Question: "\u305D\u3053____\u6CF3\u304E\u307E\u3059\u304B\u3002"
         Answer: "\u3067"
         Translation: Will you swim (at) there?
         Hint: At, In
-        Key: "\u3067"
+        GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
       - Question: "\u79C1\u306F\u3053\u3053____\u30D4\u30B6\u3092\u98DF\u3079\u308B\u3002"
         Answer: "\u3067"
         Translation: I eat pizza here. (At this place)
         Hint: At, In
-        Key: "\u3067"
+        GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
       - Question: "\u79C1\u306F\u90E8\u5C4B____\u5BDD\u308B\u3002"
         Answer: "\u3067"
         Translation: I sleep in my room.
         Hint: At, In
-        Key: "\u3067"
+        GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
       - Question: "\u5F7C\u306F\u516C\u5712____\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u3092\u3059\u308B\u3002"
         Answer: "\u3067"
         Translation: He BBQs at the park.
         Hint: At, In
-        Key: "\u3067"
+        GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
     - Kana: "\u306B"
-      Kanji: "\u306B"
-      Key: "\u306B"
-      Explanation: 
+      Kanji: 
+      Explanation: The goal towards which things move, or the time at which an event
+        takes place.
+      GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
       Examples:
       - Question: "\u5F7C\u306F\u90E8\u5C4B____\u3044\u307E\u3059\u3088\u3002"
         Answer: "\u306B"
         Translation: He is in his room.
         Hint: In, At, To, For, On
-        Key: "\u306B"
+        GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
       - Question: "\u79C1\u306F\u5BB6____\u3044\u307E\u3059\u3002"
         Answer: "\u306B"
         Translation: I'm at home.
         Hint: In, At, To, For, On
-        Key: "\u306B"
+        GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
       - Question: "\u516C\u5712____\u884C\u304F\u3002"
         Answer: "\u306B"
         Translation: To go to the park.
         Hint: In, At, To, For, On
-        Key: "\u306B"
+        GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
       - Question: "\u79C1\u306F\u8A95\u751F\u65E5____\u30B1\u30FC\u30AD\u3092\u98DF\u3079\u308B\u3002"
         Answer: "\u306B"
         Translation: I will eat cake for my birthday.
         Hint: In, At, To, For, On
-        Key: "\u306B"
+        GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
       - Question: "\u30D0\u30B9____\u4E57\u308B\u3002"
         Answer: "\u306B"
         Translation: To ride on the bus.
         Hint: In, At, To, For, On
-        Key: "\u306B"
+        GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
       - Question: "\u30DE\u30F3\u30B7\u30E7\u30F3____\u4F4F\u3080\u3002"
         Answer: "\u306B"
         Translation: To live in an apartment.
         Hint: In, At, To, For, On
-        Key: "\u306B"
+        GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
       - Question: "\u65C5\u9928____\u6CCA\u307E\u308B\u3002"
         Answer: "\u306B"
         Translation: To stay at a Japanese inn.
         Hint: In, At, To, For, On
-        Key: "\u306B"
+        GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
       - Question: "\u5F7C\u306F\u3042\u305D\u3053____\u3044\u307E\u3059\u3002"
         Answer: "\u306B"
         Translation: He is at that place over there.
         Hint: In, At, To, For, On
-        Key: "\u306B"
+        GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
       - Question: "\u3053\u3053____\u672C\u3092\u7F6E\u304F\u3002"
         Answer: "\u306B"
         Translation: To place a book on this place (here).
         Hint: In, At, To, For, On
-        Key: "\u306B"
+        GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
       - Question: "\u3053\u306E\u673A\u306E\u4E0A____\u5EA7\u308B\u3002"
         Answer: "\u306B"
         Translation: To sit on this desk.
         Hint: In, At, To, For, On
-        Key: "\u306B"
+        GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
       - Question: "\u99C5____\u884C\u304F\u3002"
         Answer: "\u306B"
         Translation: To go to the station.
         Hint: In, At, To, For, On
-        Key: "\u306B"
+        GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
       - Question: "\u75C5\u9662____\u884C\u304F\u3002"
         Answer: "\u306B"
         Translation: To go to the hospital.
         Hint: In, At, To, For, On
-        Key: "\u306B"
+        GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
     - Kana: "\u3078"
-      Kanji: "\u3078"
-      Key: "\u3078"
-      Explanation: 
+      Kanji: 
+      Explanation: "With verbs \u884C\u304F, \u6765\u308B, \u5E30\u308B, you can
+        replace the goal of movement with \u3078. This changes the nuance to focus
+        more on the journey than the destination."
+      GUID: e402b710-83dd-47db-8c7d-4de2651561d9
       Examples:
       - Question: "\u79C1\u306F\u30D5\u30E9\u30F3\u30B9\u3078\u884C\u304F\u3002"
         Answer: "\u3078"
         Translation: I will go to France.
         Hint: To, Toward
-        Key: "\u3078"
+        GUID: e402b710-83dd-47db-8c7d-4de2651561d9
       - Question: "\u660E\u65E5\u6771\u4EAC\u306B\u884C\u304F\u3002"
         Answer: "\u3078"
         Translation: I will go to Tokyo tomorrow.
         Hint: To, Toward
-        Key: "\u3078"
+        GUID: e402b710-83dd-47db-8c7d-4de2651561d9
       - Question: "\u5927\u962A\u3078\u3088\u3046\u3053\u305D\uFF01"
         Answer: "\u3078"
         Translation: Welcome to Osaka!
         Hint: To, Toward
-        Key: "\u3078"
+        GUID: e402b710-83dd-47db-8c7d-4de2651561d9
       - Question: "\uFF22\uFF30\uFF32\u30CB\u30E5\u30FC\u30B9\u3078\u3088\u3046\u3053\u305D\u3002"
         Answer: "\u3078"
         Translation: Welcome to BPR News.
         Hint: To, Toward
-        Key: "\u3078"
+        GUID: e402b710-83dd-47db-8c7d-4de2651561d9
       - Question: "\u5927\u962A\u3078\u3088\u3046\u3053\u305D\u3002"
         Answer: "\u3078"
         Translation: Welcome to Osaka.
         Hint: To, Toward
-        Key: "\u3078"
+        GUID: e402b710-83dd-47db-8c7d-4de2651561d9
       - Question: "\u3053\u3053\u3078\uFF1F"
         Answer: "\u3078"
         Translation: To here?
         Hint: To, Toward
-        Key: "\u3078"
+        GUID: e402b710-83dd-47db-8c7d-4de2651561d9
       - Question: "\u795E\u6238\u3078\u884C\u304F\u3002"
         Answer: "\u3078"
         Translation: To go to Kobe.
         Hint: To, Toward
-        Key: "\u3078"
+        GUID: e402b710-83dd-47db-8c7d-4de2651561d9
       - Question: "\u5BB6\u3078\u5E30\u308B\u3002"
         Answer: "\u3078"
         Translation: To return to one's house.
         Hint: To, Toward
-        Key: "\u3078"
+        GUID: e402b710-83dd-47db-8c7d-4de2651561d9
       - Question: "\u9053\u3078\u8D70\u308B\u3002"
         Answer: "\u3078"
         Translation: To run toward the road.
         Hint: To, Toward
-        Key: "\u3078"
-    - Kana: "\u305C\u3093\u305C\u3093"
-      Kanji: "\u305C\u3093\u305C\u3093"
-      Key: InfrequencyAdverbs
-      Explanation: 
-      Examples:
-      - Question: "\u79C1\u306F\u6620\u753B\u3092____\u898B\u307E\u305B\u3093\u3002"
-        Answer: "\u305C\u3093\u305C\u3093"
-        Translation: I never watch movies.
-        Hint: Never
-        Key: InfrequencyAdverbs
-      - Question: "\u9031\u672B\u306F____\u51FA\u304B\u3051\u307E\u305B\u3093\u3002"
-        Answer: "\u3042\u307E\u308A"
-        Translation: I don't go out very often on weekends.
-        Hint: Infrequently, Rarely
-        Key: InfrequencyAdverbs
-      - Question: "\u65E5\u672C\u306E\u97F3\u697D\u3092____\u805E\u304D\u307E\u305B\u3093\u3002"
-        Answer: "\u305C\u3093\u305C\u3093"
-        Translation: I never listen to Japanese music.
-        Hint: Never
-        Key: InfrequencyAdverbs
-      - Question: "\u671D\u306F____\u30B3\u30FC\u30D2\u30FC\u3092\u98F2\u307F\u307E\u305B\u3093\u3002"
-        Answer: "\u3042\u307E\u308A"
-        Translation: I don't drink coffee very often in the morning.
-        Hint: Infrequently, Rarely
-        Key: InfrequencyAdverbs
-      - Question: "\u30C6\u30EC\u30D3\u3092____\u898B\u307E\u305B\u3093\u3002"
-        Answer: "\u305C\u3093\u305C\u3093"
-        Translation: I don't watch TV at all.
-        Hint: Never
-        Key: InfrequencyAdverbs
-      - Question: "\u79C1\u306F\u3042\u307E\u308A\u30C6\u30EC\u30D3\u3092____\u3002"
-        Answer: "\u307F\u307E\u305B\u3093"
-        Translation: I don't watch TV very often.
-        Hint: "Infrequently, Rarely (\u307F\u308B)"
-        Key: InfrequencyAdverbs
-      - Question: "\u65E5\u66DC\u65E5\u306F\u305C\u3093\u305C\u3093____\u3002"
-        Answer: "\u3079\u3093\u304D\u3087\u3046\u3057\u307E\u305B\u3093"
-        Translation: I never study on Sundays.
-        Hint: "Never (\u3079\u3093\u304D\u3087\u3046\u3059\u308B)"
-        Key: InfrequencyAdverbs
-      - Question: "\u79C1\u306F\u3042\u307E\u308A\u672C\u3092____\u3002"
-        Answer: "\u3088\u307F\u307E\u305B\u3093"
-        Translation: I don't read books very often.
-        Hint: "Infrequently, Rarely (\u3088\u3080)"
-        Key: InfrequencyAdverbs
-      - Question: "\u591C\u306F\u305C\u3093\u305C\u3093\u30B3\u30FC\u30D2\u30FC\u3092____\u3002"
-        Answer: "\u305F\u3079\u307E\u305B\u3093"
-        Translation: I never drink coffee at night.
-        Hint: "Never (\u305F\u3079\u308B)"
-        Key: InfrequencyAdverbs
-      - Question: "\u9031\u672B\u306F\u3042\u307E\u308A\u6599\u7406\u3092____\u3002"
-        Answer: "\u3057\u307E\u305B\u3093"
-        Translation: I don't cook very often on weekends.
-        Hint: "Infrequently, Rarely (\u3059\u308B)"
-        Key: InfrequencyAdverbs
-    - Kana: "\u306B"
-      Kanji: "\u306B"
-      Key: TimeReference
-      Explanation: 
+        GUID: e402b710-83dd-47db-8c7d-4de2651561d9
+    - Kana: Time Reference
+      Kanji: 
+      Explanation: "Use \u306B with the day of the week like \"on Sunday\", and numerical
+        time expressions like \"at 10:45\", and \"in September\". Do not use it with
+        relative time expressions like \"today\", \"every day\", and \"when\"."
+      GUID: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
       Examples:
       - Question: "\u65E5\u66DC\u65E5____\u6620\u753B\u3092\u898B\u307E\u3059\u3002"
         Answer: "\u306B"
         Translation: I watch a movie on Sunday.
         Hint: "Time References (\u306B or _)"
-        Key: TimeReference
+        GUID: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
       - Question: "7\u6642____\u671D\u3054\u306F\u3093\u3092\u98DF\u3079\u307E\u3059\u3002"
         Answer: "\u306B"
         Translation: I eat breakfast at 7:00.
         Hint: "Time References (\u306B or _)"
-        Key: TimeReference
+        GUID: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
       - Question: "9\u6708____\u65E5\u672C\u3078\u884C\u304D\u307E\u3059\u3002"
         Answer: "\u306B"
         Translation: I will go to Japan in September.
         Hint: "Time References (\u306B or _)"
-        Key: TimeReference
+        GUID: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
       - Question: "\u4ECA\u65E5____\u6620\u753B\u3092\u898B\u307E\u3059\u3002"
         Answer: _
         Translation: I will watch a movie today.
         Hint: "Time References (\u306B or _)"
-        Key: TimeReference
+        GUID: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
       - Question: "\u660E\u65E5____\u5B66\u6821\u3078\u884C\u304D\u307E\u3059\u3002"
         Answer: _
         Translation: I will go to school tomorrow.
         Hint: "Time References (\u306B or _)"
-        Key: TimeReference
+        GUID: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
       - Question: "\u6BCE\u65E5____\u65E5\u672C\u8A9E\u3092\u52C9\u5F37\u3057\u307E\u3059\u3002"
         Answer: _
         Translation: I study Japanese every day.
         Hint: "Time References (\u306B or _)"
-        Key: TimeReference
+        GUID: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
+    - Kana: Infrequency Adverbs
+      Kanji: 
+      Explanation: "\u305C\u3093\u305C\u3093 and \u3042\u307E\u308A must be used
+        with a negative form verb in order to maintain their meaning as describing
+        the infrequency of a activity or event."
+      GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
+      Examples:
+      - Question: "\u79C1\u306F\u6620\u753B\u3092____\u898B\u307E\u305B\u3093\u3002"
+        Answer: "\u305C\u3093\u305C\u3093"
+        Translation: I never watch movies.
+        Hint: Never
+        GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
+      - Question: "\u9031\u672B\u306F____\u51FA\u304B\u3051\u307E\u305B\u3093\u3002"
+        Answer: "\u3042\u307E\u308A"
+        Translation: I don't go out very often on weekends.
+        Hint: Infrequently, Rarely
+        GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
+      - Question: "\u65E5\u672C\u306E\u97F3\u697D\u3092____\u805E\u304D\u307E\u305B\u3093\u3002"
+        Answer: "\u305C\u3093\u305C\u3093"
+        Translation: I never listen to Japanese music.
+        Hint: Never
+        GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
+      - Question: "\u671D\u306F____\u30B3\u30FC\u30D2\u30FC\u3092\u98F2\u307F\u307E\u305B\u3093\u3002"
+        Answer: "\u3042\u307E\u308A"
+        Translation: I don't drink coffee very often in the morning.
+        Hint: Infrequently, Rarely
+        GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
+      - Question: "\u30C6\u30EC\u30D3\u3092____\u898B\u307E\u305B\u3093\u3002"
+        Answer: "\u305C\u3093\u305C\u3093"
+        Translation: I don't watch TV at all.
+        Hint: Never
+        GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
+      - Question: "\u79C1\u306F\u3042\u307E\u308A\u30C6\u30EC\u30D3\u3092____\u3002"
+        Answer: "\u307F\u307E\u305B\u3093"
+        Translation: I don't watch TV very often.
+        Hint: "Infrequently, Rarely (\u307F\u308B)"
+        GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
+      - Question: "\u65E5\u66DC\u65E5\u306F\u305C\u3093\u305C\u3093____\u3002"
+        Answer: "\u3079\u3093\u304D\u3087\u3046\u3057\u307E\u305B\u3093"
+        Translation: I never study on Sundays.
+        Hint: "Never (\u3079\u3093\u304D\u3087\u3046\u3059\u308B)"
+        GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
+      - Question: "\u79C1\u306F\u3042\u307E\u308A\u672C\u3092____\u3002"
+        Answer: "\u3088\u307F\u307E\u305B\u3093"
+        Translation: I don't read books very often.
+        Hint: "Infrequently, Rarely (\u3088\u3080)"
+        GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
+      - Question: "\u591C\u306F\u305C\u3093\u305C\u3093\u30B3\u30FC\u30D2\u30FC\u3092____\u3002"
+        Answer: "\u305F\u3079\u307E\u305B\u3093"
+        Translation: I never drink coffee at night.
+        Hint: "Never (\u305F\u3079\u308B)"
+        GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
+      - Question: "\u9031\u672B\u306F\u3042\u307E\u308A\u6599\u7406\u3092____\u3002"
+        Answer: "\u3057\u307E\u305B\u3093"
+        Translation: I don't cook very often on weekends.
+        Hint: "Infrequently, Rarely (\u3059\u308B)"
+        GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
+    - Kana: "\u307E\u305B\u3093\u304B"
+      Kanji: 
+      Explanation: is an expression that is used after verbs as an invitation. It
+        basically translates to 'won't you do (A) with me?'.
+      GUID: 0250798c-6f17-4bbe-a610-a0e977cc49d0
+      Examples:
+      - Question: "\u5BFF\u53F8\u3092\u98DF\u3079\u306B_____?"
+        Answer: "\u3044\u304D\u307E\u305B\u3093\u304B"
+        Translation: Won't you go eat sushi (with me)?
+        Hint: "Used after verbs as an invitation  (\u3044\u304F)"
+        GUID: 0250798c-6f17-4bbe-a610-a0e977cc49d0
+      - Question: "\u30B5\u30C3\u30AB\u30FC\u3092____?"
+        Answer: "\u3057\u307E\u305B\u3093\u304B"
+        Translation: 'Won''t you play soccer (with me)? '
+        Hint: "Used after verbs as an invitation (\u3059\u308B)"
+        GUID: 0250798c-6f17-4bbe-a610-a0e977cc49d0
+      - Question: "\u4E00\u7DD2\u306B\u6587\u6CD5\u3092\u52C9\u5F37____?"
+        Answer: "\u3057\u307E\u305B\u3093\u304B"
+        Translation: Won't you study grammar with me?
+        Hint: "Used after verbs as an invitation (\u3059\u308B)"
+        GUID: 0250798c-6f17-4bbe-a610-a0e977cc49d0
+      - Question: "\u304A\u98A8\u5442\u306B\u4E00\u7DD2\u306B____?"
+        Answer: "\u306F\u3044\u308A\u307E\u305B\u3093\u304B"
+        Translation: 'Won''t you take a bath with me? '
+        Hint: "Used after verbs as an invitation (\u306F\u3044\u308B)"
+        GUID: 0250798c-6f17-4bbe-a610-a0e977cc49d0
+      - Question: "\u91D1\u66DC\u65E5\u306B\u3001\u8CB7\u3044\u7269\u306B____?"
+        Answer: "\u3044\u304D\u307E\u305B\u3093\u304B"
+        Translation: Won't you go shopping (with me) on Friday?
+        Hint: "Used after verbs as an invitation (\u3044\u304F)"
+        GUID: 0250798c-6f17-4bbe-a610-a0e977cc49d0
     GrammerExamples:
     - Question: "\u5BFF\u53F8\u3092\u98DF\u3079\u306B_____?"
       Answer: "\u3044\u304D\u307E\u305B\u3093\u304B"
       Translation: Won't you go eat sushi (with me)?
       Hint: "Used after verbs as an invitation  (\u3044\u304F)"
-      Key: "\u307E\u305B\u3093\u304B"
+      GUID: 0250798c-6f17-4bbe-a610-a0e977cc49d0
     - Question: "\u30B5\u30C3\u30AB\u30FC\u3092____?"
       Answer: "\u3057\u307E\u305B\u3093\u304B"
       Translation: 'Won''t you play soccer (with me)? '
       Hint: "Used after verbs as an invitation (\u3059\u308B)"
-      Key: "\u307E\u305B\u3093\u304B"
+      GUID: 0250798c-6f17-4bbe-a610-a0e977cc49d0
     - Question: "\u4E00\u7DD2\u306B\u6587\u6CD5\u3092\u52C9\u5F37____?"
       Answer: "\u3057\u307E\u305B\u3093\u304B"
       Translation: Won't you study grammar with me?
       Hint: "Used after verbs as an invitation (\u3059\u308B)"
-      Key: "\u307E\u305B\u3093\u304B"
+      GUID: 0250798c-6f17-4bbe-a610-a0e977cc49d0
     - Question: "\u304A\u98A8\u5442\u306B\u4E00\u7DD2\u306B____?"
       Answer: "\u306F\u3044\u308A\u307E\u305B\u3093\u304B"
       Translation: 'Won''t you take a bath with me? '
       Hint: "Used after verbs as an invitation (\u306F\u3044\u308B)"
-      Key: "\u307E\u305B\u3093\u304B"
+      GUID: 0250798c-6f17-4bbe-a610-a0e977cc49d0
     - Question: "\u91D1\u66DC\u65E5\u306B\u3001\u8CB7\u3044\u7269\u306B____?"
       Answer: "\u3044\u304D\u307E\u305B\u3093\u304B"
       Translation: Won't you go shopping (with me) on Friday?
       Hint: "Used after verbs as an invitation (\u3044\u304F)"
-      Key: "\u307E\u305B\u3093\u304B"
+      GUID: 0250798c-6f17-4bbe-a610-a0e977cc49d0
     - Question: "\u6F22\u5B57__\u899A\u3048\u308B\u3002"
       Answer: "\u3092"
       Translation: To memorize kanji. (object marker)
       Hint: Object marking particle
-      Key: "\u3092"
+      GUID: 51c1eb53-3b74-40df-bdba-57a79749e28f
     - Question: "\u4F55__\u98DF\u3079\u307E\u3059\u304B\u3002"
       Answer: "\u3092"
       Translation: What will you have to eat? (object marker)
       Hint: Object marking particle
-      Key: "\u3092"
+      GUID: 51c1eb53-3b74-40df-bdba-57a79749e28f
     - Question: "\u30D0\u30BF\u30FC__\u98DF\u3079\u308B\u3002"
       Answer: "\u3092"
       Translation: To eat butter. (object marker)
       Hint: Object marking particle
-      Key: "\u3092"
+      GUID: 51c1eb53-3b74-40df-bdba-57a79749e28f
     - Question: "\u30B9\u30DD\u30FC\u30C4__\u898B\u308B\u3002"
       Answer: "\u3092"
       Translation: To watch sports. (object marker)
       Hint: Object marking particle
-      Key: "\u3092"
+      GUID: 51c1eb53-3b74-40df-bdba-57a79749e28f
     - Question: "\u6642\u8A08__\u898B\u308B\u3002"
       Answer: "\u3092"
       Translation: To look at the clock. (object marker)
       Hint: Object marking particle
-      Key: "\u3092"
+      GUID: 51c1eb53-3b74-40df-bdba-57a79749e28f
     - Question: "\u305D\u3053____\u5BDD\u308B\u3002"
       Answer: "\u3067"
       Translation: I sleep (at) there.
       Hint: At, In
-      Key: "\u3067"
+      GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
     - Question: "\u30DB\u30C6\u30EB____\u5BDD\u308B\u3002"
       Answer: "\u3067"
       Translation: To sleep at the hotel.
       Hint: At, In
-      Key: "\u3067"
+      GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
     - Question: "\u3053\u3053____\u66F2\u304C\u308A\u307E\u3059\u3002"
       Answer: "\u3067"
       Translation: To turn (at) here.
       Hint: At, In
-      Key: "\u3067"
+      GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
     - Question: "\u79C1\u306F\u3053\u3053____\u30B5\u30C3\u30AB\u30FC\u3092\u3059\u308B\u3002"
       Answer: "\u3067"
       Translation: I play soccer (at) here.
       Hint: At, In
-      Key: "\u3067"
+      GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
     - Question: "\u305D\u3053____\u6CF3\u304E\u307E\u3059\u304B\u3002"
       Answer: "\u3067"
       Translation: Will you swim (at) there?
       Hint: At, In
-      Key: "\u3067"
+      GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
     - Question: "\u79C1\u306F\u3053\u3053____\u30D4\u30B6\u3092\u98DF\u3079\u308B\u3002"
       Answer: "\u3067"
       Translation: I eat pizza here. (At this place)
       Hint: At, In
-      Key: "\u3067"
+      GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
     - Question: "\u79C1\u306F\u90E8\u5C4B____\u5BDD\u308B\u3002"
       Answer: "\u3067"
       Translation: I sleep in my room.
       Hint: At, In
-      Key: "\u3067"
+      GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
     - Question: "\u5F7C\u306F\u516C\u5712____\u30D0\u30FC\u30D9\u30AD\u30E5\u30FC\u3092\u3059\u308B\u3002"
       Answer: "\u3067"
       Translation: He BBQs at the park.
       Hint: At, In
-      Key: "\u3067"
+      GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
     - Question: "\u5F7C\u306F\u90E8\u5C4B____\u3044\u307E\u3059\u3088\u3002"
       Answer: "\u306B"
       Translation: He is in his room.
       Hint: In, At, To, For, On
-      Key: "\u306B"
+      GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
     - Question: "\u79C1\u306F\u5BB6____\u3044\u307E\u3059\u3002"
       Answer: "\u306B"
       Translation: I'm at home.
       Hint: In, At, To, For, On
-      Key: "\u306B"
+      GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
     - Question: "\u516C\u5712____\u884C\u304F\u3002"
       Answer: "\u306B"
       Translation: To go to the park.
       Hint: In, At, To, For, On
-      Key: "\u306B"
+      GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
     - Question: "\u79C1\u306F\u8A95\u751F\u65E5____\u30B1\u30FC\u30AD\u3092\u98DF\u3079\u308B\u3002"
       Answer: "\u306B"
       Translation: I will eat cake for my birthday.
       Hint: In, At, To, For, On
-      Key: "\u306B"
+      GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
     - Question: "\u30D0\u30B9____\u4E57\u308B\u3002"
       Answer: "\u306B"
       Translation: To ride on the bus.
       Hint: In, At, To, For, On
-      Key: "\u306B"
+      GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
     - Question: "\u30DE\u30F3\u30B7\u30E7\u30F3____\u4F4F\u3080\u3002"
       Answer: "\u306B"
       Translation: To live in an apartment.
       Hint: In, At, To, For, On
-      Key: "\u306B"
+      GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
     - Question: "\u65C5\u9928____\u6CCA\u307E\u308B\u3002"
       Answer: "\u306B"
       Translation: To stay at a Japanese inn.
       Hint: In, At, To, For, On
-      Key: "\u306B"
+      GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
     - Question: "\u5F7C\u306F\u3042\u305D\u3053____\u3044\u307E\u3059\u3002"
       Answer: "\u306B"
       Translation: He is at that place over there.
       Hint: In, At, To, For, On
-      Key: "\u306B"
+      GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
     - Question: "\u3053\u3053____\u672C\u3092\u7F6E\u304F\u3002"
       Answer: "\u306B"
       Translation: To place a book on this place (here).
       Hint: In, At, To, For, On
-      Key: "\u306B"
+      GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
     - Question: "\u3053\u306E\u673A\u306E\u4E0A____\u5EA7\u308B\u3002"
       Answer: "\u306B"
       Translation: To sit on this desk.
       Hint: In, At, To, For, On
-      Key: "\u306B"
+      GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
     - Question: "\u99C5____\u884C\u304F\u3002"
       Answer: "\u306B"
       Translation: To go to the station.
       Hint: In, At, To, For, On
-      Key: "\u306B"
+      GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
     - Question: "\u75C5\u9662____\u884C\u304F\u3002"
       Answer: "\u306B"
       Translation: To go to the hospital.
       Hint: In, At, To, For, On
-      Key: "\u306B"
+      GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
     - Question: "\u79C1\u306F\u30D5\u30E9\u30F3\u30B9\u3078\u884C\u304F\u3002"
       Answer: "\u3078"
       Translation: I will go to France.
       Hint: To, Toward
-      Key: "\u3078"
+      GUID: e402b710-83dd-47db-8c7d-4de2651561d9
     - Question: "\u660E\u65E5\u6771\u4EAC\u306B\u884C\u304F\u3002"
       Answer: "\u3078"
       Translation: I will go to Tokyo tomorrow.
       Hint: To, Toward
-      Key: "\u3078"
+      GUID: e402b710-83dd-47db-8c7d-4de2651561d9
     - Question: "\u5927\u962A\u3078\u3088\u3046\u3053\u305D\uFF01"
       Answer: "\u3078"
       Translation: Welcome to Osaka!
       Hint: To, Toward
-      Key: "\u3078"
+      GUID: e402b710-83dd-47db-8c7d-4de2651561d9
     - Question: "\uFF22\uFF30\uFF32\u30CB\u30E5\u30FC\u30B9\u3078\u3088\u3046\u3053\u305D\u3002"
       Answer: "\u3078"
       Translation: Welcome to BPR News.
       Hint: To, Toward
-      Key: "\u3078"
+      GUID: e402b710-83dd-47db-8c7d-4de2651561d9
     - Question: "\u5927\u962A\u3078\u3088\u3046\u3053\u305D\u3002"
       Answer: "\u3078"
       Translation: Welcome to Osaka.
       Hint: To, Toward
-      Key: "\u3078"
+      GUID: e402b710-83dd-47db-8c7d-4de2651561d9
     - Question: "\u3053\u3053\u3078\uFF1F"
       Answer: "\u3078"
       Translation: To here?
       Hint: To, Toward
-      Key: "\u3078"
+      GUID: e402b710-83dd-47db-8c7d-4de2651561d9
     - Question: "\u795E\u6238\u3078\u884C\u304F\u3002"
       Answer: "\u3078"
       Translation: To go to Kobe.
       Hint: To, Toward
-      Key: "\u3078"
+      GUID: e402b710-83dd-47db-8c7d-4de2651561d9
     - Question: "\u5BB6\u3078\u5E30\u308B\u3002"
       Answer: "\u3078"
       Translation: To return to one's house.
       Hint: To, Toward
-      Key: "\u3078"
+      GUID: e402b710-83dd-47db-8c7d-4de2651561d9
     - Question: "\u9053\u3078\u8D70\u308B\u3002"
       Answer: "\u3078"
       Translation: To run toward the road.
       Hint: To, Toward
-      Key: "\u3078"
+      GUID: e402b710-83dd-47db-8c7d-4de2651561d9
     - Question: "\u79C1\u306F\u6620\u753B\u3092____\u898B\u307E\u305B\u3093\u3002"
       Answer: "\u305C\u3093\u305C\u3093"
       Translation: I never watch movies.
       Hint: Never
-      Key: InfrequencyAdverbs
+      GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
     - Question: "\u9031\u672B\u306F____\u51FA\u304B\u3051\u307E\u305B\u3093\u3002"
       Answer: "\u3042\u307E\u308A"
       Translation: I don't go out very often on weekends.
       Hint: Infrequently, Rarely
-      Key: InfrequencyAdverbs
+      GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
     - Question: "\u65E5\u672C\u306E\u97F3\u697D\u3092____\u805E\u304D\u307E\u305B\u3093\u3002"
       Answer: "\u305C\u3093\u305C\u3093"
       Translation: I never listen to Japanese music.
       Hint: Never
-      Key: InfrequencyAdverbs
+      GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
     - Question: "\u671D\u306F____\u30B3\u30FC\u30D2\u30FC\u3092\u98F2\u307F\u307E\u305B\u3093\u3002"
       Answer: "\u3042\u307E\u308A"
       Translation: I don't drink coffee very often in the morning.
       Hint: Infrequently, Rarely
-      Key: InfrequencyAdverbs
+      GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
     - Question: "\u30C6\u30EC\u30D3\u3092____\u898B\u307E\u305B\u3093\u3002"
       Answer: "\u305C\u3093\u305C\u3093"
       Translation: I don't watch TV at all.
       Hint: Never
-      Key: InfrequencyAdverbs
+      GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
     - Question: "\u79C1\u306F\u3042\u307E\u308A\u30C6\u30EC\u30D3\u3092____\u3002"
       Answer: "\u307F\u307E\u305B\u3093"
       Translation: I don't watch TV very often.
       Hint: "Infrequently, Rarely (\u307F\u308B)"
-      Key: InfrequencyAdverbs
+      GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
     - Question: "\u65E5\u66DC\u65E5\u306F\u305C\u3093\u305C\u3093____\u3002"
       Answer: "\u3079\u3093\u304D\u3087\u3046\u3057\u307E\u305B\u3093"
       Translation: I never study on Sundays.
       Hint: "Never (\u3079\u3093\u304D\u3087\u3046\u3059\u308B)"
-      Key: InfrequencyAdverbs
+      GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
     - Question: "\u79C1\u306F\u3042\u307E\u308A\u672C\u3092____\u3002"
       Answer: "\u3088\u307F\u307E\u305B\u3093"
       Translation: I don't read books very often.
       Hint: "Infrequently, Rarely (\u3088\u3080)"
-      Key: InfrequencyAdverbs
+      GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
     - Question: "\u591C\u306F\u305C\u3093\u305C\u3093\u30B3\u30FC\u30D2\u30FC\u3092____\u3002"
       Answer: "\u305F\u3079\u307E\u305B\u3093"
       Translation: I never drink coffee at night.
       Hint: "Never (\u305F\u3079\u308B)"
-      Key: InfrequencyAdverbs
+      GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
     - Question: "\u9031\u672B\u306F\u3042\u307E\u308A\u6599\u7406\u3092____\u3002"
       Answer: "\u3057\u307E\u305B\u3093"
       Translation: I don't cook very often on weekends.
       Hint: "Infrequently, Rarely (\u3059\u308B)"
-      Key: InfrequencyAdverbs
+      GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
     - Question: "\u65E5\u66DC\u65E5____\u6620\u753B\u3092\u898B\u307E\u3059\u3002"
       Answer: "\u306B"
       Translation: I watch a movie on Sunday.
       Hint: "Time References (\u306B or _)"
-      Key: TimeReference
+      GUID: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
     - Question: "7\u6642____\u671D\u3054\u306F\u3093\u3092\u98DF\u3079\u307E\u3059\u3002"
       Answer: "\u306B"
       Translation: I eat breakfast at 7:00.
       Hint: "Time References (\u306B or _)"
-      Key: TimeReference
+      GUID: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
     - Question: "9\u6708____\u65E5\u672C\u3078\u884C\u304D\u307E\u3059\u3002"
       Answer: "\u306B"
       Translation: I will go to Japan in September.
       Hint: "Time References (\u306B or _)"
-      Key: TimeReference
+      GUID: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
     - Question: "\u4ECA\u65E5____\u6620\u753B\u3092\u898B\u307E\u3059\u3002"
       Answer: _
       Translation: I will watch a movie today.
       Hint: "Time References (\u306B or _)"
-      Key: TimeReference
+      GUID: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
     - Question: "\u660E\u65E5____\u5B66\u6821\u3078\u884C\u304D\u307E\u3059\u3002"
       Answer: _
       Translation: I will go to school tomorrow.
       Hint: "Time References (\u306B or _)"
-      Key: TimeReference
+      GUID: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
     - Question: "\u6BCE\u65E5____\u65E5\u672C\u8A9E\u3092\u52C9\u5F37\u3057\u307E\u3059\u3002"
       Answer: _
       Translation: I study Japanese every day.
       Hint: "Time References (\u306B or _)"
-      Key: TimeReference
+      GUID: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
     KoSoDoAs: []

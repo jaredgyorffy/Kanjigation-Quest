@@ -82,21 +82,18 @@ VisualElement {
 }
 
 .BigButton:active {
-    color: rgb(0, 0, 0);
     transition-duration: 0.5s;
     transition-timing-function: ease-out-back;
-    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/BlackWhiteUISheet.png?fileID=-215924339&guid=521c2714e2143f743aa3c488f5e0232f&type=3#BlackWhiteUISheet_32");
-    background-color: rgba(0, 0, 0, 0);
     bottom: -2px;
     right: -2px;
 }
 
 .Pressed {
-    color: rgb(0, 0, 0);
     transition-duration: 0.1s;
     transition-timing-function: ease-out-back;
     background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/BlackWhiteUISheet.png?fileID=-215924339&guid=521c2714e2143f743aa3c488f5e0232f&type=3#BlackWhiteUISheet_32");
     background-color: rgba(0, 0, 0, 0);
+    color: rgb(0, 0, 0);
 }
 
 .unity-progress-bar__progress {

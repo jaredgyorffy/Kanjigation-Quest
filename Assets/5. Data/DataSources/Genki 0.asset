@@ -43,27 +43,32 @@ MonoBehaviour:
       meaning:
       - Thank you
       - Thanks
+      guid: cae56d0d-9e39-4fb3-aa9b-0f32b6b022d0
     - kana: "\u3042\u308A\u304C\u3068\u3046\u3054\u3056\u3044\u307E\u3059"
       kanji: 
       meaningFull: Thank you (polite), Thank you
       meaning:
       - Thank you (polite)
       - Thank you
+      guid: 9ed2296b-df0f-4ea6-86ba-4bf4b5a009a9
     - kana: "\u3044\u3044\u3048"
       kanji: 
       meaningFull: No, Not at all
       meaning:
       - No
       - Not at all
+      guid: c2d78dbe-c576-4369-b9d8-7335002107c7
     - kana: "\u3044\u305F\u3060\u304D\u307E\u3059"
       kanji: 
-      meaningFull: 'Thank you for the meal (before eating), Thank you for the meal,
-        Lets eat, expression of gratitude before meals, '
+      meaningFull: Thank you for the meal (before eating), Thank you for the meal,
+        Lets eat, expression of gratitude before meals, I recieve this meal
       meaning:
       - Thank you for the meal (before eating)
       - Thank you for the meal
       - Lets eat
       - expression of gratitude before meals
+      - I recieve this meal
+      guid: cafe1fe9-b501-4e1c-a169-45bd60602f85
     - kana: "\u3044\u3063\u3066\u304D\u307E\u3059"
       kanji: 
       meaningFull: "I\u2019ll go and come back,  I'm off, see you later"
@@ -71,6 +76,7 @@ MonoBehaviour:
       - "I\u2019ll go and come back"
       - I'm off
       - see you later
+      guid: f3556f2b-2b7e-4a3f-aa06-c216fe0be637
     - kana: "\u3044\u3063\u3066\u3089\u3063\u3057\u3083\u3044"
       kanji: "\u884C\u3063\u3066\u3089\u3063\u3057\u3083\u3044"
       meaningFull: Please go and come back, have a good day, take care, see you
@@ -79,30 +85,36 @@ MonoBehaviour:
       - have a good day
       - take care
       - see you
+      guid: 04d2521c-01c3-4c43-958d-a63340e7bd1c
     - kana: "\u304A\u304B\u3048\u308A\u306A\u3055\u3044"
       kanji: 
-      meaningFull: Welcome home, I'm back
+      meaningFull: Welcome home, I'm back, I am back
       meaning:
       - Welcome home
       - I'm back
+      - I am back
+      guid: 1bfca4b9-6a22-4782-8b05-05116774e155
     - kana: "\u304A\u306F\u3088\u3046"
       kanji: 
       meaningFull: Good morning (casual), good morning
       meaning:
       - Good morning (casual)
       - good morning
+      guid: 2442c6c1-7198-42ea-9f69-54ff62c02f8f
     - kana: "\u304A\u306F\u3088\u3046\u3054\u3056\u3044\u307E\u3059"
       kanji: 
       meaningFull: Good morning (polite),  good morning
       meaning:
       - Good morning (polite)
       - good morning
+      guid: de48063f-b99e-43da-a5a3-b61b18f22af4
     - kana: "\u304A\u3084\u3059\u307F\u306A\u3055\u3044"
       kanji: 
       meaningFull: Good night, goodnight
       meaning:
       - Good night
       - goodnight
+      guid: 334b7298-84fd-49d8-a1a0-a53e88218596
     - kana: "\u3054\u3061\u305D\u3046\u3055\u307E\u3067\u3057\u305F"
       kanji: 
       meaningFull: Thank you for the meal (after eating), Thank you for the meal,
@@ -115,6 +127,7 @@ MonoBehaviour:
       - That was a delicious meal
       - thanks for the food
       - what a wonderful meal
+      guid: 506dca35-7664-4a4f-a499-0d62a7824fd1
     - kana: "\u3053\u3093\u306B\u3061\u306F"
       kanji: 
       meaningFull: Good afternoon, hello, good day, daytime greeting
@@ -123,11 +136,13 @@ MonoBehaviour:
       - hello
       - good day
       - daytime greeting
+      guid: 79dd8351-d58d-4700-be51-cfa6ae0b41ae
     - kana: "\u3053\u3093\u3070\u3093\u306F"
       kanji: 
       meaningFull: Good evening
       meaning:
       - Good evening
+      guid: 3f3258d8-b60c-4f54-8be2-3ebc924e8ff0
     - kana: "\u3055\u3088\u3046\u306A\u3089"
       kanji: 
       meaningFull: Good-bye, goodbye, bye
@@ -135,6 +150,7 @@ MonoBehaviour:
       - Good-bye
       - goodbye
       - bye
+      guid: 04e9ec72-1d9e-4e8a-a635-199ebb0464dd
     - kana: "\u3059\u307F\u307E\u305B\u3093"
       kanji: 
       meaningFull: "Excuse me,  I\u2019m sorry, thank you, sorry"
@@ -143,11 +159,14 @@ MonoBehaviour:
       - "I\u2019m sorry"
       - thank you
       - sorry
+      guid: d35e7001-904f-4140-ac77-6fddb96da40c
     - kana: "\u305F\u3060\u3044\u307E"
       kanji: 
-      meaningFull: "I\u2019m home"
+      meaningFull: "I\u2019m home, I am home"
       meaning:
       - "I\u2019m home"
+      - I am home
+      guid: e2fb6343-5d1b-42d8-af81-314d73b42a4b
     - kana: "\u3067\u3059"
       kanji: 
       meaningFull: 'I am, it is, politeness marker, be, is, '
@@ -157,6 +176,7 @@ MonoBehaviour:
       - politeness marker
       - be
       - is
+      guid: 82b62aaf-6843-4633-b5cd-eac57c7f49bc
     - kana: "\u306F\u3058\u3081\u307E\u3057\u3066"
       kanji: 
       meaningFull: How do you do, I am glad to meet you, Nice to meet you,
@@ -164,6 +184,7 @@ MonoBehaviour:
       - How do you do
       - I am glad to meet you
       - Nice to meet you
+      guid: 40db33ca-ed39-4b8d-875c-48a4d3c69ccd
     - kana: "\u3088\u308D\u3057\u304F\u304A\u306D\u304C\u3044\u3057\u307E\u3059"
       kanji: "\u3088\u308D\u3057\u304F\u304A\u9858\u3044\u3057\u307E\u3059"
       meaningFull: Nice to meet you, I look forward to working with you, Be Kind
@@ -174,15 +195,9 @@ MonoBehaviour:
       - Be Kind to me
       - Please help me
       - Please take care of me
+      guid: b1acd3eb-1c62-4091-bdbe-e90bf81824e5
     AdverbList: []
-    ReadingList:
-    - kana: "\u304D\u3087\u3046\u306F\u3044\u3044\u3067\u3059"
-      answer: Today is good.
-      key: Today is good.
-      answers:
-      - Today is bad.
-      - Yesterday was good
-      - Tomorrow will be good.
+    ReadingList: []
     GrammerList: []
     GrammerExamples: []
     KoSoDoAs: []

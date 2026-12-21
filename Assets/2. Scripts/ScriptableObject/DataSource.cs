@@ -17,6 +17,7 @@ public class DataSource : ScriptableObject
         AddAnswersAdverbs();
         AddAnswersExpressions();
         AddAnswersReading();
+        PopulateGrammerExamples();
     }
 
     public void AddAnswersNouns()
@@ -94,16 +95,14 @@ public class DataSource : ScriptableObject
         }
     }
 
-    [Button]
     public void PopulateGrammerExamples()
     {
-        VocabData.GrammerList.Clear();
         foreach (GrammerExample example in VocabData.GrammerExamples)
         {
             bool containsKey = false;
             foreach (var grammer in VocabData.GrammerList)
             {
-                if (grammer.Key == example.Key)
+                if (grammer.GUID == example.GUID)
                 {
                     grammer.Examples.Add(example);
                     containsKey = true;
@@ -114,7 +113,8 @@ public class DataSource : ScriptableObject
             {
                 continue;
             }
-            Grammer newGrammer = new Grammer(example.Answer, example.Answer, example.Key, example.GUID);
+
+            Grammer newGrammer = new Grammer(example.Answer, example.Answer, "", example.GUID);
             newGrammer.Examples = new();
             newGrammer.Examples.Add(example);
             VocabData.GrammerList.Add(newGrammer);

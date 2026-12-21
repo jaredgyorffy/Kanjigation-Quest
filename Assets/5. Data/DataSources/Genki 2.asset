@@ -78,6 +78,7 @@ MonoBehaviour:
       - over there
       - there
       - that place
+      guid: 54037438-1c7a-426d-a151-20f750cf951f
     - kana: "\u3042\u308C"
       kanji: 
       meaningFull: that one (over there), that one over there, that one
@@ -85,23 +86,27 @@ MonoBehaviour:
       - that one (over there)
       - that one over there
       - that one
+      guid: 648dbdf1-804b-4572-82db-cfb441f0fd3e
     - kana: "\u3044\u304F\u3089"
       kanji: 
       meaningFull: how much (does it cost), how much
       meaning:
       - how much (does it cost)
       - how much
+      guid: bbbe2273-f29f-4752-8f1e-4204ffdefab9
     - kana: "\u3048\u3044\u3054"
       kanji: "\u82F1\u8A9E"
       meaningFull: English language, english
       meaning:
       - English language
       - english
+      guid: 7870e156-93e4-4c3a-9703-a2443a6e185a
     - kana: "\u304B\u3055"
       kanji: "\u5098"
       meaningFull: umbrella
       meaning:
       - umbrella
+      guid: 9d32d204-f303-458f-8a24-411ef014d4d9
     - kana: "\u304B\u3070\u3093"
       kanji: 
       meaningFull: bag, satchel, briefcase, basket
@@ -110,32 +115,38 @@ MonoBehaviour:
       - satchel
       - briefcase
       - basket
+      guid: c02947c4-8166-4b06-826e-ff873a303785
     - kana: "\u304E\u3093\u3053\u3046"
       kanji: "\u9280\u884C"
       meaningFull: bank
       meaning:
       - bank
+      guid: 2b51d73a-cebc-499e-8b91-e136c14b09b1
     - kana: "\u304F\u3064"
       kanji: "\u9774"
       meaningFull: shoes
       meaning:
       - shoes
+      guid: dda9af6b-3024-4adc-98bf-f6c17bcc11f4
     - kana: "\u3053\u3053"
       kanji: 
       meaningFull: here
       meaning:
       - here
+      guid: c7bb1a00-9848-4e55-af59-88aa2a243f10
     - kana: "\u3053\u308C"
       kanji: 
       meaningFull: this one, this
       meaning:
       - this one
       - this
+      guid: 91c20bf6-0129-4ec5-89c5-7f5ffcf75bab
     - kana: "\u30B3\u30F3\u30D3\u30CB"
       kanji: 
       meaningFull: convenience store
       meaning:
       - convenience store
+      guid: c48db585-090a-471f-b50d-6f5197f66a15
     - kana: "\u3055\u3044\u3075"
       kanji: "\u8CA1\u5E03"
       meaningFull: wallet, purse, handbag
@@ -143,26 +154,31 @@ MonoBehaviour:
       - wallet
       - purse
       - handbag
+      guid: 61cabaaa-b93f-43e7-a615-513540539190
     - kana: "\u3055\u304B\u306A"
       kanji: "\u9B5A"
       meaningFull: fish
       meaning:
       - fish
+      guid: 7d243335-1490-4d83-bcc0-bdacf9898fb4
     - kana: "\u30B8\u30FC\u30F3\u30BA"
       kanji: 
       meaningFull: jeans
       meaning:
       - jeans
+      guid: 97a54044-516a-452e-91d5-5e4f893635cc
     - kana: "\u3058\u3066\u3093\u3057\u3083"
       kanji: "\u81EA\u8EE2\u8ECA"
       meaningFull: bicycle
       meaning:
       - bicycle
+      guid: 0d62c919-b577-4713-b5b7-c6240173f8e4
     - kana: "\u3057\u3093\u3076\u3093"
       kanji: "\u65B0\u805E"
       meaningFull: newspaper
       meaning:
       - newspaper
+      guid: 61f00f85-6635-4e54-9ca9-758103f64436
     - kana: "\u30B9\u30DE\u30DB"
       kanji: 
       meaningFull: smartphone, mobile, celphone, cellphone
@@ -171,11 +187,13 @@ MonoBehaviour:
       - mobile
       - celphone
       - cellphone
+      guid: 2ea5600f-8b33-4e08-a270-812549bb91c9
     - kana: "\u305D\u3053"
       kanji: 
       meaningFull: there
       meaning:
       - there
+      guid: 4ae8e950-feb1-43a6-9acf-f19d0d7518c2
     - kana: "\u305D\u308C"
       kanji: 
       meaningFull: that one, there, that
@@ -183,17 +201,20 @@ MonoBehaviour:
       - that one
       - there
       - that
+      guid: 5a6446e9-0915-439a-bea2-da6be1b4dd76
     - kana: "\u3060\u308C"
       kanji: 
       meaningFull: who
       meaning:
       - who
+      guid: bd7af557-debe-4754-bb75-25e2e2329f36
     - kana: "\u30C6\u30A3\u30FC\u30B7\u30E3\u30C4"
       kanji: "\uFF34\u30B7\u30E3\u30C4"
       meaningFull: T-shirt, tshirt
       meaning:
       - T-shirt
       - tshirt
+      guid: a5a28ca4-3db7-4261-ae24-d16cd4e79336
     - kana: "\u30C8\u30A4\u30EC"
       kanji: 
       meaningFull: toilet, restroom, bathroom, washroom
@@ -202,23 +223,27 @@ MonoBehaviour:
       - restroom
       - bathroom
       - washroom
+      guid: 65cffb6a-8812-4bb9-b202-3d7151b24498
     - kana: "\u3068\u3051\u3044"
       kanji: "\u6642\u8A08"
       meaningFull: watch, clock
       meaning:
       - watch
       - clock
+      guid: b5dd7bc8-c429-4c55-acc8-9136bda054d1
     - kana: "\u3069\u3053"
       kanji: 
       meaningFull: where, what place
       meaning:
       - where
       - what place
+      guid: 3e1a32c5-c9ec-428c-9985-5251f61acf98
     - kana: "\u3068\u3057\u3087\u304B\u3093"
       kanji: "\u56F3\u66F8\u9928"
       meaningFull: library
       meaning:
       - library
+      guid: 6d2ac26e-92d5-47ae-b7d4-5fba927a9a09
     - kana: "\u3069\u308C"
       kanji: 
       meaningFull: which (of three or more), which one, which, whichever
@@ -227,16 +252,19 @@ MonoBehaviour:
       - which one
       - which
       - whichever
+      guid: d73c9052-10f9-46e5-aee2-ffb903c97996
     - kana: "\u3068\u3093\u304B\u3064"
       kanji: 
       meaningFull: pork cutlet
       meaning:
       - pork cutlet
+      guid: faad7191-caaf-42c0-8b40-b9d2f0f3383a
     - kana: "\u306B\u304F"
       kanji: "\u8089"
       meaningFull: meat
       meaning:
       - meat
+      guid: 3d049ef6-34cc-4b6f-b526-c47c06f62b4f
     - kana: "\u30CE\u30FC\u30C8"
       kanji: 
       meaningFull: notebook, copy-book, exercise book, note, notebook pc
@@ -246,84 +274,100 @@ MonoBehaviour:
       - exercise book
       - note
       - notebook pc
+      guid: d2bbfa8b-e96a-4225-91bc-f5c57cc6fe5e
     - kana: "\u30DA\u30F3"
       kanji: 
       meaningFull: pen
       meaning:
       - pen
+      guid: 529b5dcf-fefd-4036-9ae9-e4c3edd5d244
     - kana: "\u307C\u3046\u3057"
       kanji: "\u5E3D\u5B50"
       meaningFull: hat, cap
       meaning:
       - hat
       - cap
+      guid: 7a1a6342-85e6-40b9-93e1-0b1d683eb720
     - kana: "\u30E1\u30CB\u30E5\u30FC"
       kanji: 
       meaningFull: menu
       meaning:
       - menu
+      guid: 4d70947e-fdc0-41b5-8159-3c3abc79eaf7
     - kana: "\u3084\u3055\u3044"
       kanji: "\u91CE\u83DC"
       meaningFull: vegetable
       meaning:
       - vegetable
+      guid: 69edfa77-7d80-4734-a554-054038a7866f
     - kana: "\u3086\u3046\u3073\u3093\u304D\u3087\u304F"
       kanji: "\u90F5\u4FBF\u5C40"
       meaningFull: post office
       meaning:
       - post office
+      guid: ab25320b-1a67-4903-aa47-414d484911e3
     - kana: "\u307B\u3093"
       kanji: "\u672C"
       meaningFull: book
       meaning:
       - book
+      guid: 828a1a33-e25c-46fa-bb75-2b44ca50d18e
     - kana: "\u3051\u3057\u30B4\u30E0"
       kanji: "\u6D88\u3057\u30B4\u30E0"
       meaningFull: eraser
       meaning:
       - eraser
+      guid: f10cf00f-81a3-4e10-979b-aa5f3812a4c9
     - kana: "\u3053\u304F\u3070\u3093"
       kanji: "\u9ED2\u677F"
       meaningFull: blackboard
       meaning:
       - blackboard
+      guid: 19a3ac67-f8bd-4f0d-ab98-77d1ac1394d9
     - kana: "\u3058\u3057\u3087"
       kanji: "\u8F9E\u66F8"
       meaningFull: dictionary
       meaning:
       - dictionary
+      guid: 3a4eb6e8-9bce-45be-8b15-4eb01da6f62a
     - kana: "\u30AB\u30FC\u30C6\u30F3"
       kanji: 
       meaningFull: curtain
       meaning:
       - curtain
+      guid: 45b73cdc-7bee-47b4-8cf0-a9cdace99a9e
     - kana: "\u3044\u3059"
       kanji: 
       meaningFull: chair
       meaning:
       - chair
+      guid: 8298697f-3f3a-4791-a1f6-119ba90213c2
     - kana: "\u3064\u304F\u3048"
       kanji: "\u673A"
       meaningFull: desk
       meaning:
       - desk
+      guid: a240e99b-160e-4f61-9762-c12bbb29effa
     - kana: "\u3067\u3093\u304D"
       kanji: "\u96FB\u6C17"
       meaningFull: electricity, light
       meaning:
       - electricity
       - light
+      guid: 0ce89425-aa12-4f8c-9f08-8f10788266f2
     - kana: "\u307E\u3069"
       kanji: "\u7A93"
       meaningFull: window
       meaning:
       - window
+      guid: 754c2b3d-4ef8-43d3-bf42-72a11fe4c1cb
     - kana: "\u30C9\u30A2"
       kanji: 
       meaningFull: door (Western-style), door
       meaning:
       - door (Western-style)
       - door
+      guid: 0e64fce7-e045-41e6-b84c-ba6aa6ab8d1f
     AdjectiveList:
     - kana: "\u304A\u3044\u3057\u3044"
       kanji: 
@@ -333,6 +377,7 @@ MonoBehaviour:
       - delicious
       - tasty
       - sweet
+      guid: 3dd9a228-4e21-43a1-9dd1-49006ee281cf
       politePast: 
       standardPast: 
       standardNonpastNegative: 
@@ -347,6 +392,7 @@ MonoBehaviour:
       - expensive
       - high
       - tall
+      guid: af540cfc-8df7-45dc-9e78-6647b959f65b
       politePast: 
       standardPast: 
       standardNonpastNegative: 
@@ -359,6 +405,7 @@ MonoBehaviour:
       meaningFull: yen
       meaning:
       - yen
+      guid: c32f770e-0c3f-4264-b26f-129ab9b1ba0e
     - kana: "\u3042\u306E"
       kanji: 
       meaningFull: that . . . (over there), that over there, that
@@ -366,18 +413,21 @@ MonoBehaviour:
       - that . . . (over there)
       - that over there
       - that
+      guid: 081f80f1-130b-43c2-a158-ef6d6fe4f38c
     - kana: "\u3053\u306E"
       kanji: 
       meaningFull: this . . ., this
       meaning:
       - this . . .
       - this
+      guid: 056cfd63-72a0-4a01-ad57-0ff7aaa3b5cf
     - kana: "\u305D\u306E"
       kanji: 
       meaningFull: that . . ., That
       meaning:
       - that . . .
       - That
+      guid: 9c984d7a-d98a-4d57-ad98-e67bbe7a2565
     - kana: "\u3069\u306E"
       kanji: 
       meaningFull: Which (Prefix), which, what
@@ -385,6 +435,7 @@ MonoBehaviour:
       - Which (Prefix)
       - which
       - what
+      guid: 7f04f808-8289-4f6f-a13f-5bce3e68a883
     - kana: "\u3044\u3089\u3063\u3057\u3083\u3044\u307E\u305B"
       kanji: 
       meaningFull: Welcome (to our store)., Welcome, welcome to our store
@@ -392,11 +443,13 @@ MonoBehaviour:
       - Welcome (to our store).
       - Welcome
       - welcome to our store
+      guid: 258fb748-c44f-4633-ab95-818f78ed9590
     - kana: "\u304A\u306D\u304C\u3044\u3057\u307E\u3059"
       kanji: 
       meaningFull: please
       meaning:
       - please
+      guid: ea824072-0055-4881-b408-0167bd709353
     - kana: "\u304F\u3060\u3055\u3044"
       kanji: 
       meaningFull: Please give me, Polite request, please do for me, please give
@@ -407,6 +460,7 @@ MonoBehaviour:
       - please do for me
       - please give it to me
       - please do it for me
+      guid: e27fdbc2-3afc-47ca-aabb-0d2e6fd77a2a
     - kana: "\u3058\u3083\u3042"
       kanji: 
       meaningFull: "then (combination of \u3067 and \u306F), then, if that is the
@@ -418,6 +472,7 @@ MonoBehaviour:
       - so
       - well then
       - well
+      guid: c70bda12-b13c-4f04-aa4d-854f6403cc54
     - kana: "\u3069\u3046\u305E"
       kanji: 
       meaningFull: Please, Here it is, by all means, kindly
@@ -426,6 +481,7 @@ MonoBehaviour:
       - Here it is
       - by all means
       - kindly
+      guid: 705aef5c-af20-4b1c-9c4c-741246a25217
     - kana: "\u3069\u3046\u3082"
       kanji: 
       meaningFull: Thank you, thanks, much thanks, sorry, very sorry, quite, really,
@@ -442,9 +498,11 @@ MonoBehaviour:
       - greetings
       - hello
       - goodbye
+      guid: 0eaf3a05-b684-40e5-a700-228aade18a0f
     AdverbList: []
     ReadingList:
     - kana: "\u3053\u308C\u306F \u308F\u305F\u3057\u306E \u30DA\u30F3\u3093\u3067\u3059"
+      guid: 4cfa9d05-2249-47fe-a3df-0bf9b4096220
       answer: This is my pen
       key: This is my pen
       answers:
@@ -455,6 +513,7 @@ MonoBehaviour:
       - Is this my pen?
       - "This is Takeshi\u2019s pen"
     - kana: "\u3042\u308C\u306F \u306A\u3093\u3067\u3059\u304B"
+      guid: 49c07f1a-4b18-4c05-b77e-95fe7297c182
       answer: What is that?
       key: What is that?
       answers:
@@ -465,6 +524,7 @@ MonoBehaviour:
       - Is that a book?
       - That is my bag.
     - kana: "\u3053\u308C\u306F \u306B\u304F\u3067\u3059\u304B"
+      guid: 1fe00658-0481-4400-a101-0d9086678616
       answer: Is this meat?
       key: Is this meat?
       answers:
@@ -475,6 +535,7 @@ MonoBehaviour:
       - Where is the meat?
       - Whose meat is this?
     - kana: "\u305F\u306A\u304B\u3055\u3093\u306F \u306F\u305F\u3061\u3067\u3059"
+      guid: 07bae146-d6b8-45fb-9f02-2ae93063c422
       answer: Tanaka-san is 20 years old
       key: Tanaka-san is 20 years old
       answers:
@@ -485,6 +546,7 @@ MonoBehaviour:
       - Tanaka-san is not 20 years old
       - Tanaka-san turns 20 next year
     - kana: "\u3053\u306E\u304B\u3055\u306F \u306B\u305B\u3093\u3048\u3093\u3067\u3059"
+      guid: 19da52e2-049d-4367-aa76-16b04d37f50d
       answer: This umbrella costs 2,000 yen
       key: This umbrella costs 2,000 yen
       answers:
@@ -495,6 +557,7 @@ MonoBehaviour:
       - These umbrellas cost 2,000 yen each
       - How much does this umbrella cost?
     - kana: "\u3053\u308C\u306F \u308F\u305F\u3057\u306E \u3058\u3066\u3093\u3057\u3083\u3067\u3059"
+      guid: ca6dde1f-13a0-4263-954f-dd7d26425f6c
       answer: This is my bicycle
       key: This is my bicycle
       answers:
@@ -505,6 +568,7 @@ MonoBehaviour:
       - Is this my bicycle?
       - "This is my friend\u2019s bicycle"
     - kana: "\u3044\u3044\u3048\u3001\u306B\u307B\u3093\u3058\u3093\u3058\u3083\u306A\u3044\u3067\u3059"
+      guid: 386fa4be-47e8-4c36-9130-3eef819c3498
       answer: No, I am not Japanese
       key: No, I am not Japanese
       answers:
@@ -515,6 +579,7 @@ MonoBehaviour:
       - No, I do not speak Japanese
       - Yes, I am from Japan
     - kana: "\u3044\u3044\u3048\u3001\u3058\u3085\u3046\u304D\u3085\u3046\u3055\u3044\u3058\u3083\u306A\u3044\u3067\u3059"
+      guid: a1ea164b-1799-423c-a0a6-b35ce697c6d6
       answer: No, I am not 19 years old
       key: No, I am not 19 years old
       answers:
@@ -525,6 +590,7 @@ MonoBehaviour:
       - No, I am not a university student
       - Yes, I am 18 years old
     - kana: "\u3053\u308C\u306F \u3060\u308C\u306E \u307C\u3046\u3057\u3067\u3059\u304B"
+      guid: 31222c8d-365f-44df-9a75-489ce77dbbdb
       answer: Whose hat is this?
       key: Whose hat is this?
       answers:
@@ -535,6 +601,7 @@ MonoBehaviour:
       - This is my hat.
       - Who is wearing that hat?
     - kana: "\u3042\u308C\u306F \u3060\u308C\u306E \u304B\u3055\u3067\u3059\u304B"
+      guid: 7dc1dd1b-2b47-4a39-b113-9035c63cd8e7
       answer: Whose umbrella is that?
       key: Whose umbrella is that?
       answers:
@@ -547,227 +614,227 @@ MonoBehaviour:
     GrammerList:
     - Kana: "\u306D"
       Kanji: 
-      Key: "\u306D"
       Explanation: "\u306D is classified as a sentence ending particle in Japanese.
         \u306D is used when the speaker is looking for agreement from someone, or
         wants confirmation about something. Due to this, it is often translated as
         'right?', or 'isn't it?'. To use \u306D, simply add it to the end of almost
         any sentence."
+      GUID: 7fdcf0ef-1349-4324-93fd-bd5aaa7ae39c
       Examples:
       - Question: "\u3044\u3044\u3067\u3059___\u3002"
         Answer: "\u306D"
         Translation: That's good right?
         Hint: Agreement Indicator (sentence ending)
-        Key: "\u306D"
+        GUID: 7fdcf0ef-1349-4324-93fd-bd5aaa7ae39c
       - Question: "\u7F8E\u5473\u3057\u3044___\u3002"
         Answer: "\u306D"
         Translation: It's delicious, right?
         Hint: Agreement Indicator (sentence ending)
-        Key: "\u306D"
+        GUID: 7fdcf0ef-1349-4324-93fd-bd5aaa7ae39c
       - Question: "\u5BD2\u3044___\uFF01"
         Answer: "\u306D"
         Translation: It is cold, isn't it!
         Hint: Agreement Indicator (sentence ending)
-        Key: "\u306D"
+        GUID: 7fdcf0ef-1349-4324-93fd-bd5aaa7ae39c
       - Question: "\u3044\u3044\u8CEA\u554F\u3067\u3059___\u3002"
         Answer: "\u306D"
         Translation: That is a good question, right?
         Hint: Agreement Indicator (sentence ending)
-        Key: "\u306D"
+        GUID: 7fdcf0ef-1349-4324-93fd-bd5aaa7ae39c
       - Question: "\u81EA\u8EE2\u8ECA\u306F\u3044\u3044___\u3002\uFE0E"
         Answer: "\u306D"
         Translation: Bicycles are nice, aren't they?
         Hint: Agreement Indicator (sentence ending)
-        Key: "\u306D"
+        GUID: 7fdcf0ef-1349-4324-93fd-bd5aaa7ae39c
     - Kana: "\u3088"
       Kanji: 
-      Key: "\u3088"
       Explanation: "\u3088 is classified as a sentence ending particle in Japanese.
         In most cases, it is used to convey new information to the listener, or just
         to add a bit of emphasis. Like most sentence ending particles, it is simply
         added to the end of almost any sentence."
+      GUID: fa487baf-fbd8-454b-924f-a9387faab837
       Examples:
       - Question: "\u30C8\u30E0\u306F\u8DB3\u304C\u901F\u3044___\u3002"
         Answer: "\u3088"
         Translation: Tom has fast feet. (Tom is a fast runner)
         Hint: Emphasis indicator (Sentence ending)
-        Key: "\u3088"
+        GUID: fa487baf-fbd8-454b-924f-a9387faab837
       - Question: "\u79C1\u306F\u80CC\u304C\u9AD8\u3044___\u3002"
         Answer: "\u3088"
         Translation: I am tall.
         Hint: Emphasis indicator (Sentence ending)
-        Key: "\u3088"
+        GUID: fa487baf-fbd8-454b-924f-a9387faab837
       - Question: "\u91CE\u7403\u306F\u697D\u3057\u3044___\u3002"
         Answer: "\u3088"
         Translation: Baseball is fun.
         Hint: Emphasis indicator (Sentence ending)
-        Key: "\u3088"
+        GUID: fa487baf-fbd8-454b-924f-a9387faab837
       - Question: "\u3053\u308C\u306F\u30B1\u30FC\u30AD\u3060___\u3002"
         Answer: "\u3088"
         Translation: This is a cake.
         Hint: Emphasis indicator (Sentence ending)
-        Key: "\u3088"
+        GUID: fa487baf-fbd8-454b-924f-a9387faab837
       - Question: "\u305D\u308C\u306F\u3044\u3044___\u3002"
         Answer: "\u3088"
         Translation: That is good.
         Hint: Emphasis indicator (Sentence ending)
-        Key: "\u3088"
+        GUID: fa487baf-fbd8-454b-924f-a9387faab837
     - Kana: "\u3082"
       Kanji: 
-      Key: "\u3082"
       Explanation: "\u3082 can mean 'too/also', or 'even', or 'neither/either', depending
         on if the sentence is affirmative or negative. Multiple meanings like this
         are quite common for Japanese particles, as there is no need to use different
         words simply to agree with other statements in the sentence (unlike English)."
+      GUID: 09c6692a-82ce-48d4-8fa1-241d46e02d16
       Examples:
-      - Question: "\u3042\u306A\u305F\u3082\u30C8\u30E0\u3067\u3059\u3002"
+      - Question: "\u3042\u306A\u305F___\u30C8\u30E0\u3067\u3059\u3002"
         Answer: "\u3082"
         Translation: You are also Tom.
         Hint: Also, Too, As well, even, either, neither
-        Key: "\u3082"
-      - Question: "\u79C1\u3082\u3002"
+        GUID: 09c6692a-82ce-48d4-8fa1-241d46e02d16
+      - Question: "\u79C1___\u3002"
         Answer: "\u3082"
         Translation: Me too.
         Hint: Also, Too, As well, even, either, neither
-        Key: "\u3082"
-      - Question: "\u5F7C\u3082\u5148\u751F\u3067\u3059\u3002"
+        GUID: 09c6692a-82ce-48d4-8fa1-241d46e02d16
+      - Question: "\u5F7C___\u5148\u751F\u3067\u3059\u3002"
         Answer: "\u3082"
         Translation: He is also a teacher.
         Hint: Also, Too, As well, even, either, neither
-        Key: "\u3082"
-      - Question: "\u670D\u3082\u53E4\u3044\u3002"
+        GUID: 09c6692a-82ce-48d4-8fa1-241d46e02d16
+      - Question: "\u670D___\u53E4\u3044\u3002"
         Answer: "\u3082"
         Translation: The clothes, too, are old.
         Hint: Also, Too, As well, even, either, neither
-        Key: "\u3082"
-      - Question: "\u541B\u3082\u3001\u5FD9\u3057\u3044\u3002"
+        GUID: 09c6692a-82ce-48d4-8fa1-241d46e02d16
+      - Question: "\u541B___\u3001\u5FD9\u3057\u3044\u3002"
         Answer: "\u3082"
         Translation: You are also busy.
         Hint: Also, Too, As well, even, either, neither
-        Key: "\u3082"
+        GUID: 09c6692a-82ce-48d4-8fa1-241d46e02d16
     - Kana: "\u3060\u308C\u306E"
       Kanji: 
-      Key: "\u3060\u308C\u306E"
       Explanation: "means \u201Cwhose\u201D and it\u2019s used to ask about possession
         or ownership. When followed by a noun, it forms a question asking who something
         belongs to."
+      GUID: 7d6df423-eb1b-41a1-8716-0c077e784423
       Examples:
       - Question: "___\u304B\u3070\u3093\u3067\u3059\u304B\uFF1F"
         Answer: "\u3060\u308C\u306E"
         Translation: ' Whose bag is this?'
         Hint: Whose
-        Key: "\u3060\u308C\u306E"
+        GUID: 7d6df423-eb1b-41a1-8716-0c077e784423
       - Question: "___\u304F\u3064\u3067\u3059\u304B\uFF1F"
         Answer: "\u3060\u308C\u306E"
         Translation: Whose shoes are these?
         Hint: Whose
-        Key: "\u3060\u308C\u306E"
+        GUID: 7d6df423-eb1b-41a1-8716-0c077e784423
       - Question: "___\u30DA\u30F3\u3067\u3059\u304B\uFF1F"
         Answer: "\u3060\u308C\u306E"
         Translation: Whose pen is this?
         Hint: Whose
-        Key: "\u3060\u308C\u306E"
+        GUID: 7d6df423-eb1b-41a1-8716-0c077e784423
       - Question: "___\u672C\u3067\u3059\u304B\uFF1F "
         Answer: "\u3060\u308C\u306E"
         Translation: Whose book is this?
         Hint: Whose
-        Key: "\u3060\u308C\u306E"
+        GUID: 7d6df423-eb1b-41a1-8716-0c077e784423
     GrammerExamples:
     - Question: "\u3044\u3044\u3067\u3059___\u3002"
       Answer: "\u306D"
       Translation: That's good right?
       Hint: Agreement Indicator (sentence ending)
-      Key: "\u306D"
+      GUID: 7fdcf0ef-1349-4324-93fd-bd5aaa7ae39c
     - Question: "\u7F8E\u5473\u3057\u3044___\u3002"
       Answer: "\u306D"
       Translation: It's delicious, right?
       Hint: Agreement Indicator (sentence ending)
-      Key: "\u306D"
+      GUID: 7fdcf0ef-1349-4324-93fd-bd5aaa7ae39c
     - Question: "\u5BD2\u3044___\uFF01"
       Answer: "\u306D"
       Translation: It is cold, isn't it!
       Hint: Agreement Indicator (sentence ending)
-      Key: "\u306D"
+      GUID: 7fdcf0ef-1349-4324-93fd-bd5aaa7ae39c
     - Question: "\u3044\u3044\u8CEA\u554F\u3067\u3059___\u3002"
       Answer: "\u306D"
       Translation: That is a good question, right?
       Hint: Agreement Indicator (sentence ending)
-      Key: "\u306D"
+      GUID: 7fdcf0ef-1349-4324-93fd-bd5aaa7ae39c
     - Question: "\u81EA\u8EE2\u8ECA\u306F\u3044\u3044___\u3002\uFE0E"
       Answer: "\u306D"
       Translation: Bicycles are nice, aren't they?
       Hint: Agreement Indicator (sentence ending)
-      Key: "\u306D"
+      GUID: 7fdcf0ef-1349-4324-93fd-bd5aaa7ae39c
     - Question: "\u30C8\u30E0\u306F\u8DB3\u304C\u901F\u3044___\u3002"
       Answer: "\u3088"
       Translation: Tom has fast feet. (Tom is a fast runner)
       Hint: Emphasis indicator (Sentence ending)
-      Key: "\u3088"
+      GUID: fa487baf-fbd8-454b-924f-a9387faab837
     - Question: "\u79C1\u306F\u80CC\u304C\u9AD8\u3044___\u3002"
       Answer: "\u3088"
       Translation: I am tall.
       Hint: Emphasis indicator (Sentence ending)
-      Key: "\u3088"
+      GUID: fa487baf-fbd8-454b-924f-a9387faab837
     - Question: "\u91CE\u7403\u306F\u697D\u3057\u3044___\u3002"
       Answer: "\u3088"
       Translation: Baseball is fun.
       Hint: Emphasis indicator (Sentence ending)
-      Key: "\u3088"
+      GUID: fa487baf-fbd8-454b-924f-a9387faab837
     - Question: "\u3053\u308C\u306F\u30B1\u30FC\u30AD\u3060___\u3002"
       Answer: "\u3088"
       Translation: This is a cake.
       Hint: Emphasis indicator (Sentence ending)
-      Key: "\u3088"
+      GUID: fa487baf-fbd8-454b-924f-a9387faab837
     - Question: "\u305D\u308C\u306F\u3044\u3044___\u3002"
       Answer: "\u3088"
       Translation: That is good.
       Hint: Emphasis indicator (Sentence ending)
-      Key: "\u3088"
-    - Question: "\u3042\u306A\u305F\u3082\u30C8\u30E0\u3067\u3059\u3002"
+      GUID: fa487baf-fbd8-454b-924f-a9387faab837
+    - Question: "\u3042\u306A\u305F___\u30C8\u30E0\u3067\u3059\u3002"
       Answer: "\u3082"
       Translation: You are also Tom.
       Hint: Also, Too, As well, even, either, neither
-      Key: "\u3082"
-    - Question: "\u79C1\u3082\u3002"
+      GUID: 09c6692a-82ce-48d4-8fa1-241d46e02d16
+    - Question: "\u79C1___\u3002"
       Answer: "\u3082"
       Translation: Me too.
       Hint: Also, Too, As well, even, either, neither
-      Key: "\u3082"
-    - Question: "\u5F7C\u3082\u5148\u751F\u3067\u3059\u3002"
+      GUID: 09c6692a-82ce-48d4-8fa1-241d46e02d16
+    - Question: "\u5F7C___\u5148\u751F\u3067\u3059\u3002"
       Answer: "\u3082"
       Translation: He is also a teacher.
       Hint: Also, Too, As well, even, either, neither
-      Key: "\u3082"
-    - Question: "\u670D\u3082\u53E4\u3044\u3002"
+      GUID: 09c6692a-82ce-48d4-8fa1-241d46e02d16
+    - Question: "\u670D___\u53E4\u3044\u3002"
       Answer: "\u3082"
       Translation: The clothes, too, are old.
       Hint: Also, Too, As well, even, either, neither
-      Key: "\u3082"
-    - Question: "\u541B\u3082\u3001\u5FD9\u3057\u3044\u3002"
+      GUID: 09c6692a-82ce-48d4-8fa1-241d46e02d16
+    - Question: "\u541B___\u3001\u5FD9\u3057\u3044\u3002"
       Answer: "\u3082"
       Translation: You are also busy.
       Hint: Also, Too, As well, even, either, neither
-      Key: "\u3082"
+      GUID: 09c6692a-82ce-48d4-8fa1-241d46e02d16
     - Question: "___\u304B\u3070\u3093\u3067\u3059\u304B\uFF1F"
       Answer: "\u3060\u308C\u306E"
       Translation: ' Whose bag is this?'
       Hint: Whose
-      Key: "\u3060\u308C\u306E"
+      GUID: 7d6df423-eb1b-41a1-8716-0c077e784423
     - Question: "___\u304F\u3064\u3067\u3059\u304B\uFF1F"
       Answer: "\u3060\u308C\u306E"
       Translation: Whose shoes are these?
       Hint: Whose
-      Key: "\u3060\u308C\u306E"
+      GUID: 7d6df423-eb1b-41a1-8716-0c077e784423
     - Question: "___\u30DA\u30F3\u3067\u3059\u304B\uFF1F"
       Answer: "\u3060\u308C\u306E"
       Translation: Whose pen is this?
       Hint: Whose
-      Key: "\u3060\u308C\u306E"
+      GUID: 7d6df423-eb1b-41a1-8716-0c077e784423
     - Question: "___\u672C\u3067\u3059\u304B\uFF1F "
       Answer: "\u3060\u308C\u306E"
       Translation: Whose book is this?
       Hint: Whose
-      Key: "\u3060\u308C\u306E"
+      GUID: 7d6df423-eb1b-41a1-8716-0c077e784423
     KoSoDoAs:
     - Question: "\uFF3F\uFF3F\uFF3F\u308A\u3093\u3054\u306F\u304A\u3044\u3057\u3044\u3067\u3059\u304B"
       Image: {fileID: 2800000, guid: f724752ad573e5d49a6db7becaa3a096, type: 3}
