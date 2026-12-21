@@ -88,9 +88,9 @@ public class SimpleTest : MonoBehaviour, IQuiz
             {
                 SetInformationText("");
                 AnswerSubmitted?.Invoke(true, true, answer);
-                if (!PracticeMode && !string.IsNullOrEmpty(currentQuestion.GUID))
+                if (!PracticeMode && QuestionStatisticsManager.IsSupported(questionType) && !string.IsNullOrEmpty(currentQuestion.GUID))
                 {
-                    QuestionStatisticsManager.RecordAnswer(currentQuestion.GUID, currentQuestion.Category, true);
+                    QuestionStatisticsManager.RecordAnswer(currentQuestion.GUID, GetAnswerType(), true);
                 }
 
                 return (true, true, answer);
@@ -107,13 +107,61 @@ public class SimpleTest : MonoBehaviour, IQuiz
 
                 SetInformationText("");
                 AnswerSubmitted?.Invoke(false, true, "");
-                if (!PracticeMode && !studyNewItems && !string.IsNullOrEmpty(currentQuestion.GUID))
+                if (!PracticeMode && !studyNewItems && QuestionStatisticsManager.IsSupported(questionType) && !string.IsNullOrEmpty(currentQuestion.GUID))
                 {
-                    QuestionStatisticsManager.RecordAnswer(currentQuestion.GUID, currentQuestion.Category, false);
+                    QuestionStatisticsManager.RecordAnswer(currentQuestion.GUID, GetAnswerType(), false);
                 }
                 incorrectlyAnsweredQuestions.Add(currentQuestion);
                 return (false, true, GetAnswer());
             }
+        }
+    }
+
+    private AnswerType GetAnswerType()
+    {
+        switch (questionType.Category)
+        {
+        case QuestionCategory.None:
+            return AnswerType.Meaning;
+
+        case QuestionCategory.Conjugation:
+            return AnswerType.Reading;
+
+        case QuestionCategory.Vocab:
+            return AnswerType.Meaning;
+
+        case QuestionCategory.Expression:
+            return AnswerType.Meaning;
+
+        case QuestionCategory.Verb:
+            return AnswerType.Reading;
+
+        case QuestionCategory.Noun:
+            return AnswerType.Reading;
+
+        case QuestionCategory.Adjective:
+            return AnswerType.Reading;
+
+        case QuestionCategory.Adverb:
+            return AnswerType.Reading;
+
+        case QuestionCategory.Grammar:
+            return AnswerType.Reading;
+
+        case QuestionCategory.Numbers:
+            return AnswerType.Reading;
+
+        case QuestionCategory.KoSoADo:
+            return AnswerType.Reading;
+
+        case QuestionCategory.Reading:
+            return AnswerType.Meaning;
+
+        case QuestionCategory.FinalBoss:
+            return AnswerType.Meaning;
+
+        default:
+            return AnswerType.Meaning;
         }
     }
 
@@ -140,7 +188,7 @@ public class SimpleTest : MonoBehaviour, IQuiz
             SetKana(question.Word);
         }
 
-        if (question.Category == QuestionCategory.Vocab)
+        if (GetAnswerType() == AnswerType.Meaning)
         {
             quizMenu.SetUseEnglishCharacters(true);
         }

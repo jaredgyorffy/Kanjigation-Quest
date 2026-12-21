@@ -43,7 +43,7 @@
         <ui:Label text="←" name="LeftSymbol" enable-rich-text="false" style="-unity-text-generator: advanced; -unity-text-auto-size: best-fit 32px 100px; -unity-text-outline-color: rgb(255, 255, 255); font-size: 157px; -unity-text-outline-width: 5px; -unity-font-definition: url(&quot;project://database/Assets/4.%20Art/Fonts/EnkaDotGothic24.ttf?fileID=12800000&amp;guid=3f1f45f3d7e637345b21c4ce748e2d38&amp;type=3#EnkaDotGothic24&quot;); align-items: center; align-self: center; flex-shrink: 1;"/>
         <ui:Label text="Conjugation  Challenge" name="LeftText" class="DirectionButtonText Title" style="white-space: pre-wrap; padding-top: 15px; padding-right: 15px; padding-bottom: 15px; padding-left: 15px;">
             <Bindings>
-                <ui:DataBinding property="text" data-source-path="ForwardText" binding-mode="ToTarget"/>
+                <ui:DataBinding property="text" data-source-path="LeftText" binding-mode="ToTarget"/>
             </Bindings>
         </ui:Label>
     </ui:Button>

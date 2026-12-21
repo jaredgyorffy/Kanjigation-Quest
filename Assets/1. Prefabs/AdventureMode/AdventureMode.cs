@@ -441,10 +441,7 @@ public class AdventureMode : MonoBehaviour
         }
         foreach (QuestionType questionType in questions)
         {
-            if (questionType.Category != currentCategory)
-            {
-                questionTypes.Add(questionType);
-            }
+            questionTypes.Add(questionType);
         }
         return questionTypes[UnityEngine.Random.Range(0, questionTypes.Count)];
     }

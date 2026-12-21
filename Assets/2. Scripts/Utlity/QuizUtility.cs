@@ -159,7 +159,7 @@ public static class QuizUtility
         WordType type = GetRandomWordType(wordlist);
         IWord word = QuestionSelectionUtility.SelectWordByOptions(
         GetWordListByType(wordlist, type),
-        QuestionCategory.Vocab,
+        AnswerType.Meaning,
         QuestionSelectionUtility.GetOptionsByDifficulty(questionDifficulty)
         );
 

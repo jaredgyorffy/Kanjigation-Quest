@@ -17,9 +17,6 @@ public enum QuestionCategory
     None = 0,
     Conjugation = 1,
 
-    Polite = 100,
-    Standard = 101,
-
     Vocab = 300,
     Expression = 301,
 
@@ -27,7 +24,6 @@ public enum QuestionCategory
     Noun = 402,
     Adjective = 403,
     Adverb = 404,
-    Particle = 405,
 
     Grammar = 500,
     Numbers = 501,

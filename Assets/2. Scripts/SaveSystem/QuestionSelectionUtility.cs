@@ -47,7 +47,7 @@ public static class QuestionSelectionUtility
     }
     public static T SelectWordByOptions<T>(
        IEnumerable<T> words,
-       QuestionCategory category,
+       AnswerType category,
        QuestionOptions options)
        where T : class, IWord
     {
@@ -62,7 +62,7 @@ public static class QuestionSelectionUtility
 
     public static T SelectWordByDifficulty<T>(
        IEnumerable<T> words,
-       QuestionCategory category,
+       AnswerType category,
        int targetDifficulty = 50,
        int difficultyTolerance = 15,
        QuestionSelectionMode mode =

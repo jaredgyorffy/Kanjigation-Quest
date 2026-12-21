@@ -85,6 +85,12 @@ public class AnswerStatistics
     }
 }
 
+public enum AnswerType
+{
+    Meaning,
+    Reading,
+}
+
 [Serializable]
 public class QuestionStatistics
 {
@@ -93,12 +99,12 @@ public class QuestionStatistics
     public AnswerStatistics meaning = new();
     public AnswerStatistics reading = new();
 
-    public AnswerStatistics Get(QuestionCategory type)
+    public AnswerStatistics Get(AnswerType type)
     {
         return type switch
         {
-            QuestionCategory.Vocab => meaning,
-            QuestionCategory.Reading => reading,
+            AnswerType.Meaning => meaning,
+            AnswerType.Reading => reading,
             _ => throw new ArgumentOutOfRangeException(
                 nameof(type))
         };
@@ -180,14 +186,14 @@ public static class QuestionStatisticsManager
 
     public static AnswerStatistics Get(
         string questionId,
-        QuestionCategory type)
+        AnswerType type)
     {
         return Get(questionId).Get(type);
     }
 
     public static void RecordAnswer(
         string questionId,
-        QuestionCategory type,
+        AnswerType type,
         bool correct)
     {
         AnswerStatistics data = Get(questionId, type);
@@ -199,7 +205,7 @@ public static class QuestionStatisticsManager
 
     public static int GetDifficulty(
         string questionId,
-        QuestionCategory type)
+        AnswerType type)
     {
         return Get(questionId, type).Difficulty;
     }
@@ -305,5 +311,17 @@ public static class QuestionStatisticsManager
     {
         statistics = new Dictionary<string, QuestionStatistics>();
         Save();
+    }
+
+    internal static bool IsSupported(QuestionType questionType)
+    {
+        if (questionType.Category == QuestionCategory.Vocab)
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
     }
 }
