@@ -74,1229 +74,1225 @@ MonoBehaviour:
     - kana: "\u30A2\u30B8\u30A2\u3051\u3093\u304D\u3085\u3046"
       kanji: "\u30A2\u30B8\u30A2\u7814\u7A76"
       meaningFull: Asian studies
-      meaning: []
+      meaning:
+      - Asian studies
       guid: c84aced5-974a-46a8-995c-6cc99bcf9659
     - kana: "\u30A2\u30E1\u30EA\u30AB"
       kanji: 
       meaningFull: U.S.A., USA, America
-      meaning: []
+      meaning:
+      - U.S.A.
+      - USA
+      - America
       guid: 81bbce5b-565c-49ea-9590-c62e98b1fd88
     - kana: "\u3044\u3061\u306D\u3093\u305B\u3044"
       kanji: "\u4E00\u5E74\u751F"
       meaningFull: first-year student, first grade student, first grader, 1st grader
-      meaning: []
+      meaning:
+      - first-year student
+      - first grade student
+      - first grader
+      - 1st grader
       guid: 1c3c2c71-82d8-4c25-80a4-a16f904c265a
     - kana: "\u30A4\u30F3\u30C9"
       kanji: 
       meaningFull: India
-      meaning: []
+      meaning:
+      - India
       guid: 48155e87-9745-44be-85b9-8346325ec423
     - kana: "\u30A8\u30B8\u30D7\u30C8"
       kanji: 
       meaningFull: Egypt
-      meaning: []
+      meaning:
+      - Egypt
       guid: 25c084e4-0a76-48b7-a2b9-20eb767cbe7c
     - kana: "\u304C\u304F\u305B\u3044"
       kanji: "\u5B66\u751F"
       meaningFull: student
-      meaning: []
+      meaning:
+      - student
       guid: c55e7903-af07-40c3-9671-b9a7896a4eaf
     - kana: "\u30AB\u30CA\u30C0"
       kanji: 
       meaningFull: Canada
-      meaning: []
+      meaning:
+      - Canada
       guid: cffe3e2a-012e-4563-bdc9-13ee1858ab7f
     - kana: "\u3053\u3046\u3053\u3046"
       kanji: "\u9AD8\u6821"
       meaningFull: high school
-      meaning: []
+      meaning:
+      - high school
       guid: 51c5fbbf-8635-48b0-82c8-8a858abb900b
     - kana: "\u3053\u3046\u3053\u3046\u305B\u3044"
       kanji: "\u9AD8\u6821\u751F"
       meaningFull: high school student
-      meaning: []
+      meaning:
+      - high school student
       guid: 7dadd4b9-a023-4d15-b117-ec89f054a0a6
     - kana: "\u3053\u304F\u3055\u3044\u304B\u3093\u3051\u3044"
       kanji: "\u56FD\u969B\u95A2\u4FC2"
       meaningFull: international relations
-      meaning: []
+      meaning:
+      - international relations
       guid: f1d242dd-6cb2-4ff4-8e44-64baf1beeb54
     - kana: "\u3054\u3054"
       kanji: "\u5348\u5F8C"
       meaningFull: p.m., pm, afternoon
-      meaning: []
+      meaning:
+      - p.m.
+      - pm
+      - afternoon
       guid: 2b9e14b8-1da0-4be6-9112-32205e755b18
     - kana: "\u3054\u305C\u3093"
       kanji: "\u5348\u524D"
       meaningFull: a.m., am, Morning
-      meaning: []
+      meaning:
+      - a.m.
+      - am
+      - Morning
       guid: 563d1fe4-d5fe-488d-ac65-9907e6d07d7c
     - kana: "\u3057\u3085\u3075"
       kanji: "\u4E3B\u5A66"
       meaningFull: housewife
-      meaning: []
+      meaning:
+      - housewife
       guid: 3db3bf95-4d77-4088-aa75-74caced9d774
     - kana: "\u305B\u3044\u3076\u3064\u304C\u304F"
       kanji: "\u751F\u7269\u5B66"
       meaningFull: biology
-      meaning: []
+      meaning:
+      - biology
       guid: c97938e2-17cb-4e9f-a773-5d9224a0356f
     - kana: "\u305B\u3093\u3053\u3046"
       kanji: "\u5C02\u653B"
       meaningFull: major
-      meaning: []
+      meaning:
+      - major
       guid: 514990d1-f562-4c6d-a989-2d0958e8be26
     - kana: "\u305B\u3093\u305B\u3044"
       kanji: "\u5148\u751F"
       meaningFull: teacher, Professor
-      meaning: []
+      meaning:
+      - teacher
+      - Professor
       guid: 8927a4f6-76d2-42ca-8b55-df1476bc06f9
     - kana: "\u3060\u3044\u304C\u304F"
       kanji: "\u5927\u5B66"
       meaningFull: college, university
-      meaning: []
+      meaning:
+      - college
+      - university
       guid: 1aa0b7eb-bfc4-41f0-af87-2d9994a94da8
     - kana: "\u3060\u3044\u304C\u304F\u3044\u3093\u305B\u3044"
       kanji: "\u5927\u5B66\u9662\u751F"
       meaningFull: graduate student, graduate school student
-      meaning: []
+      meaning:
+      - graduate student
+      - graduate school student
       guid: b900f424-fcf5-46e3-9cf4-c4653a6ea4a1
     - kana: "\u3060\u3044\u304C\u304F\u305B\u3044"
       kanji: "\u5927\u5B66\u751F"
       meaningFull: college student, university student
-      meaning: []
+      meaning:
+      - college student
+      - university student
       guid: d90c75e9-d807-4c68-8e00-eaa4cd65d2a2
     - kana: "\u3067\u3093\u308F"
       kanji: "\u96FB\u8A71"
       meaningFull: telephone, phone, telephone call, phone call
-      meaning: []
+      meaning:
+      - telephone
+      - phone
+      - telephone call
+      - phone call
       guid: f340ed9d-8d8a-4fc4-8d16-d6faa8e25e24
     - kana: "\u3068\u3082\u3060\u3061"
       kanji: "\u53CB\u3060\u3061"
       meaningFull: friend, companion
-      meaning: []
+      meaning:
+      - friend
+      - companion
       guid: 9d00c8b9-1b6b-4d93-be03-f3ac0f83d68a
     - kana: "\u306A\u306B"
       kanji: "\u4F55"
       meaningFull: what
-      meaning: []
+      meaning:
+      - what
       guid: 3253b919-98ba-4efe-aadc-11bf8b60313d
     - kana: "\u306A\u307E\u3048"
       kanji: "\u540D\u524D"
       meaningFull: name
-      meaning: []
+      meaning:
+      - name
       guid: a0d84d3e-7761-42db-81b8-582cf2485a1e
     - kana: "\u306A\u3093"
       kanji: "\u4F55"
       meaningFull: what
-      meaning: []
+      meaning:
+      - what
       guid: e4b7aa84-379c-46bb-851c-dd2eefd3e7d1
     - kana: "\u306B\u3058\u306F\u3093"
       kanji: "\u4E8C\u6642\u534A"
       meaningFull: half past two, 2:30, two thirty
-      meaning: []
+      meaning:
+      - half past two
+      - 2:30
+      - two thirty
       guid: 85ebeccc-e48e-480d-8d8e-d23d2b79d76a
     - kana: "\u306B\u307B\u3093"
       kanji: "\u65E5\u672C"
       meaningFull: Japan
-      meaning: []
+      meaning:
+      - Japan
       guid: 2c54b034-bb56-4391-b574-16eddb90d2cf
     - kana: "\u306B\u307B\u3093\u3054"
       kanji: "\u65E5\u672C\u8A9E"
       meaningFull: Japanese language, Japanese
-      meaning: []
+      meaning:
+      - Japanese language
+      - Japanese
       guid: e954e088-67b9-45c3-a493-43f0225ae492
     - kana: "\u306B\u307B\u3093\u3058\u3093"
       kanji: "\u65E5\u672C\u4EBA"
       meaningFull: Japanese people, Japanese
-      meaning: []
+      meaning:
+      - Japanese people
+      - Japanese
       guid: 297803fb-0e31-4194-a926-5e15dc13cd46
     - kana: "\u3070\u3093\u3054\u3046"
       kanji: "\u756A\u53F7"
       meaningFull: number, digit
-      meaning: []
+      meaning:
+      - number
+      - digit
       guid: f3a539dd-cbb1-460c-b91f-295eaeaf4a37
     - kana: "\u30D5\u30A3\u30EA\u30D4\u30F3"
       kanji: 
       meaningFull: Philippines
-      meaning: []
+      meaning:
+      - Philippines
       guid: bfaf40d8-7b82-4206-979c-921b5e446f8b
     - kana: "\u308A\u3085\u3046\u304C\u304F\u305B\u3044"
       kanji: "\u7559\u5B66\u751F"
       meaningFull: international student
-      meaning: []
+      meaning:
+      - international student
       guid: 23f9cb77-7ecc-4fb7-aea8-65cfba5de4e8
     - kana: "\u308F\u305F\u3057"
       kanji: "\u79C1"
       meaningFull: I, me
-      meaning: []
+      meaning:
+      - I
+      - me
       guid: 950812c5-3aef-4889-acf2-1d51ea1f3399
     - kana: "\u3044\u3061\u3058"
       kanji: "\u4E00\u6642"
       meaningFull: "one o\u2019clock, 1:00, one oclock, one o clock"
-      meaning: []
+      meaning:
+      - "one o\u2019clock"
+      - 1:00
+      - one oclock
+      - one o clock
       guid: bd565101-391b-4abe-8759-3321c6c99619
     - kana: "\u3044\u3057\u3083"
       kanji: "\u533B\u8005"
       meaningFull: doctor
-      meaning: []
+      meaning:
+      - doctor
       guid: 35f3370b-ed25-4672-bf3b-97219134111e
     - kana: "\u30AA\u30FC\u30B9\u30C8\u30E9\u30EA\u30A2"
       kanji: 
       meaningFull: Australia
-      meaning: []
+      meaning:
+      - Australia
       guid: cb7f50b8-1311-45a0-9544-78330a0a83e7
     - kana: "\u304B\u3093\u3054\u3057"
       kanji: "\u770B\u8B77\u5E2B"
       meaningFull: nurse
-      meaning: []
+      meaning:
+      - nurse
       guid: e37fc6f7-60ae-4289-b923-30f4745be71a
     - kana: "\u305B\u3044\u3058"
       kanji: "\u653F\u6CBB"
       meaningFull: politics
-      meaning: []
+      meaning:
+      - politics
       guid: 1873e5a8-f8b8-4c34-b72b-3e91d700be93
     - kana: "\u3079\u3093\u3054\u3057"
       kanji: "\u5F01\u8B77\u58EB"
       meaningFull: lawyer
-      meaning: []
+      meaning:
+      - lawyer
       guid: 80187a26-7a66-4491-bb8c-0e8afed4e3d7
     - kana: "\u30A4\u30AE\u30EA\u30B9"
       kanji: 
       meaningFull: Britain
-      meaning: []
+      meaning:
+      - Britain
       guid: ca1f0608-36de-4838-b8c5-ae13a5304b36
     - kana: "\u304A\u304B\u3042\u3055\u3093"
       kanji: "\u304A\u6BCD\u3055\u3093"
       meaningFull: mother, mom
-      meaning: []
+      meaning:
+      - mother
+      - mom
       guid: c92ebacf-6f91-41c3-af0a-0a7eedf186e5
     - kana: "\u304A\u3068\u3046\u3055\u3093"
       kanji: "\u304A\u7236\u3055\u3093"
       meaningFull: father, dad
-      meaning: []
+      meaning:
+      - father
+      - dad
       guid: 53f2d85a-7ace-4aff-8d9b-ffaa62ad7ea7
     - kana: "\u304B\u3093\u3053\u304F"
       kanji: "\u97D3\u56FD"
       meaningFull: Korea
-      meaning: []
+      meaning:
+      - Korea
       guid: 0f089280-39d4-4a99-bab4-3d91015805a3
     - kana: "\u3051\u3044\u3056\u3044"
       kanji: "\u7D4C\u6E08"
       meaningFull: economics
-      meaning: []
+      meaning:
+      - economics
       guid: 682f5f24-32d4-4c60-a0ab-b64dc504b081
     - kana: "\u30B3\u30F3\u30D4\u30E5\u30FC\u30BF\u30FC"
       kanji: 
       meaningFull: computer
-      meaning: []
+      meaning:
+      - computer
       guid: 3f4868ff-6cee-4bff-a68c-47d53f3d68ce
     - kana: "\u3061\u3085\u3046\u3054\u304F"
       kanji: "\u4E2D\u56FD"
       meaningFull: China
-      meaning: []
+      meaning:
+      - China
       guid: 1ef78e12-07f3-495f-a598-a762440caf31
     - kana: "\u30D3\u30B8\u30CD\u30B9"
       kanji: 
       meaningFull: business
-      meaning: []
+      meaning:
+      - business
       guid: 4abd0b75-d151-4def-a18d-37acd9b4001f
     - kana: "\u308C\u304D\u3057"
       kanji: "\u6B74\u53F2"
       meaningFull: history
-      meaning: []
+      meaning:
+      - history
       guid: 45557527-2b01-4445-a7ca-ee94671c0699
     - kana: "\u3044\u3082\u3046\u3068"
       kanji: "\u59B9"
       meaningFull: younger sister, little sister
-      meaning: []
+      meaning:
+      - younger sister
+      - little sister
       guid: 34715137-020b-46ad-a06f-6e55e9f15f06
     - kana: "\u304A\u3068\u3046\u3068"
       kanji: "\u5F1F"
       meaningFull: younger brother, little brother
-      meaning: []
+      meaning:
+      - younger brother
+      - little brother
       guid: 07c3276e-d13c-46b0-8705-0e576397da7d
     - kana: "\u304A\u306B\u3044\u3055\u3093"
       kanji: "\u304A\u5144\u3055\u3093"
       meaningFull: older brother, elder brother
-      meaning: []
+      meaning:
+      - older brother
+      - elder brother
       guid: c1f92bef-61c1-4fec-84fa-f0db2a02c3e9
     - kana: "\u304A\u306D\u3048\u3055\u3093"
       kanji: "\u304A\u59C9\u3055\u3093"
       meaningFull: older sister, elder sister, young lady, miss
-      meaning: []
+      meaning:
+      - older sister
+      - elder sister
+      - young lady
+      - miss
       guid: a938285a-c6e4-4a49-a381-bfbc2dcdb1b1
     - kana: "\u304B\u3044\u3057\u3083\u3044\u3093"
       kanji: "\u4F1A\u793E\u54E1"
       meaningFull: office worker, company employee
-      meaning: []
+      meaning:
+      - office worker
+      - company employee
       guid: eb7e6ee5-cba6-413d-8c2f-979c7559a352
     - kana: "\u3076\u3093\u304C\u304F"
       kanji: "\u6587\u5B66"
       meaningFull: literature
-      meaning: []
+      meaning:
+      - literature
       guid: a8b95c4f-8717-433b-ba0e-a36286837dc5
     - kana: "\u3044\u3063\u3077\u3093"
       kanji: "\u4E00\u5206"
       meaningFull: one minute, 1 minute
-      meaning: []
+      meaning:
+      - one minute
+      - 1 minute
       guid: fd69778a-484c-4492-9b10-ae6b5721e3f0
     - kana: "\u306B\u3058\u3063\u3077\u3093"
       kanji: "\u4E8C\u5341\u5206"
       meaningFull: twenty minutes, 20 minutes
-      meaning: []
+      meaning:
+      - twenty minutes
+      - 20 minutes
       guid: d74aa178-286e-4e3f-aa60-c03a63a26fc2
     - kana: "\u306B\u3075\u3093"
       kanji: "\u4E8C\u5206"
       meaningFull: two minutes, 2 minutes
-      meaning: []
+      meaning:
+      - two minutes
+      - 2 minutes
       guid: 7fdb2ef0-80dc-4031-bc9a-9c2be6c662e6
     - kana: "\u306F\u3061\u3058"
       kanji: "\u516B\u6642"
       meaningFull: "eight o\u2019clock, 8:00, eight o clock, eight oclock, 8 oclock"
-      meaning: []
+      meaning:
+      - "eight o\u2019clock"
+      - 8:00
+      - eight o clock
+      - eight oclock
+      - 8 oclock
       guid: c3d48200-09a9-429b-a1a8-e409149dbb88
     - kana: "\u306F\u3061\u3075\u3093"
       kanji: "\u516B\u5206"
       meaningFull: eight minutes, 8 minutes
-      meaning: []
+      meaning:
+      - eight minutes
+      - 8 minutes
       guid: 68c06180-af62-4a7d-ab44-f44573345326
     - kana: "\u3088\u3058"
       kanji: "\u56DB\u6642"
       meaningFull: "four o\u2019clock, 4:00, four o clock, four oclock, 4 oclock"
-      meaning: []
+      meaning:
+      - "four o\u2019clock"
+      - 4:00
+      - four o clock
+      - four oclock
+      - 4 oclock
       guid: f837c893-8890-4d22-8915-b0564f062fde
     - kana: "\u3088\u3093\u3077\u3093"
       kanji: "\u56DB\u5206"
       meaningFull: four minutes, 4 minutes
-      meaning: []
+      meaning:
+      - four minutes
+      - 4 minutes
       guid: 002481f7-91db-4130-9c76-0ce86f10af9d
     - kana: "\u308D\u304F\u3058"
       kanji: "\u516D\u6642"
       meaningFull: "six o\u2019clock, 6:00, six o clock, six oclock, 6 oclock"
-      meaning: []
+      meaning:
+      - "six o\u2019clock"
+      - 6:00
+      - six o clock
+      - six oclock
+      - 6 oclock
       guid: 3a8bbd46-506e-4bbe-b974-75cd84097cba
     - kana: "\u308D\u3063\u3077\u3093"
       kanji: "\u516D\u5206"
       meaningFull: six minutes, 6 minutes
-      meaning: []
+      meaning:
+      - six minutes
+      - 6 minutes
       guid: 9fcf7996-13b9-4da8-a4f7-2e5e1afce2fd
     AdjectiveList: []
     ExpressionList:
     - kana: "\u3054"
       kanji: "\uFF5E\u8A9E"
       meaningFull: language
-      meaning: []
+      meaning:
+      - language
       guid: 983d805e-0c43-460b-a3aa-272ce7187472
     - kana: "\u3055\u3044"
       kanji: "\uFF5E\u6B73"
       meaningFull: years old
-      meaning: []
+      meaning:
+      - years old
       guid: 6d270e12-245b-4fb3-ad5c-23ad69596972
     - kana: "\u3055\u3093"
       kanji: "\uFF5E\u3055\u3093"
       meaningFull: Mr,Ms, Mr.,Ms,
-      meaning: []
+      meaning:
+      - Mr
+      - Ms
+      - Mr.
       guid: dc673e1b-863f-479d-b71e-1ee850779689
     - kana: "\u3058"
       kanji: "\uFF5E\u6642"
       meaningFull: "o\u2019clock, o clock, oclock"
-      meaning: []
+      meaning:
+      - "o\u2019clock"
+      - o clock
+      - oclock
       guid: 29a93f66-c15a-4a3f-bda3-fb665c9d1728
     - kana: "\u3058\u3093"
       kanji: "\uFF5E\u4EBA"
       meaningFull: people
-      meaning: []
+      meaning:
+      - people
       guid: 8cb4b428-4ba4-45ac-96b7-c5e29e1e19b3
     - kana: "\u306D\u3093\u305B\u3044"
       kanji: "\uFF5E\u5E74\u751F"
       meaningFull: year student
-      meaning: []
+      meaning:
+      - year student
       guid: df610f50-3738-4d0f-a866-cfe5a5edfcd4
     - kana: "\u306F\u3093"
       kanji: "\u534A"
       meaningFull: half
-      meaning: []
+      meaning:
+      - half
       guid: bf8b0f4f-7350-497f-99a0-97e312684637
     - kana: "\u3070\u3093"
       kanji: "\uFF5E\u756A"
       meaningFull: number
-      meaning: []
+      meaning:
+      - number
       guid: d4992b52-6f52-48c9-8ca5-c1cbaef3fea3
     - kana: "\u3042\u306E\u3046"
       kanji: 
       meaningFull: um, umm, ummm
-      meaning: []
+      meaning:
+      - um
+      - umm
+      - ummm
       guid: 61fedb96-3b86-4c31-b9a5-127f5cda9779
     - kana: "\u305D\u3046\u3067\u3059"
       kanji: 
       meaningFull: "That\u2019s right, thats right, that is right"
-      meaning: []
+      meaning:
+      - "That\u2019s right"
+      - thats right
+      - that is right
       guid: 8aff677c-6190-40ad-813b-8b604e08d232
     - kana: "\u305D\u3046\u3067\u3059\u304B"
       kanji: 
       meaningFull: I see, Is that so
-      meaning: []
+      meaning:
+      - I see
+      - Is that so
       guid: 29693d6e-caee-4f2c-a207-5b42921b88bd
     - kana: "\u306F\u3044"
       kanji: 
       meaningFull: yes, okay, OK
-      meaning: []
+      meaning:
+      - yes
+      - okay
+      - OK
       guid: 9617d600-7716-45f7-bf20-b05385876dd5
     AdverbList:
     - kana: "\u3044\u307E"
       kanji: "\u4ECA"
       meaningFull: now, the present time, just now, soon, immediately
-      meaning: []
+      meaning:
+      - now
+      - the present time
+      - just now
+      - soon
+      - immediately
       guid: ca5730a8-1a33-43f9-8e6b-78c060ae69fc
     ReadingList:
     - kana: "\u304D\u3087\u3046\u306F\u3044\u3044\u3067\u3059"
       guid: 90839b4f-5e17-4c25-b485-4873da026a52
-      answer: Today is bad.
+      answer: Today is good.
       key: Today is good.
-      answers: []
-    - kana: "\u304D\u3087\u3046\u306F\u3044\u3044\u3067\u3059"
-      guid: 72eb98e0-7f1c-4d2e-9e75-8380ea05eb22
-      answer: Yesterday was good
-      key: Today is good.
-      answers: []
-    - kana: "\u304D\u3087\u3046\u306F\u3044\u3044\u3067\u3059"
-      guid: 6d735ff8-552a-465a-bcf6-357ebdb20429
-      answer: Tomorrow will be good.
-      key: Today is good.
-      answers: []
-    - kana: "\u304D\u3087\u3046\u306F\u3044\u3044\u3067\u3059"
-      guid: b31319ac-c970-4a89-930f-4dff7dffa0d0
-      answer: Today is Monday.
-      key: Today is good.
-      answers: []
-    - kana: "\u304D\u3087\u3046\u306F\u3044\u3044\u3067\u3059"
-      guid: cf394514-444b-4ebb-b185-6572cce1c7c9
-      answer: The weather will be good next week.
-      key: Today is good.
-      answers: []
-    - kana: "\u304D\u3087\u3046\u306F\u3044\u3044\u3067\u3059"
-      guid: 063239f4-b687-4e2d-8b7d-de02104e27bd
-      answer: Today is very busy.
-      key: Today is good.
-      answers: []
+      answers:
+      - Today is bad.
+      - Yesterday was good
+      - Tomorrow will be good.
+      - Today is Monday.
+      - The weather will be good next week.
+      - Today is very busy.
     - kana: "\u305F\u3051\u3057\u3055\u3093\u306E \u3067\u3093\u308F\u3070\u3093\u3054\u3046"
       guid: 54c5e7f7-55a3-483c-b37d-76ee80fb3a79
-      answer: "Takeshi\u2019s home address"
+      answer: "Takeshi\u2019s phone number"
       key: "Takeshi\u2019s phone number"
-      answers: []
-    - kana: "\u305F\u3051\u3057\u3055\u3093\u306E \u3067\u3093\u308F\u3070\u3093\u3054\u3046"
-      guid: b236887c-75d2-42a4-8333-6a8e36c03d83
-      answer: "Takeshi\u2019s email address"
-      key: "Takeshi\u2019s phone number"
-      answers: []
-    - kana: "\u305F\u3051\u3057\u3055\u3093\u306E \u3067\u3093\u308F\u3070\u3093\u3054\u3046"
-      guid: 2d187094-576a-4f72-bc31-374f49d0d7dd
-      answer: "Yui\u2019s phone number"
-      key: "Takeshi\u2019s phone number"
-      answers: []
-    - kana: "\u305F\u3051\u3057\u3055\u3093\u306E \u3067\u3093\u308F\u3070\u3093\u3054\u3046"
-      guid: 7044e8a1-d19c-4d77-8a8c-a78ab7da16ee
-      answer: "Takeshi\u2019s school"
-      key: "Takeshi\u2019s phone number"
-      answers: []
-    - kana: "\u305F\u3051\u3057\u3055\u3093\u306E \u3067\u3093\u308F\u3070\u3093\u3054\u3046"
-      guid: 3738e3f6-4a07-41cd-aad4-f8ee4ebeb091
-      answer: "Takeshi\u2019s birthday"
-      key: "Takeshi\u2019s phone number"
-      answers: []
-    - kana: "\u305F\u3051\u3057\u3055\u3093\u306E \u3067\u3093\u308F\u3070\u3093\u3054\u3046"
-      guid: aecfe00f-e50d-4807-aeb7-81362454f6b0
-      answer: "The teacher\u2019s phone number"
-      key: "Takeshi\u2019s phone number"
-      answers: []
+      answers:
+      - "Takeshi\u2019s home address"
+      - "Takeshi\u2019s email address"
+      - "Yui\u2019s phone number"
+      - "Takeshi\u2019s school"
+      - "Takeshi\u2019s birthday"
+      - "The teacher\u2019s phone number"
     - kana: "\u3086\u3044\u3055\u3093\u306E \u305B\u3093\u3053\u3046"
       guid: 68b48718-ab42-4e86-a99f-df1ce2aa302e
-      answer: "Yui\u2019s phone number"
+      answer: "Yui\u2019s major"
       key: "Yui\u2019s major"
-      answers: []
-    - kana: "\u3086\u3044\u3055\u3093\u306E \u305B\u3093\u3053\u3046"
-      guid: 1f8ce150-3c39-4574-b924-1376dbbf5ab4
-      answer: "Yui\u2019s hometown"
-      key: "Yui\u2019s major"
-      answers: []
-    - kana: "\u3086\u3044\u3055\u3093\u306E \u305B\u3093\u3053\u3046"
-      guid: 2692f4a5-be32-4029-8755-1b12d42d3b4e
-      answer: "Takeshi\u2019s major"
-      key: "Yui\u2019s major"
-      answers: []
-    - kana: "\u3086\u3044\u3055\u3093\u306E \u305B\u3093\u3053\u3046"
-      guid: 58ee9c2e-e7c9-4a0e-bb26-6d48271d839a
-      answer: "Yui\u2019s university"
-      key: "Yui\u2019s major"
-      answers: []
-    - kana: "\u3086\u3044\u3055\u3093\u306E \u305B\u3093\u3053\u3046"
-      guid: d6227f24-eae6-4dc7-aae2-b3ab8c0763cd
-      answer: "Yui\u2019s birthday"
-      key: "Yui\u2019s major"
-      answers: []
-    - kana: "\u3086\u3044\u3055\u3093\u306E \u305B\u3093\u3053\u3046"
-      guid: d1dc9082-56a0-42ec-a74e-d8d4649e27bc
-      answer: My major
-      key: "Yui\u2019s major"
-      answers: []
+      answers:
+      - "Yui\u2019s phone number"
+      - "Yui\u2019s hometown"
+      - "Takeshi\u2019s major"
+      - "Yui\u2019s university"
+      - "Yui\u2019s birthday"
+      - My major
     - kana: "\u308F\u305F\u3057\u306E \u305B\u3093\u3053\u3046\u306F \u306B\u307B\u3093\u3054\u3067\u3059"
       guid: 7cdb82a2-0978-47b7-8418-6610d84e05d9
-      answer: My major is English
+      answer: My major is Japanese
       key: My major is Japanese
-      answers: []
-    - kana: "\u308F\u305F\u3057\u306E \u305B\u3093\u3053\u3046\u306F \u306B\u307B\u3093\u3054\u3067\u3059"
-      guid: 50b2791d-d06d-4664-a855-c7e20ffe3a40
-      answer: My major is history
-      key: My major is Japanese
-      answers: []
-    - kana: "\u308F\u305F\u3057\u306E \u305B\u3093\u3053\u3046\u306F \u306B\u307B\u3093\u3054\u3067\u3059"
-      guid: 945e3095-0ad6-4f44-8b3b-69a72b2759f2
-      answer: Your major is Japanese
-      key: My major is Japanese
-      answers: []
-    - kana: "\u308F\u305F\u3057\u306E \u305B\u3093\u3053\u3046\u306F \u306B\u307B\u3093\u3054\u3067\u3059"
-      guid: 33f63560-809d-4539-a3b8-a7806e0774ea
-      answer: I teach Japanese
-      key: My major is Japanese
-      answers: []
-    - kana: "\u308F\u305F\u3057\u306E \u305B\u3093\u3053\u3046\u306F \u306B\u307B\u3093\u3054\u3067\u3059"
-      guid: 945cb913-cb05-4bd8-9bb3-92e97fe4d350
-      answer: I study at a Japanese university
-      key: My major is Japanese
-      answers: []
-    - kana: "\u308F\u305F\u3057\u306E \u305B\u3093\u3053\u3046\u306F \u306B\u307B\u3093\u3054\u3067\u3059"
-      guid: 0c75d6da-f26b-4cc7-9550-b13558f1a70f
-      answer: My friend speaks Japanese
-      key: My major is Japanese
-      answers: []
+      answers:
+      - My major is English
+      - My major is history
+      - Your major is Japanese
+      - I teach Japanese
+      - I study at a Japanese university
+      - My friend speaks Japanese
     - kana: "\u308F\u305F\u3057\u306F \u306B\u307B\u3093\u3060\u3044\u304C\u304F\u306E
         \u304C\u304F\u305B\u3044\u3067\u3059"
       guid: b42d82c1-4461-4d41-8ec6-e7cca70f5b4c
-      answer: I am a teacher at Nihon University
+      answer: I am a student at Nihon University
       key: I am a student at Nihon University
-      answers: []
-    - kana: "\u308F\u305F\u3057\u306F \u306B\u307B\u3093\u3060\u3044\u304C\u304F\u306E
-        \u304C\u304F\u305B\u3044\u3067\u3059"
-      guid: 960d1305-a757-4c22-9255-b93ac70e10aa
-      answer: I am a student at Kyoto University
-      key: I am a student at Nihon University
-      answers: []
-    - kana: "\u308F\u305F\u3057\u306F \u306B\u307B\u3093\u3060\u3044\u304C\u304F\u306E
-        \u304C\u304F\u305B\u3044\u3067\u3059"
-      guid: 02f04504-818b-4419-adb7-59a5bd60e068
-      answer: I work at Nihon University
-      key: I am a student at Nihon University
-      answers: []
-    - kana: "\u308F\u305F\u3057\u306F \u306B\u307B\u3093\u3060\u3044\u304C\u304F\u306E
-        \u304C\u304F\u305B\u3044\u3067\u3059"
-      guid: e38d827a-291b-4980-93ab-3913eac6b57a
-      answer: My friend is a student at Nihon University
-      key: I am a student at Nihon University
-      answers: []
-    - kana: "\u308F\u305F\u3057\u306F \u306B\u307B\u3093\u3060\u3044\u304C\u304F\u306E
-        \u304C\u304F\u305B\u3044\u3067\u3059"
-      guid: c5ae85f4-caf1-4c5a-b2eb-d480d8f284bc
-      answer: I am a high school student
-      key: I am a student at Nihon University
-      answers: []
-    - kana: "\u308F\u305F\u3057\u306F \u306B\u307B\u3093\u3060\u3044\u304C\u304F\u306E
-        \u304C\u304F\u305B\u3044\u3067\u3059"
-      guid: e6c3d3d9-2706-4cab-9eec-114f6e2198f1
-      answer: I am not a university student
-      key: I am a student at Nihon University
-      answers: []
+      answers:
+      - I am a teacher at Nihon University
+      - I am a student at Kyoto University
+      - I work at Nihon University
+      - My friend is a student at Nihon University
+      - I am a high school student
+      - I am not a university student
     - kana: "\u3058\u3085\u3046\u304D\u3085\u3046\u3055\u3044\u3067\u3059"
       guid: 0b972b69-d5ad-4bfd-8630-936cc3d64fa1
-      answer: I am 18 years old
+      answer: I am 19 years old
       key: I am 19 years old
-      answers: []
-    - kana: "\u3058\u3085\u3046\u304D\u3085\u3046\u3055\u3044\u3067\u3059"
-      guid: 163d3fca-8c98-49a4-b302-f77d58a2e55b
-      answer: I am 20 years old
-      key: I am 19 years old
-      answers: []
-    - kana: "\u3058\u3085\u3046\u304D\u3085\u3046\u3055\u3044\u3067\u3059"
-      guid: 38304a18-7fbf-45c6-bef3-17d135343760
-      answer: I am 17 years old
-      key: I am 19 years old
-      answers: []
-    - kana: "\u3058\u3085\u3046\u304D\u3085\u3046\u3055\u3044\u3067\u3059"
-      guid: cfc90493-d490-4656-8b7e-891971620c52
-      answer: Tanaka is 19 years old
-      key: I am 19 years old
-      answers: []
-    - kana: "\u3058\u3085\u3046\u304D\u3085\u3046\u3055\u3044\u3067\u3059"
-      guid: ec0ea29c-b464-413e-b723-2ca964c2a281
-      answer: I will turn 19 tomorrow
-      key: I am 19 years old
-      answers: []
-    - kana: "\u3058\u3085\u3046\u304D\u3085\u3046\u3055\u3044\u3067\u3059"
-      guid: c410a818-4a8a-4108-ae41-9c06dc04b235
-      answer: I am in the nineteenth grade
-      key: I am 19 years old
-      answers: []
+      answers:
+      - I am 18 years old
+      - I am 20 years old
+      - I am 17 years old
+      - Tanaka is 19 years old
+      - I will turn 19 tomorrow
+      - I am in the nineteenth grade
     - kana: "\u308F\u305F\u3057\u306F \u308A\u3085\u3046\u304C\u304F\u305B\u3044\u3067\u3059"
       guid: c42c506f-ad5e-4d08-8679-f746566a3aa8
-      answer: I am a Japanese citizen
+      answer: I am an international student
       key: I am an international student
-      answers: []
-    - kana: "\u308F\u305F\u3057\u306F \u308A\u3085\u3046\u304C\u304F\u305B\u3044\u3067\u3059"
-      guid: 9139d786-d7da-46d8-bdee-3a8e2b196815
-      answer: I am an English teacher
-      key: I am an international student
-      answers: []
-    - kana: "\u308F\u305F\u3057\u306F \u308A\u3085\u3046\u304C\u304F\u305B\u3044\u3067\u3059"
-      guid: e20e10f3-7919-49b1-829b-243ca3ff8f46
-      answer: I am a university professor
-      key: I am an international student
-      answers: []
-    - kana: "\u308F\u305F\u3057\u306F \u308A\u3085\u3046\u304C\u304F\u305B\u3044\u3067\u3059"
-      guid: 292533c6-4a83-4bfa-8220-efeddc5a7415
-      answer: My friend is an international student
-      key: I am an international student
-      answers: []
-    - kana: "\u308F\u305F\u3057\u306F \u308A\u3085\u3046\u304C\u304F\u305B\u3044\u3067\u3059"
-      guid: 33a96aef-95b7-4767-985c-d3c3e1b9c20d
-      answer: I am not an international student
-      key: I am an international student
-      answers: []
-    - kana: "\u308F\u305F\u3057\u306F \u308A\u3085\u3046\u304C\u304F\u305B\u3044\u3067\u3059"
-      guid: e730fc3f-134b-45fb-9c29-6648c3852c4a
-      answer: I am a high school teacher
-      key: I am an international student
-      answers: []
+      answers:
+      - I am a Japanese citizen
+      - I am an English teacher
+      - I am a university professor
+      - My friend is an international student
+      - I am not an international student
+      - I am a high school teacher
     - kana: "\u3084\u307E\u3057\u305F\u305B\u3093\u305B\u3044\u306F \u306B\u307B\u3093\u3054\u306E
         \u305B\u3093\u305B\u3044\u3067\u3059"
       guid: 2e2dfad8-2e5b-4fec-aabc-66d5d1619046
-      answer: Professor Yamashita teaches English
+      answer: Professor Yamashita is a Japanese language teacher
       key: Professor Yamashita is a Japanese language teacher
-      answers: []
-    - kana: "\u3084\u307E\u3057\u305F\u305B\u3093\u305B\u3044\u306F \u306B\u307B\u3093\u3054\u306E
-        \u305B\u3093\u305B\u3044\u3067\u3059"
-      guid: d6a7b780-f493-4c65-92d3-7bf7dc306b0c
-      answer: Professor Tanaka teaches Japanese
-      key: Professor Yamashita is a Japanese language teacher
-      answers: []
-    - kana: "\u3084\u307E\u3057\u305F\u305B\u3093\u305B\u3044\u306F \u306B\u307B\u3093\u3054\u306E
-        \u305B\u3093\u305B\u3044\u3067\u3059"
-      guid: a7f52feb-b598-406d-9331-860b7cbeaca7
-      answer: Professor Yamashita is a math teacher
-      key: Professor Yamashita is a Japanese language teacher
-      answers: []
-    - kana: "\u3084\u307E\u3057\u305F\u305B\u3093\u305B\u3044\u306F \u306B\u307B\u3093\u3054\u306E
-        \u305B\u3093\u305B\u3044\u3067\u3059"
-      guid: 9deae65d-618d-4130-b739-ebdad67c1a28
-      answer: Professor Yamashita is a Japanese student
-      key: Professor Yamashita is a Japanese language teacher
-      answers: []
-    - kana: "\u3084\u307E\u3057\u305F\u305B\u3093\u305B\u3044\u306F \u306B\u307B\u3093\u3054\u306E
-        \u305B\u3093\u305B\u3044\u3067\u3059"
-      guid: 0dc6c5ba-6fe5-470f-a703-6457730a1ec2
-      answer: "I am Professor Yamashita\u2019s student"
-      key: Professor Yamashita is a Japanese language teacher
-      answers: []
-    - kana: "\u3084\u307E\u3057\u305F\u305B\u3093\u305B\u3044\u306F \u306B\u307B\u3093\u3054\u306E
-        \u305B\u3093\u305B\u3044\u3067\u3059"
-      guid: 7097b37b-8e3c-433e-acd5-316058ee545d
-      answer: Professor Yamashita works at a library
-      key: Professor Yamashita is a Japanese language teacher
-      answers: []
+      answers:
+      - Professor Yamashita teaches English
+      - Professor Tanaka teaches Japanese
+      - Professor Yamashita is a math teacher
+      - Professor Yamashita is a Japanese student
+      - "I am Professor Yamashita\u2019s student"
+      - Professor Yamashita works at a library
     GrammerList:
     - Kana: "\u3067\u3059"
-      Kanji: "\u3067\u3059"
-      Explanation: 
+      Kanji: 
+      Explanation: "\u3067\u3059 is an auxiliary verb that is an expression of determination
+        or assertion. It states that something 'is' a certain way. "
       GUID: 20fac94d-283b-46cc-ae5a-664116f53045
       Examples:
       - Question: "\u3042\u306A\u305F___\u3002"
         Answer: "\u3067\u3059"
         Translation: It is you.
         Hint: It is
-        GUID: 
+        GUID: 20fac94d-283b-46cc-ae5a-664116f53045
       - Question: "\u30DA\u30F3___\u3002"
         Answer: "\u3067\u3059"
         Translation: It is a pen.
         Hint: It is
-        GUID: 
+        GUID: 20fac94d-283b-46cc-ae5a-664116f53045
       - Question: "\u3055\u304F\u3089___\u3002"
         Answer: "\u3067\u3059"
         Translation: (I) am Sakura.
         Hint: I am
-        GUID: 
+        GUID: 20fac94d-283b-46cc-ae5a-664116f53045
       - Question: "\u53CB\u9054___\u3002"
         Answer: "\u3067\u3059"
         Translation: (He/she) is a friend.
         Hint: It is
-        GUID: 
+        GUID: 20fac94d-283b-46cc-ae5a-664116f53045
       - Question: "\u6691\u3044___\u3002"
         Answer: "\u3067\u3059"
         Translation: It is hot.
         Hint: It is
-        GUID: 
+        GUID: 20fac94d-283b-46cc-ae5a-664116f53045
       - Question: "\u5927\u4E08\u592B___\u3002"
         Answer: "\u3067\u3059"
         Translation: (It/He/she) is fine.
         Hint: It is
-        GUID: 
+        GUID: 20fac94d-283b-46cc-ae5a-664116f53045
       - Question: "\u5371\u967A___\u3002"
         Answer: "\u3067\u3059"
         Translation: It is dangerous.
         Hint: It is
-        GUID: 
+        GUID: 20fac94d-283b-46cc-ae5a-664116f53045
       - Question: "\u5927\u597D\u304D___\u3002"
         Answer: "\u3067\u3059"
         Translation: I am in love with (you/it).
         Hint: I am
-        GUID: 
+        GUID: 20fac94d-283b-46cc-ae5a-664116f53045
       - Question: "\u98A8\u90AA___\u3002"
         Answer: "\u3067\u3059"
         Translation: It is a common cold.
         Hint: It is
-        GUID: 
+        GUID: 20fac94d-283b-46cc-ae5a-664116f53045
       - Question: "\u304A\u6BCD\u3055\u3093___\u3002"
         Answer: "\u3067\u3059"
         Translation: She is (my/her/his) mom.
         Hint: She is
-        GUID: 
+        GUID: 20fac94d-283b-46cc-ae5a-664116f53045
       - Question: "\u72AC___\u3002"
         Answer: "\u3067\u3059"
         Translation: It is a dog.
         Hint: It is
-        GUID: 
+        GUID: 20fac94d-283b-46cc-ae5a-664116f53045
       - Question: "\u30EC\u30B9\u30C8\u30E9\u30F3___\u3002"
         Answer: "\u3067\u3059"
         Translation: It is a restaurant.
         Hint: It is
-        GUID: 
+        GUID: 20fac94d-283b-46cc-ae5a-664116f53045
       - Question: "\u91D1\u66DC\u65E5___\u3002"
         Answer: "\u3067\u3059"
         Translation: It is Friday.
         Hint: It is
-        GUID: 
+        GUID: 20fac94d-283b-46cc-ae5a-664116f53045
       - Question: "\u65E5\u672C\u4EBA___\u3002"
         Answer: "\u3067\u3059"
         Translation: (He/she) is Japanese.
         Hint: '(He/she) is '
-        GUID: 
-    - Kana: "\u306F"
-      Kanji: "\u306F"
-      Explanation: 
-      GUID: e2ac8639-261b-4705-9171-bc5b0da62089
-      Examples:
-      - Question: "\u79C1___\u30C8\u30E0\u3067\u3059\u3002"
-        Answer: "\u306F"
-        Translation: I (as the topic of this sentence) am Tom.
-        Hint: As for... (Highlights sentence topic)
-        GUID: 
-      - Question: "\u3042\u306A\u305F___\u30B8\u30E0\u3067\u3059\u3002"
-        Answer: "\u306F"
-        Translation: You (as the topic of this sentence) are Jim.
-        Hint: As for... (Highlights sentence topic)
-        GUID: 
-      - Question: "\u30C8\u30E0___\u5148\u751F\u3067\u3059\u3002"
-        Answer: "\u306F"
-        Translation: Tom [as the topic of this sentence] is a teacher.
-        Hint: As for... (Highlights sentence topic)
-        GUID: 
-      - Question: "\u30AB\u30D0\u30F3___\u6C5A\u3044\u3002"
-        Answer: "\u306F"
-        Translation: The bag (as the topic of this sentence) is dirty.
-        Hint: As for... (Highlights sentence topic)
-        GUID: 
-      - Question: "\u30AB\u30EC\u30F3\u30C0\u30FC___\u5FC5\u8981\u3067\u3059\u3002"
-        Answer: "\u306F"
-        Translation: A calendar (as the topic of this sentence) is necessary.
-        Hint: As for... (Highlights sentence topic)
-        GUID: 
-      - Question: "\u7384\u95A2___\u6697\u3044\u3002"
-        Answer: "\u306F"
-        Translation: The entrance (as the topic of this sentence) is dark.
-        Hint: As for... (Highlights sentence topic)
-        GUID: 
-      - Question: "\u5F7C___\u771F\u9762\u76EE\u3067\u3059\u3002"
-        Answer: "\u306F"
-        Translation: He (as the topic of this sentence) is serious/diligent/earnest.
-        Hint: As for... (Highlights sentence topic)
-        GUID: 
-      - Question: "\u79C1___\u5FD9\u3057\u3044\u3067\u3059\u3002"
-        Answer: "\u306F"
-        Translation: I (as the topic of this sentence) am busy.
-        Hint: As for... (Highlights sentence topic)
-        GUID: 
-      - Question: "\u660E\u65E5___\u6708\u66DC\u65E5\u3067\u3059\u3002"
-        Answer: "\u306F"
-        Translation: Tomorrow (as the topic of this sentence) is Monday.
-        Hint: As for... (Highlights sentence topic)
-        GUID: 
-      - Question: "\u516C\u5712___\u5E83\u3044\u3002"
-        Answer: "\u306F"
-        Translation: The park (as the topic of this sentence) is spacious (wide).
-        Hint: As for... (Highlights sentence topic)
-        GUID: 
-      - Question: "\u6D77___\u7DBA\u9E97\u3067\u3059\u3002"
-        Answer: "\u306F"
-        Translation: The ocean (as the topic of this sentence) is beautiful.
-        Hint: As for... (Highlights sentence topic)
-        GUID: 
-      - Question: "\u5BAE\u5D0E\u99FF\u3055\u3093___\u6709\u540D\u3067\u3059\u3002"
-        Answer: "\u306F"
-        Translation: Mr. Hayao Miyazaki (as the topic of this sentence) is famous.
-        Hint: As for... (Highlights sentence topic)
-        GUID: 
+        GUID: 20fac94d-283b-46cc-ae5a-664116f53045
     - Kana: "\u3058\u3083\u306A\u3044"
-      Kanji: "\u3058\u3083\u306A\u3044"
-      Explanation: 
+      Kanji: 
+      Explanation: "\u3058\u3083\u306A\u3044 is the casual form of \u3067\u306F\u306A\u3044.
+        \u3067\u306F is regularly contracted to \u3058\u3083 in Japanese, so is worth
+        remembering as its own structure. \u3058\u3083\u306A\u3044 (casual), or \u3067\u306F\u306A\u3044
+        (semi-polite) are the structures used for creating the negative form of nouns
+        and \u306A-Adjectives. These structures are simply added to the base form
+        of the noun or \u306A-Adjective."
       GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
       Examples:
       - Question: "\u72AC____\u3002"
         Answer: "\u3058\u3083\u306A\u3044"
         Translation: It is not a dog.
         Hint: It is not
-        GUID: 
+        GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
       - Question: "\u5148\u751F____\u3002"
         Answer: "\u3058\u3083\u306A\u3044"
         Translation: They are not a teacher
         Hint: It is not
-        GUID: 
+        GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
       - Question: "\u725B\u8089____\u3067\u3059\u3002"
         Answer: "\u3058\u3083\u306A\u3044"
         Translation: It is not beef.
         Hint: It is not
-        GUID: 
+        GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
       - Question: "\u663C\u3054\u306F\u3093\u306F\u3001\u30D1\u30F3____\u3002"
         Answer: "\u3058\u3083\u306A\u3044"
         Translation: Lunch is not bread.
         Hint: It is not
-        GUID: 
+        GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
       - Question: "\u30C6\u30B9\u30C8\u306F\u3001\u91D1\u66DC\u65E5___\u3002"
         Answer: "\u3058\u3083\u306A\u3044"
         Translation: The test is not on Friday.
         Hint: It is not
-        GUID: 
+        GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
       - Question: "\u79C1\u306E\u5ACC\u3044\u306A\u52C9\u5F37\u306F\u6587\u6CD5____\u3002"
         Answer: "\u3058\u3083\u306A\u3044"
         Translation: The study that I dislike is not grammar.
         Hint: It is not
-        GUID: 
+        GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
       - Question: "\u305D\u308C\u306F\u3001\u7802\u7CD6___\u3067\u3057\u3087\u3046\u3002"
         Answer: "\u3058\u3083\u306A\u3044"
         Translation: That is not sugar, right?
         Hint: It is not
-        GUID: 
-    - Kana: "\u304B"
-      Kanji: "\u304B"
-      Explanation: 
-      GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
-      Examples:
-      - Question: "\u3053\u308C\u306F\u672C\u3067\u3059__\u3002"
-        Answer: "\u304B"
-        Translation: Is this a book?
-        Hint: Question Marker
-        GUID: 
-      - Question: "\u3053\u308C\u306F\u3042\u306A\u305F\u306E\u672C\u3067\u3059__\u3002"
-        Answer: "\u304B"
-        Translation: Is this your book?
-        Hint: Question Marker
-        GUID: 
-      - Question: "\u3053\u308C\u3082\u3042\u306A\u305F\u306E\u672C\u3067\u3059__\u3002"
-        Answer: "\u304B"
-        Translation: Is this also your book?
-        Hint: Question Marker
-        GUID: 
-      - Question: "\u3053\u308C\u306F\u30DA\u30F3\u3067\u3059__\u3002"
-        Answer: "\u304B"
-        Translation: Is this a pen?
-        Hint: Question Marker
-        GUID: 
-      - Question: "\u3053\u308C\u306F\u3044\u3044\u3067\u3059__\u3002"
-        Answer: "\u304B"
-        Translation: Is this good?
-        Hint: Question Marker
-        GUID: 
-      - Question: "\u660E\u65E5\u3082\u3044\u3044\u3067\u3059___\u3002"
-        Answer: "\u304B"
-        Translation: Is tomorrow also good?
-        Hint: Question Marker
-        GUID: 
-      - Question: "\u3053\u308C\u306F\u3001\u30E6\u30A6\u30AD\u3055\u3093\u306E\u304A\u6BCD\u3055\u3093\u3067\u3059___\u3002"
-        Answer: "\u304B"
-        Translation: Is this Yuki's mother?
-        Hint: Question Marker
-        GUID: 
-      - Question: "\u3053\u308C\u306F\u30BE\u30F3\u30D3\u3067\u3059___\u3002"
-        Answer: "\u304B"
-        Translation: Is this a zombie?
-        Hint: Question Marker
-        GUID: 
-      - Question: "\u304A\u5143\u6C17\u3067\u3059___\u3002"
-        Answer: "\u304B"
-        Translation: How are you?
-        Hint: Question Marker
-        GUID: 
-      - Question: "\u6620\u753B\u306F\u3044\u3044\u3067\u3059__\u3002"
-        Answer: "\u304B"
-        Translation: Is the movie good?
-        Hint: Question Marker
-        GUID: 
-      - Question: "\u3053\u308C\u306F\u3088\u304F\u306A\u3044\u3067\u3059__\u3002"
-        Answer: "\u304B"
-        Translation: Is this not good?
-        Hint: Question Marker
-        GUID: 
-      - Question: "\u3053\u308C\u306F\u3001\u5FC5\u8981\u3067\u3059__\u3002"
-        Answer: "\u304B"
-        Translation: Is this necessary?
-        Hint: Question Marker
-        GUID: 
+        GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
     - Kana: "\u306E"
-      Kanji: "\u306E"
-      Explanation: 
+      Kanji: 
+      Explanation: "From the perspective of English, \u306E has several different
+        meanings. It can indicate possession, like putting (A)'s on the end of a
+        word. In Japanese, however, the meaning is a bit broader, and shows that
+        (B) is an attribute/possession of (A)."
       GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
       Examples:
       - Question: "\u3042\u308C\u306F\u79C1___\u30DA\u30F3\u3067\u3059\u3002"
         Answer: "\u306E"
         Translation: That over there is my pen.
         Hint: Possessive Indicator
-        GUID: 
+        GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
       - Question: "\u3053\u308C\u3082\u79C1___\u30DA\u30F3\u3067\u3059\u3002"
         Answer: "\u306E"
         Translation: This is also my pen.
         Hint: Possessive Indicator
-        GUID: 
+        GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
       - Question: "\u3053\u308C\u306F\u79C1___\u732B\u3067\u3059\u3002"
         Answer: "\u306E"
         Translation: This is my cat.
         Hint: Possessive Indicator
-        GUID: 
+        GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
       - Question: "\u5148\u751F___\u5098\u3067\u3059\u3002"
         Answer: "\u306E"
         Translation: (It) is the teacher's umbrella.
         Hint: Possessive Indicator
-        GUID: 
+        GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
       - Question: "\u3042\u306A\u305F___\u540D\u524D\u306F\uFF1F"
         Answer: "\u306E"
         Translation: Your name is?
         Hint: Possessive Indicator
-        GUID: 
+        GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
       - Question: "\u3053\u308C\u306F\u3001\u79C1___\u5144\u3060\u3002"
         Answer: "\u306E"
         Translation: This is my older brother.
         Hint: Possessive Indicator
-        GUID: 
+        GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
       - Question: "\u3053\u308C\u306F\u751F\u5F92___\u30CE\u30FC\u30C8\u3067\u3059\u3002"
         Answer: "\u306E"
         Translation: This is the student's notebook.
         Hint: Possessive Indicator
-        GUID: 
+        GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
       - Question: "\u4ECA\u65E5___\u591C\u3002"
         Answer: "\u306E"
         Translation: Today's night (tonight).
         Hint: Possessive Indicator
-        GUID: 
+        GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
       - Question: "\u99C5___\u30DB\u30FC\u30E0\u3002"
         Answer: "\u306E"
         Translation: The station's platform.
         Hint: Possessive Indicator
-        GUID: 
+        GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
       - Question: "\u3053\u308C\u3082\u751F\u5F92___\u30CE\u30FC\u30C8\u3067\u3059\u3002"
         Answer: "\u306E"
         Translation: This is also the student's notebook.
         Hint: Possessive Indicator
-        GUID: 
+        GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
       - Question: "\u3053\u308C\u306F\u304A\u7236\u3055\u3093___\u6642\u8A08\u3060\u3002"
         Answer: "\u306E"
         Translation: This is dad's watch (clock).
         Hint: Possessive Indicator
-        GUID: 
+        GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
       - Question: "\u3053\u308C\u306F\u304A\u6BCD\u3055\u3093___\u90E8\u5C4B\u3067\u3059\u3002"
         Answer: "\u306E"
         Translation: This is mom's room.
         Hint: Possessive Indicator
-        GUID: 
+        GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
+    - Kana: "\u306F"
+      Kanji: 
+      Explanation: "\u306F (pronounced \u308F) is often considered to be one of the
+        most difficult particles to master in Japanese. \u306F marks the topic of
+        the sentence, and describes the whole sentence broadly."
+      GUID: e2ac8639-261b-4705-9171-bc5b0da62089
+      Examples:
+      - Question: "\u79C1___\u30C8\u30E0\u3067\u3059\u3002"
+        Answer: "\u306F"
+        Translation: I (as the topic of this sentence) am Tom.
+        Hint: As for... (Highlights sentence topic)
+        GUID: e2ac8639-261b-4705-9171-bc5b0da62089
+      - Question: "\u3042\u306A\u305F___\u30B8\u30E0\u3067\u3059\u3002"
+        Answer: "\u306F"
+        Translation: You (as the topic of this sentence) are Jim.
+        Hint: As for... (Highlights sentence topic)
+        GUID: e2ac8639-261b-4705-9171-bc5b0da62089
+      - Question: "\u30C8\u30E0___\u5148\u751F\u3067\u3059\u3002"
+        Answer: "\u306F"
+        Translation: Tom [as the topic of this sentence] is a teacher.
+        Hint: As for... (Highlights sentence topic)
+        GUID: e2ac8639-261b-4705-9171-bc5b0da62089
+      - Question: "\u30AB\u30D0\u30F3___\u6C5A\u3044\u3002"
+        Answer: "\u306F"
+        Translation: The bag (as the topic of this sentence) is dirty.
+        Hint: As for... (Highlights sentence topic)
+        GUID: e2ac8639-261b-4705-9171-bc5b0da62089
+      - Question: "\u30AB\u30EC\u30F3\u30C0\u30FC___\u5FC5\u8981\u3067\u3059\u3002"
+        Answer: "\u306F"
+        Translation: A calendar (as the topic of this sentence) is necessary.
+        Hint: As for... (Highlights sentence topic)
+        GUID: e2ac8639-261b-4705-9171-bc5b0da62089
+      - Question: "\u7384\u95A2___\u6697\u3044\u3002"
+        Answer: "\u306F"
+        Translation: The entrance (as the topic of this sentence) is dark.
+        Hint: As for... (Highlights sentence topic)
+        GUID: e2ac8639-261b-4705-9171-bc5b0da62089
+      - Question: "\u5F7C___\u771F\u9762\u76EE\u3067\u3059\u3002"
+        Answer: "\u306F"
+        Translation: He (as the topic of this sentence) is serious/diligent/earnest.
+        Hint: As for... (Highlights sentence topic)
+        GUID: e2ac8639-261b-4705-9171-bc5b0da62089
+      - Question: "\u79C1___\u5FD9\u3057\u3044\u3067\u3059\u3002"
+        Answer: "\u306F"
+        Translation: I (as the topic of this sentence) am busy.
+        Hint: As for... (Highlights sentence topic)
+        GUID: e2ac8639-261b-4705-9171-bc5b0da62089
+      - Question: "\u660E\u65E5___\u6708\u66DC\u65E5\u3067\u3059\u3002"
+        Answer: "\u306F"
+        Translation: Tomorrow (as the topic of this sentence) is Monday.
+        Hint: As for... (Highlights sentence topic)
+        GUID: e2ac8639-261b-4705-9171-bc5b0da62089
+      - Question: "\u516C\u5712___\u5E83\u3044\u3002"
+        Answer: "\u306F"
+        Translation: The park (as the topic of this sentence) is spacious (wide).
+        Hint: As for... (Highlights sentence topic)
+        GUID: e2ac8639-261b-4705-9171-bc5b0da62089
+      - Question: "\u6D77___\u7DBA\u9E97\u3067\u3059\u3002"
+        Answer: "\u306F"
+        Translation: The ocean (as the topic of this sentence) is beautiful.
+        Hint: As for... (Highlights sentence topic)
+        GUID: e2ac8639-261b-4705-9171-bc5b0da62089
+      - Question: "\u5BAE\u5D0E\u99FF\u3055\u3093___\u6709\u540D\u3067\u3059\u3002"
+        Answer: "\u306F"
+        Translation: Mr. Hayao Miyazaki (as the topic of this sentence) is famous.
+        Hint: As for... (Highlights sentence topic)
+        GUID: e2ac8639-261b-4705-9171-bc5b0da62089
+    - Kana: "\u304B"
+      Kanji: 
+      Explanation: "\u304B is a particle that frequently comes at the end of sentences
+        in Japanese, and carries the same meaning as a question mark in English.
+        (It is not limited to appearing at the end of sentences, however). In addition
+        to questions, \u304B can also express uncertainty about something, without
+        strictly being a question."
+      GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
+      Examples:
+      - Question: "\u3053\u308C\u306F\u672C\u3067\u3059__\u3002"
+        Answer: "\u304B"
+        Translation: Is this a book?
+        Hint: Question Marker
+        GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
+      - Question: "\u3053\u308C\u306F\u3042\u306A\u305F\u306E\u672C\u3067\u3059__\u3002"
+        Answer: "\u304B"
+        Translation: Is this your book?
+        Hint: Question Marker
+        GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
+      - Question: "\u3053\u308C\u3082\u3042\u306A\u305F\u306E\u672C\u3067\u3059__\u3002"
+        Answer: "\u304B"
+        Translation: Is this also your book?
+        Hint: Question Marker
+        GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
+      - Question: "\u3053\u308C\u306F\u30DA\u30F3\u3067\u3059__\u3002"
+        Answer: "\u304B"
+        Translation: Is this a pen?
+        Hint: Question Marker
+        GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
+      - Question: "\u3053\u308C\u306F\u3044\u3044\u3067\u3059__\u3002"
+        Answer: "\u304B"
+        Translation: Is this good?
+        Hint: Question Marker
+        GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
+      - Question: "\u660E\u65E5\u3082\u3044\u3044\u3067\u3059___\u3002"
+        Answer: "\u304B"
+        Translation: Is tomorrow also good?
+        Hint: Question Marker
+        GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
+      - Question: "\u3053\u308C\u306F\u3001\u30E6\u30A6\u30AD\u3055\u3093\u306E\u304A\u6BCD\u3055\u3093\u3067\u3059___\u3002"
+        Answer: "\u304B"
+        Translation: Is this Yuki's mother?
+        Hint: Question Marker
+        GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
+      - Question: "\u3053\u308C\u306F\u30BE\u30F3\u30D3\u3067\u3059___\u3002"
+        Answer: "\u304B"
+        Translation: Is this a zombie?
+        Hint: Question Marker
+        GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
+      - Question: "\u304A\u5143\u6C17\u3067\u3059___\u3002"
+        Answer: "\u304B"
+        Translation: How are you?
+        Hint: Question Marker
+        GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
+      - Question: "\u6620\u753B\u306F\u3044\u3044\u3067\u3059__\u3002"
+        Answer: "\u304B"
+        Translation: Is the movie good?
+        Hint: Question Marker
+        GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
+      - Question: "\u3053\u308C\u306F\u3088\u304F\u306A\u3044\u3067\u3059__\u3002"
+        Answer: "\u304B"
+        Translation: Is this not good?
+        Hint: Question Marker
+        GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
+      - Question: "\u3053\u308C\u306F\u3001\u5FC5\u8981\u3067\u3059__\u3002"
+        Answer: "\u304B"
+        Translation: Is this necessary?
+        Hint: Question Marker
+        GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
     GrammerExamples:
     - Question: "\u3042\u306A\u305F___\u3002"
       Answer: "\u3067\u3059"
       Translation: It is you.
       Hint: It is
-      GUID: 
+      GUID: 20fac94d-283b-46cc-ae5a-664116f53045
     - Question: "\u30DA\u30F3___\u3002"
       Answer: "\u3067\u3059"
       Translation: It is a pen.
       Hint: It is
-      GUID: 
+      GUID: 20fac94d-283b-46cc-ae5a-664116f53045
     - Question: "\u3055\u304F\u3089___\u3002"
       Answer: "\u3067\u3059"
       Translation: (I) am Sakura.
       Hint: I am
-      GUID: 
+      GUID: 20fac94d-283b-46cc-ae5a-664116f53045
     - Question: "\u53CB\u9054___\u3002"
       Answer: "\u3067\u3059"
       Translation: (He/she) is a friend.
       Hint: It is
-      GUID: 
+      GUID: 20fac94d-283b-46cc-ae5a-664116f53045
     - Question: "\u6691\u3044___\u3002"
       Answer: "\u3067\u3059"
       Translation: It is hot.
       Hint: It is
-      GUID: 
+      GUID: 20fac94d-283b-46cc-ae5a-664116f53045
     - Question: "\u5927\u4E08\u592B___\u3002"
       Answer: "\u3067\u3059"
       Translation: (It/He/she) is fine.
       Hint: It is
-      GUID: 
+      GUID: 20fac94d-283b-46cc-ae5a-664116f53045
     - Question: "\u5371\u967A___\u3002"
       Answer: "\u3067\u3059"
       Translation: It is dangerous.
       Hint: It is
-      GUID: 
+      GUID: 20fac94d-283b-46cc-ae5a-664116f53045
     - Question: "\u5927\u597D\u304D___\u3002"
       Answer: "\u3067\u3059"
       Translation: I am in love with (you/it).
       Hint: I am
-      GUID: 
+      GUID: 20fac94d-283b-46cc-ae5a-664116f53045
     - Question: "\u98A8\u90AA___\u3002"
       Answer: "\u3067\u3059"
       Translation: It is a common cold.
       Hint: It is
-      GUID: 
+      GUID: 20fac94d-283b-46cc-ae5a-664116f53045
     - Question: "\u304A\u6BCD\u3055\u3093___\u3002"
       Answer: "\u3067\u3059"
       Translation: She is (my/her/his) mom.
       Hint: She is
-      GUID: 
+      GUID: 20fac94d-283b-46cc-ae5a-664116f53045
     - Question: "\u72AC___\u3002"
       Answer: "\u3067\u3059"
       Translation: It is a dog.
       Hint: It is
-      GUID: 
+      GUID: 20fac94d-283b-46cc-ae5a-664116f53045
     - Question: "\u30EC\u30B9\u30C8\u30E9\u30F3___\u3002"
       Answer: "\u3067\u3059"
       Translation: It is a restaurant.
       Hint: It is
-      GUID: 
+      GUID: 20fac94d-283b-46cc-ae5a-664116f53045
     - Question: "\u91D1\u66DC\u65E5___\u3002"
       Answer: "\u3067\u3059"
       Translation: It is Friday.
       Hint: It is
-      GUID: 
+      GUID: 20fac94d-283b-46cc-ae5a-664116f53045
     - Question: "\u65E5\u672C\u4EBA___\u3002"
       Answer: "\u3067\u3059"
       Translation: (He/she) is Japanese.
       Hint: '(He/she) is '
-      GUID: 
+      GUID: 20fac94d-283b-46cc-ae5a-664116f53045
     - Question: "\u79C1___\u30C8\u30E0\u3067\u3059\u3002"
       Answer: "\u306F"
       Translation: I (as the topic of this sentence) am Tom.
       Hint: As for... (Highlights sentence topic)
-      GUID: 
+      GUID: e2ac8639-261b-4705-9171-bc5b0da62089
     - Question: "\u3042\u306A\u305F___\u30B8\u30E0\u3067\u3059\u3002"
       Answer: "\u306F"
       Translation: You (as the topic of this sentence) are Jim.
       Hint: As for... (Highlights sentence topic)
-      GUID: 
+      GUID: e2ac8639-261b-4705-9171-bc5b0da62089
     - Question: "\u30C8\u30E0___\u5148\u751F\u3067\u3059\u3002"
       Answer: "\u306F"
       Translation: Tom [as the topic of this sentence] is a teacher.
       Hint: As for... (Highlights sentence topic)
-      GUID: 
+      GUID: e2ac8639-261b-4705-9171-bc5b0da62089
     - Question: "\u30AB\u30D0\u30F3___\u6C5A\u3044\u3002"
       Answer: "\u306F"
       Translation: The bag (as the topic of this sentence) is dirty.
       Hint: As for... (Highlights sentence topic)
-      GUID: 
+      GUID: e2ac8639-261b-4705-9171-bc5b0da62089
     - Question: "\u30AB\u30EC\u30F3\u30C0\u30FC___\u5FC5\u8981\u3067\u3059\u3002"
       Answer: "\u306F"
       Translation: A calendar (as the topic of this sentence) is necessary.
       Hint: As for... (Highlights sentence topic)
-      GUID: 
+      GUID: e2ac8639-261b-4705-9171-bc5b0da62089
     - Question: "\u7384\u95A2___\u6697\u3044\u3002"
       Answer: "\u306F"
       Translation: The entrance (as the topic of this sentence) is dark.
       Hint: As for... (Highlights sentence topic)
-      GUID: 
+      GUID: e2ac8639-261b-4705-9171-bc5b0da62089
     - Question: "\u5F7C___\u771F\u9762\u76EE\u3067\u3059\u3002"
       Answer: "\u306F"
       Translation: He (as the topic of this sentence) is serious/diligent/earnest.
       Hint: As for... (Highlights sentence topic)
-      GUID: 
+      GUID: e2ac8639-261b-4705-9171-bc5b0da62089
     - Question: "\u79C1___\u5FD9\u3057\u3044\u3067\u3059\u3002"
       Answer: "\u306F"
       Translation: I (as the topic of this sentence) am busy.
       Hint: As for... (Highlights sentence topic)
-      GUID: 
+      GUID: e2ac8639-261b-4705-9171-bc5b0da62089
     - Question: "\u660E\u65E5___\u6708\u66DC\u65E5\u3067\u3059\u3002"
       Answer: "\u306F"
       Translation: Tomorrow (as the topic of this sentence) is Monday.
       Hint: As for... (Highlights sentence topic)
-      GUID: 
+      GUID: e2ac8639-261b-4705-9171-bc5b0da62089
     - Question: "\u516C\u5712___\u5E83\u3044\u3002"
       Answer: "\u306F"
       Translation: The park (as the topic of this sentence) is spacious (wide).
       Hint: As for... (Highlights sentence topic)
-      GUID: 
+      GUID: e2ac8639-261b-4705-9171-bc5b0da62089
     - Question: "\u6D77___\u7DBA\u9E97\u3067\u3059\u3002"
       Answer: "\u306F"
       Translation: The ocean (as the topic of this sentence) is beautiful.
       Hint: As for... (Highlights sentence topic)
-      GUID: 
+      GUID: e2ac8639-261b-4705-9171-bc5b0da62089
     - Question: "\u5BAE\u5D0E\u99FF\u3055\u3093___\u6709\u540D\u3067\u3059\u3002"
       Answer: "\u306F"
       Translation: Mr. Hayao Miyazaki (as the topic of this sentence) is famous.
       Hint: As for... (Highlights sentence topic)
-      GUID: 
+      GUID: e2ac8639-261b-4705-9171-bc5b0da62089
     - Question: "\u72AC____\u3002"
       Answer: "\u3058\u3083\u306A\u3044"
       Translation: It is not a dog.
       Hint: It is not
-      GUID: 
+      GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
     - Question: "\u5148\u751F____\u3002"
       Answer: "\u3058\u3083\u306A\u3044"
       Translation: They are not a teacher
       Hint: It is not
-      GUID: 
+      GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
     - Question: "\u725B\u8089____\u3067\u3059\u3002"
       Answer: "\u3058\u3083\u306A\u3044"
       Translation: It is not beef.
       Hint: It is not
-      GUID: 
+      GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
     - Question: "\u663C\u3054\u306F\u3093\u306F\u3001\u30D1\u30F3____\u3002"
       Answer: "\u3058\u3083\u306A\u3044"
       Translation: Lunch is not bread.
       Hint: It is not
-      GUID: 
+      GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
     - Question: "\u30C6\u30B9\u30C8\u306F\u3001\u91D1\u66DC\u65E5___\u3002"
       Answer: "\u3058\u3083\u306A\u3044"
       Translation: The test is not on Friday.
       Hint: It is not
-      GUID: 
+      GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
     - Question: "\u79C1\u306E\u5ACC\u3044\u306A\u52C9\u5F37\u306F\u6587\u6CD5____\u3002"
       Answer: "\u3058\u3083\u306A\u3044"
       Translation: The study that I dislike is not grammar.
       Hint: It is not
-      GUID: 
+      GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
     - Question: "\u305D\u308C\u306F\u3001\u7802\u7CD6___\u3067\u3057\u3087\u3046\u3002"
       Answer: "\u3058\u3083\u306A\u3044"
       Translation: That is not sugar, right?
       Hint: It is not
-      GUID: 
+      GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
     - Question: "\u3053\u308C\u306F\u672C\u3067\u3059__\u3002"
       Answer: "\u304B"
       Translation: Is this a book?
       Hint: Question Marker
-      GUID: 
+      GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
     - Question: "\u3053\u308C\u306F\u3042\u306A\u305F\u306E\u672C\u3067\u3059__\u3002"
       Answer: "\u304B"
       Translation: Is this your book?
       Hint: Question Marker
-      GUID: 
+      GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
     - Question: "\u3053\u308C\u3082\u3042\u306A\u305F\u306E\u672C\u3067\u3059__\u3002"
       Answer: "\u304B"
       Translation: Is this also your book?
       Hint: Question Marker
-      GUID: 
+      GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
     - Question: "\u3053\u308C\u306F\u30DA\u30F3\u3067\u3059__\u3002"
       Answer: "\u304B"
       Translation: Is this a pen?
       Hint: Question Marker
-      GUID: 
+      GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
     - Question: "\u3053\u308C\u306F\u3044\u3044\u3067\u3059__\u3002"
       Answer: "\u304B"
       Translation: Is this good?
       Hint: Question Marker
-      GUID: 
+      GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
     - Question: "\u660E\u65E5\u3082\u3044\u3044\u3067\u3059___\u3002"
       Answer: "\u304B"
       Translation: Is tomorrow also good?
       Hint: Question Marker
-      GUID: 
+      GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
     - Question: "\u3053\u308C\u306F\u3001\u30E6\u30A6\u30AD\u3055\u3093\u306E\u304A\u6BCD\u3055\u3093\u3067\u3059___\u3002"
       Answer: "\u304B"
       Translation: Is this Yuki's mother?
       Hint: Question Marker
-      GUID: 
+      GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
     - Question: "\u3053\u308C\u306F\u30BE\u30F3\u30D3\u3067\u3059___\u3002"
       Answer: "\u304B"
       Translation: Is this a zombie?
       Hint: Question Marker
-      GUID: 
+      GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
     - Question: "\u304A\u5143\u6C17\u3067\u3059___\u3002"
       Answer: "\u304B"
       Translation: How are you?
       Hint: Question Marker
-      GUID: 
+      GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
     - Question: "\u6620\u753B\u306F\u3044\u3044\u3067\u3059__\u3002"
       Answer: "\u304B"
       Translation: Is the movie good?
       Hint: Question Marker
-      GUID: 
+      GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
     - Question: "\u3053\u308C\u306F\u3088\u304F\u306A\u3044\u3067\u3059__\u3002"
       Answer: "\u304B"
       Translation: Is this not good?
       Hint: Question Marker
-      GUID: 
+      GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
     - Question: "\u3053\u308C\u306F\u3001\u5FC5\u8981\u3067\u3059__\u3002"
       Answer: "\u304B"
       Translation: Is this necessary?
       Hint: Question Marker
-      GUID: 
+      GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
     - Question: "\u3042\u308C\u306F\u79C1___\u30DA\u30F3\u3067\u3059\u3002"
       Answer: "\u306E"
       Translation: That over there is my pen.
       Hint: Possessive Indicator
-      GUID: 
+      GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
     - Question: "\u3053\u308C\u3082\u79C1___\u30DA\u30F3\u3067\u3059\u3002"
       Answer: "\u306E"
       Translation: This is also my pen.
       Hint: Possessive Indicator
-      GUID: 
+      GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
     - Question: "\u3053\u308C\u306F\u79C1___\u732B\u3067\u3059\u3002"
       Answer: "\u306E"
       Translation: This is my cat.
       Hint: Possessive Indicator
-      GUID: 
+      GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
     - Question: "\u5148\u751F___\u5098\u3067\u3059\u3002"
       Answer: "\u306E"
       Translation: (It) is the teacher's umbrella.
       Hint: Possessive Indicator
-      GUID: 
+      GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
     - Question: "\u3042\u306A\u305F___\u540D\u524D\u306F\uFF1F"
       Answer: "\u306E"
       Translation: Your name is?
       Hint: Possessive Indicator
-      GUID: 
+      GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
     - Question: "\u3053\u308C\u306F\u3001\u79C1___\u5144\u3060\u3002"
       Answer: "\u306E"
       Translation: This is my older brother.
       Hint: Possessive Indicator
-      GUID: 
+      GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
     - Question: "\u3053\u308C\u306F\u751F\u5F92___\u30CE\u30FC\u30C8\u3067\u3059\u3002"
       Answer: "\u306E"
       Translation: This is the student's notebook.
       Hint: Possessive Indicator
-      GUID: 
+      GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
     - Question: "\u4ECA\u65E5___\u591C\u3002"
       Answer: "\u306E"
       Translation: Today's night (tonight).
       Hint: Possessive Indicator
-      GUID: 
+      GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
     - Question: "\u99C5___\u30DB\u30FC\u30E0\u3002"
       Answer: "\u306E"
       Translation: The station's platform.
       Hint: Possessive Indicator
-      GUID: 
+      GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
     - Question: "\u3053\u308C\u3082\u751F\u5F92___\u30CE\u30FC\u30C8\u3067\u3059\u3002"
       Answer: "\u306E"
       Translation: This is also the student's notebook.
       Hint: Possessive Indicator
-      GUID: 
+      GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
     - Question: "\u3053\u308C\u306F\u304A\u7236\u3055\u3093___\u6642\u8A08\u3060\u3002"
       Answer: "\u306E"
       Translation: This is dad's watch (clock).
       Hint: Possessive Indicator
-      GUID: 
+      GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
     - Question: "\u3053\u308C\u306F\u304A\u6BCD\u3055\u3093___\u90E8\u5C4B\u3067\u3059\u3002"
       Answer: "\u306E"
       Translation: This is mom's room.
       Hint: Possessive Indicator
-      GUID: 
+      GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
     KoSoDoAs: []
