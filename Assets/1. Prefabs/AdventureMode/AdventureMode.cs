@@ -106,7 +106,20 @@ public class AdventureMode : MonoBehaviour
 
     private void Update()
     {
-        uiMonsterSprite.style.backgroundImage = new StyleBackground(monsterSprite.sprite);
+        if (currentMonster == null)
+        {
+            return;
+        }
+
+        uiMonsterSprite.sprite = monsterSprite.sprite;
+        uiMonsterSprite.scaleMode = ScaleMode.StretchToFill;
+
+        float scale = currentMonster.Scale;
+        Rect rect = monsterSprite.sprite.rect;
+        Vector2 pivot = monsterSprite.sprite.pivot;
+
+        uiMonsterSprite.style.width = rect.width * scale;
+        uiMonsterSprite.style.height = rect.height * scale;
     }
 
     private void MonsterTintRGB()
@@ -304,7 +317,6 @@ public class AdventureMode : MonoBehaviour
             }
             else
             {
-                //SetDialogueBoxText("");
                 SetQuizQuestionType(GetRandomQuestionType(config.questionTypes));
                 if (TryGenerateRandomMonster() == false)
                 {
@@ -327,8 +339,8 @@ public class AdventureMode : MonoBehaviour
         }
 
         SetDialogueBoxText("");
-        quizMediator.CurrentQuiz.PrepareNextQuestion(GetQuestionDifficulty());
         SetTestVisible(true);
+        quizMediator.CurrentQuiz.PrepareNextQuestion(GetQuestionDifficulty());
     }
 
     private QuestionDifficulty GetQuestionDifficulty()

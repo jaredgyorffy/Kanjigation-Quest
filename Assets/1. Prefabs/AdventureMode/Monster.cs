@@ -9,6 +9,7 @@ public class Monster
     //public ConjugationTypes ConjugationTypes;
     public float MaxHP;
     public Color Tint;
+    public float Scale = 5;
     public MonsterType MonsterType;
     public MonsterDifficulty MonsterDifficulty;
 }
@@ -19,7 +20,14 @@ public enum MonsterType
     Skeleton = 1,
     Orc = 2,
     Boss_Golem = 3,
-
+    Chochin = 4,
+    Kasa = 5,
+    Grub = 6,
+    Kodama = 7,
+    Mushroom = 8,
+    Tengu = 9,
+    Tanuki = 10,
+    Boss_Shadow = 11,
 }
 
 public enum MonsterDifficulty

@@ -38,6 +38,26 @@ public class MainMenu : MonoBehaviour
         adventureButton = root.MQ<Button>("Adventure");
         adventureButton.clicked += Adventure;
         warningText.visible = false;
+
+        adventureButton.RegisterCallback<PointerDownEvent>(evt =>
+        {
+            Debug.Log("Pointer Down: " + evt.target);
+        });
+
+        adventureButton.RegisterCallback<PointerUpEvent>(evt =>
+        {
+            Debug.Log("Pointer Up: " + evt.target);
+        });
+
+        adventureButton.RegisterCallback<ClickEvent>(evt =>
+        {
+            Debug.Log("Click Event: " + evt.target);
+        });
+
+        adventureButton.clicked += () =>
+        {
+            Debug.Log("Button Activated!");
+        };
     }
 
     private void Adventure()

@@ -34,6 +34,7 @@ public class TitleScreen : MonoBehaviour
 
     private void TurnOff()
     {
-        this.gameObject.SetActive(false);
+        root.AddToClassList("Disabled");
+        root.pickingMode = PickingMode.Ignore;
     }
 }

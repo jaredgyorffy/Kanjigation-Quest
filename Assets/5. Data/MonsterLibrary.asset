@@ -17,62 +17,51 @@ MonoBehaviour:
     Description: 
     MaxHP: 3
     Tint: {r: 0.9960785, g: 0.7607844, b: 0.8313726, a: 1}
+    Scale: 5
     MonsterType: 0
     MonsterDifficulty: 0
-  - Name: "\u30AF\u30EC\u30C3\u30D4"
+  - Name: "\u304B\u3055"
     Description: 
     MaxHP: 3
     Tint: {r: 1, g: 1, b: 1, a: 1}
-    MonsterType: 0
+    Scale: 4.96
+    MonsterType: 5
     MonsterDifficulty: 0
-  - Name: " \u30A2\u30AB\u30D9\u30A8 "
+  - Name: "\u3061\u3087\u3046\u3061\u3093"
     Description: 
     MaxHP: 3
     Tint: {r: 0.98823535, g: 0.23137257, b: 0.058823533, a: 1}
-    MonsterType: 0
-    MonsterDifficulty: 0
-  - Name: " \u30B0\u30BA\u30BF "
-    Description: 
-    MaxHP: 3
-    Tint: {r: 1, g: 0.6789964, b: 0, a: 1}
-    MonsterType: 0
-    MonsterDifficulty: 0
-  - Name: " \u30A2\u30AA\u30B9\u30B1 "
-    Description: 
-    MaxHP: 3
-    Tint: {r: 0.2901961, g: 0.8745099, b: 0.79215693, a: 1}
-    MonsterType: 0
+    Scale: 5
+    MonsterType: 4
     MonsterDifficulty: 0
   MediumMonsters:
   - Name: "\u30C7\u30A4\u30D6"
     Description: 
     MaxHP: 4
     Tint: {r: 1, g: 0, b: 0, a: 1}
+    Scale: 5
     MonsterType: 1
     MonsterDifficulty: 1
-  - Name: "\u30B9\u30BF\u30F3\u30EA\u30FC"
+  - Name: "\u3061\u3087\u3046\u3061\u3093"
     Description: 
     MaxHP: 4
     Tint: {r: 1, g: 1, b: 1, a: 1}
-    MonsterType: 1
-    MonsterDifficulty: 0
-  - Name: "\u304C\u3057\u3083\u3069\u304F\u308D"
-    Description: 
-    MaxHP: 4
-    Tint: {r: 0, g: 0, b: 0, a: 1}
-    MonsterType: 1
+    Scale: 5
+    MonsterType: 4
     MonsterDifficulty: 1
   HardMonsters:
   - Name: "\u30DE\u30CB\u30FC"
     Description: 
     MaxHP: 5
     Tint: {r: 1, g: 1, b: 1, a: 1}
+    Scale: 5
     MonsterType: 2
     MonsterDifficulty: 2
   - Name: "\u3070\u3051\u3082\u306E"
     Description: 
     MaxHP: 5
     Tint: {r: 1, g: 0, b: 0, a: 1}
+    Scale: 5
     MonsterType: 2
     MonsterDifficulty: 2
   BossMonsters:
@@ -80,5 +69,6 @@ MonoBehaviour:
     Description: Boss
     MaxHP: 10
     Tint: {r: 1, g: 1, b: 1, a: 1}
+    Scale: 5
     MonsterType: 3
     MonsterDifficulty: 3

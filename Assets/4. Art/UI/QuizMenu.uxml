@@ -1,30 +1,40 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/4.%20Art/UI/Styles/Style_Mobile.uss?fileID=7433441132597879392&amp;guid=805c508d13f039945a26e84fa781adcf&amp;type=3#Style_Mobile"/>
     <ui:VisualElement name="Panel" style="flex-grow: 0; margin-left: 0%; margin-top: 0%; margin-right: 0%; margin-bottom: 0%; background-color: rgba(202, 202, 202, 0.27); flex-shrink: 1; padding-top: 5%; padding-right: 5%; padding-bottom: 5%; padding-left: 5%; width: 100%; height: 100%; justify-content: flex-start;">
-        <ui:VisualElement name="Question" class="QuestionBox" style="background-image: url(&quot;project://database/Assets/4.%20Art/Textures/UI/Ornate/YellowSheet.png?fileID=-856019784&amp;guid=11afec88915b7fc4686138c34cd887c4&amp;type=3#YellowSheet_0&quot;); padding-top: 7%; padding-right: 7%; padding-bottom: 7%; padding-left: 7%;">
-            <ui:VisualElement name="UsableSpace" style="flex-grow: 0; flex-shrink: 1; flex-direction: column; top: auto; width: 100%; height: auto; position: relative; -unity-text-align: upper-left; padding-top: 0%; padding-right: 0%; padding-bottom: 0%; padding-left: 0%; -unity-text-auto-size: none;">
-                <ui:VisualElement name="QuestionText" style="flex-grow: 1;">
-                    <ui:Label text="もう" name="Kana" class="Title" style="font-size: 20%; flex-grow: 1; white-space: normal; color: rgb(255, 57, 57); -unity-text-align: lower-left; flex-shrink: 0; -unity-text-generator: advanced; -unity-text-auto-size: best-fit 15px 50px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 1%; padding-right: 0%; padding-bottom: 1%; padding-left: 0%; -unity-font-style: normal; align-self: flex-start;">
+        <ui:VisualElement name="QuestionContainer" style="flex-grow: 0; max-height: 60%; flex-shrink: 1;">
+            <ui:VisualElement name="Question" class="QuestionBox" style="background-image: url(&quot;project://database/Assets/4.%20Art/Textures/UI/Ornate/YellowSheet.png?fileID=-856019784&amp;guid=11afec88915b7fc4686138c34cd887c4&amp;type=3#YellowSheet_0&quot;); padding-top: 7%; padding-right: 7%; padding-bottom: 7%; padding-left: 7%;">
+                <ui:VisualElement name="UsableSpace" style="flex-grow: 0; flex-shrink: 1; flex-direction: column; top: auto; width: 100%; height: auto; position: relative; -unity-text-align: upper-left; padding-top: 0%; padding-right: 0%; padding-bottom: 0%; padding-left: 0%; -unity-text-auto-size: none;">
+                    <ui:VisualElement name="QuestionText" style="flex-grow: 1;">
+                        <ui:Label text="もう" name="Kana" class="Title" style="font-size: 20%; flex-grow: 1; white-space: normal; color: rgb(255, 57, 57); -unity-text-align: lower-left; flex-shrink: 0; -unity-text-generator: advanced; -unity-text-auto-size: best-fit 15px 50px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 1%; padding-right: 0%; padding-bottom: 1%; padding-left: 0%; -unity-font-style: normal; align-self: flex-start;">
+                            <Bindings>
+                                <ui:DataBinding property="text" data-source-path="CurrentKana" binding-mode="ToTarget"/>
+                            </Bindings>
+                        </ui:Label>
+                        <ui:Label text="もう" name="Kanji" class="Title" style="font-size: 40%; align-self: flex-start; flex-grow: 1; white-space: normal; -unity-text-align: lower-left; flex-shrink: 0; -unity-text-auto-size: best-fit 15px 50px; -unity-text-generator: advanced; color: rgb(255, 255, 255); -unity-font-style: normal; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 1%; padding-right: 0%; padding-bottom: 1%; padding-left: 0%;">
+                            <Bindings>
+                                <ui:DataBinding property="text" data-source-path="CurrentKanji" binding-mode="ToTarget"/>
+                            </Bindings>
+                        </ui:Label>
+                    </ui:VisualElement>
+                    <ui:Image name="QuestionImage" style="flex-grow: 1; flex-shrink: 0; background-image: url(&quot;project://database/Assets/4.%20Art/Textures/KoSoADo/doko.jpg?fileID=2800000&amp;guid=754c45ca6155216478d8f5128fc36902&amp;type=3#doko&quot;); background-size: 100% 100%; display: none; align-self: center; align-items: center; border-top-left-radius: 20px; border-top-right-radius: 20px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px; width: 100%; height: 80%; aspect-ratio: 1; justify-content: flex-start;"/>
+                    <ui:Label text="Negative Standard Form Past" name="Question" class="Title" style="-unity-text-align: middle-left; margin-top: 0%; margin-right: 0%; margin-bottom: 0%; margin-left: 0%; padding-top: 2%; padding-right: 0%; padding-bottom: 0%; padding-left: 0%; width: auto; color: rgb(255, 255, 255); -unity-font-style: normal; -unity-text-auto-size: best-fit 10px 75px; -unity-text-generator: advanced; flex-direction: column; flex-wrap: nowrap; flex-shrink: 1; flex-grow: 0;">
                         <Bindings>
-                            <ui:DataBinding property="text" data-source-path="CurrentKana" binding-mode="ToTarget"/>
-                        </Bindings>
-                    </ui:Label>
-                    <ui:Label text="もう" name="Kanji" class="Title" style="font-size: 40%; align-self: flex-start; flex-grow: 1; white-space: normal; -unity-text-align: lower-left; flex-shrink: 0; -unity-text-auto-size: best-fit 15px 50px; -unity-text-generator: advanced; color: rgb(255, 255, 255); -unity-font-style: normal; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 1%; padding-right: 0%; padding-bottom: 1%; padding-left: 0%;">
-                        <Bindings>
-                            <ui:DataBinding property="text" data-source-path="CurrentKanji" binding-mode="ToTarget"/>
+                            <ui:DataBinding property="text" data-source-path="QuestionType" binding-mode="ToTarget"/>
                         </Bindings>
                     </ui:Label>
                 </ui:VisualElement>
-                <ui:Image name="QuestionImage" style="flex-grow: 1; flex-shrink: 0; background-image: url(&quot;project://database/Assets/4.%20Art/Textures/KoSoADo/doko.jpg?fileID=2800000&amp;guid=754c45ca6155216478d8f5128fc36902&amp;type=3#doko&quot;); background-size: 100% 100%; display: none; align-self: center; align-items: center; border-top-left-radius: 20px; border-top-right-radius: 20px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px; width: 100%; height: 80%; aspect-ratio: 1; justify-content: flex-start;"/>
-                <ui:Label text="Negative Standard Form Past" name="Question" class="Title" style="-unity-text-align: middle-left; margin-top: 0%; margin-right: 0%; margin-bottom: 0%; margin-left: 0%; padding-top: 2%; padding-right: 0%; padding-bottom: 0%; padding-left: 0%; width: auto; color: rgb(255, 255, 255); -unity-font-style: normal; -unity-text-auto-size: best-fit 10px 75px; -unity-text-generator: advanced; flex-direction: column; flex-wrap: nowrap; flex-shrink: 1; flex-grow: 0;">
-                    <Bindings>
-                        <ui:DataBinding property="text" data-source-path="QuestionType" binding-mode="ToTarget"/>
-                    </Bindings>
-                </ui:Label>
+            </ui:VisualElement>
+            <ui:VisualElement name="Buttons" style="flex-grow: 1; flex-direction: row; justify-content: space-between;">
+                <ui:Button name="Hint" text="Hint" class="BigButton" style="width: 150px; transition-duration: 0.5s; margin-top: 1%; margin-right: 0%; margin-bottom: 1%; margin-left: 0%; padding-top: 2%; padding-right: 3%; padding-bottom: 3%; padding-left: 3%; -unity-text-auto-size: best-fit 0 25px; -unity-slice-left: 8; -unity-slice-top: 8; -unity-slice-right: 8; -unity-slice-bottom: 8;"/>
+                <ui:Button name="Submit" text="Submit" class="BigButton" style="align-self: center; margin-top: 0%; margin-right: 0%; margin-bottom: 0; margin-left: 2%; width: 150px; padding-bottom: 3%; align-items: flex-end; flex-shrink: 1; padding-top: 2%; justify-content: center;"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="TextAnswer" style="margin-bottom: 15px; flex-shrink: 0; flex-grow: 1;">
+                <ui:VisualElement name="AnswerField" class="Subtitle" style="flex-grow: 0; flex-direction: row; flex-shrink: 0; align-items: flex-start; justify-content: flex-start; align-self: stretch; align-content: flex-start; height: auto; width: 100%;">
+                    <ui:TextField name="TextField" placeholder-text="Type your Answer Here" hide-placeholder-on-focus="false" select-all-on-mouse-up="false" select-all-on-focus="false" is-delayed="false" auto-correction="true" class="Subtitle unity-text-field" style="overflow: hidden; -unity-text-auto-size: best-fit 15px 20px; -unity-text-generator: advanced; font-size: 23px; -unity-text-align: middle-left; border-top-width: 3px; border-right-width: 3px; border-bottom-width: 3px; border-left-width: 3px; border-left-color: rgb(255, 215, 135); border-right-color: rgb(255, 215, 135); border-top-color: rgb(255, 215, 135); border-bottom-color: rgb(255, 215, 135); border-top-left-radius: 7px; border-top-right-radius: 7px; border-bottom-right-radius: 7px; border-bottom-left-radius: 7px; flex-grow: 1; flex-shrink: 1;"/>
+                </ui:VisualElement>
             </ui:VisualElement>
         </ui:VisualElement>
-        <ui:Button name="Hint" text="Hint" class="BigButton" style="width: 25%; transition-duration: 0.5s; margin-top: 1%; margin-right: 0%; margin-bottom: 1%; margin-left: 0%; padding-top: 2.5%; padding-right: 5%; padding-bottom: 5%; padding-left: 5%; -unity-text-auto-size: best-fit 0 25px; -unity-slice-left: 8; -unity-slice-top: 8; -unity-slice-right: 8; -unity-slice-bottom: 8;"/>
-        <ui:VisualElement name="MultipleChoice" class="Disabled" style="color: rgb(255, 255, 255); -unity-text-auto-size: best-fit 9px 15px; -unity-text-generator: advanced; white-space: pre-wrap; text-overflow: ellipsis;">
+        <ui:VisualElement name="MultipleChoice" style="color: rgb(255, 255, 255); -unity-text-auto-size: best-fit 9px 15px; -unity-text-generator: advanced; white-space: pre-wrap; text-overflow: ellipsis; display: none;">
             <ui:Button name="Option1" text="" enabled="true" class="BigButton" style="margin-top: 0%; margin-right: 0%; margin-bottom: 0%; margin-left: 0%; width: 100%; align-items: center; justify-content: center; align-self: center; overflow: visible; visibility: visible; display: flex; padding-top: 15px; padding-right: 15px; padding-bottom: 15px; padding-left: 15px; height: 25%;">
                 <ui:Label text="もう すこし ゆっくり はなして いただけます か もう すこし ゆっくり はなして いただけます か" style="margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; text-overflow: clip; flex-grow: 1; white-space: normal;"/>
             </ui:Button>
@@ -38,12 +48,6 @@
                 <ui:Label text="もう すこし ゆっくり はなして いただけます か もう すこし ゆっくり はなして いただけます か" style="margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; text-overflow: clip; flex-grow: 1; white-space: normal;"/>
             </ui:Button>
         </ui:VisualElement>
-        <ui:VisualElement name="TextAnswer" style="margin-bottom: 15px;">
-            <ui:VisualElement name="AnswerField" class="Subtitle" style="flex-grow: 0; flex-direction: row; flex-shrink: 0; align-items: flex-start; justify-content: flex-start; align-self: stretch; align-content: flex-start; height: auto; width: 100%;">
-                <ui:TextField name="TextField" placeholder-text="Type your Answer Here" hide-placeholder-on-focus="false" select-all-on-mouse-up="false" select-all-on-focus="false" is-delayed="false" auto-correction="true" class="Subtitle unity-text-field" style="overflow: hidden; -unity-text-auto-size: best-fit 15px 20px; -unity-text-generator: advanced; font-size: 23px; -unity-text-align: middle-left; border-top-width: 3px; border-right-width: 3px; border-bottom-width: 3px; border-left-width: 3px; border-left-color: rgb(255, 215, 135); border-right-color: rgb(255, 215, 135); border-top-color: rgb(255, 215, 135); border-bottom-color: rgb(255, 215, 135); border-top-left-radius: 7px; border-top-right-radius: 7px; border-bottom-right-radius: 7px; border-bottom-left-radius: 7px; flex-grow: 1; flex-shrink: 1;"/>
-            </ui:VisualElement>
-        </ui:VisualElement>
-        <ui:Button name="Submit" text="Submit" class="BigButton" style="align-self: center; margin-top: 0%; margin-right: 0%; margin-bottom: 15px; margin-left: 0%; width: 150px; padding-bottom: 5%;"/>
         <ui:Label text="Correct!" display-tooltip-when-elided="true" name="InformationBox" class="Title DialogueBox" style="-unity-text-align: middle-center; white-space: normal; -unity-text-auto-size: best-fit 10px 50px; -unity-text-generator: advanced; text-overflow: ellipsis; height: 25%; width: 100%; color: rgb(255, 255, 255); -unity-text-outline-width: 0; flex-grow: 0; min-height: 25%; max-height: 50%;">
             <Bindings>
                 <ui:DataBinding property="text" data-source-path="InformationText" binding-mode="ToTarget"/>

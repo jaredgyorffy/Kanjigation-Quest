@@ -52,38 +52,12 @@ public class PauseMenu : MonoBehaviour
     private void Start()
     {
         OnResumeButtonClicked();
-        /*playerSettingsService = ServiceLocator.Instance.Get<IPlayerSettingsService>();
-        playerSettingsService.FloatSettingChanged += OnPlayerSettingsFloatChanged;
-        
-        volumeSliderMaster.value = playerSettingsService.GetFloat(PlayerSettingsKeys.VolumeMaster, 0.5f);
-        volumeSliderMusic.value = playerSettingsService.GetFloat(PlayerSettingsKeys.VolumeMusic, 1f);
-        volumeSliderSFX.value = playerSettingsService.GetFloat(PlayerSettingsKeys.VolumeSFX, 1f);
-        volumeSliderEnvironment.value = playerSettingsService.GetFloat(PlayerSettingsKeys.VolumeEnvironment, 1f);*/
     }
 
-    /*private void OnPlayerSettingsFloatChanged(string key, float value)
-    {
-        switch (key)
-        {
-            case PlayerSettingsKeys.VolumeMaster:
-                volumeSliderMaster.value = value;
-                break;
-            case PlayerSettingsKeys.VolumeMusic:
-                volumeSliderMusic.value = value;
-                break;
-            case PlayerSettingsKeys.VolumeSFX:
-                volumeSliderSFX.value = value;
-                break;
-            case PlayerSettingsKeys.VolumeEnvironment:
-                volumeSliderEnvironment.value = value;
-                break;
-        }
-    }*/
 
     private void BindEvents()
     {
         BindPauseMenuEvents();
-        //BindSettingsMenuEvents();
     }
 
     private void PausePerformed()
@@ -172,34 +146,13 @@ public class PauseMenu : MonoBehaviour
 
     private void BindPauseMenuEvents()
     {
-        inputManager.Exit_Performed += ExitPressed;
-
         resumeButton = pauseMenuElement.MQ<Button>("Resume");
         resumeButton.clicked += OnResumeButtonClicked;
         
         exitButton = pauseMenuElement.MQ<Button>("Exit");
         exitButton.clicked += OnExitButtonClicked;
-
-        //quitButton = pauseMenuElement.MQ<Button>("Quit");
-        //quitButton.clicked += OnQuitButtonClicked;
     }
 
-    /*private void BindSettingsMenuEvents()
-    {
-        backToMenuButton = settingsMenuElement.MQ<Button>("Btn_Back");
-        backToMenuButton.clicked += OnBackButtonClicked;
-
-        saveSettingsButton = settingsMenuElement.MQ<Button>("Btn_Save");
-        saveSettingsButton.clicked += OnSaveSettingsButtonClicked;
-    }*/
-
-    private void OnSaveSettingsButtonClicked()
-    {
-        /*playerSettingsService.SetFloat(PlayerSettingsKeys.VolumeMaster, volumeSliderMaster.value);
-        playerSettingsService.SetFloat(PlayerSettingsKeys.VolumeMusic, volumeSliderMusic.value);
-        playerSettingsService.SetFloat(PlayerSettingsKeys.VolumeSFX, volumeSliderSFX.value);
-        playerSettingsService.SetFloat(PlayerSettingsKeys.VolumeEnvironment, volumeSliderEnvironment.value);*/
-    }
 
     private void OnBackButtonClicked()
     {
@@ -249,8 +202,6 @@ public class PauseMenu : MonoBehaviour
     private void OnDisable()
     {
         resumeButton.clicked -= OnResumeButtonClicked;
-        //settingsButton.clicked -= OnSettingsButtonClicked;
         exitButton.clicked -= OnExitButtonClicked;
-        //quitButton.clicked -= OnQuitButtonClicked;
     }
 }

@@ -85,7 +85,7 @@ AnimatorState:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: FadeOut
-  m_Speed: 0.5
+  m_Speed: 1
   m_CycleOffset: 0
   m_Transitions:
   - {fileID: 5419310047492818583}
@@ -233,10 +233,10 @@ AnimatorStateTransition:
   m_IsExit: 0
   serializedVersion: 3
   m_TransitionDuration: 0
-  m_TransitionOffset: 0
-  m_ExitTime: 1.02
+  m_TransitionOffset: 0.05
+  m_ExitTime: 1
   m_HasExitTime: 1
-  m_HasFixedDuration: 1
+  m_HasFixedDuration: 0
   m_InterruptionSource: 0
   m_OrderedInterruption: 1
   m_CanTransitionToSelf: 1
@@ -255,7 +255,7 @@ AnimatorStateTransition:
   m_IsExit: 0
   serializedVersion: 3
   m_TransitionDuration: 0
-  m_TransitionOffset: 0.21930791
+  m_TransitionOffset: 0.23
   m_ExitTime: 1.0234361
   m_HasExitTime: 1
   m_HasFixedDuration: 1
@@ -417,6 +417,85 @@ AnimatorController:
     m_IKPass: 0
     m_SyncedLayerAffectsTiming: 0
     m_Controller: {fileID: 9100000}
+  - serializedVersion: 5
+    m_Name: Chochin
+    m_StateMachine: {fileID: 7311953537455255041}
+    m_Mask: {fileID: 0}
+    m_Motions:
+    - serializedVersion: 2
+      m_State: {fileID: 4693863295576550693}
+      m_Motion: {fileID: 7400000, guid: 77b05a177e57a734e94ef7ed724afaa0, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -4274678746808417515}
+      m_Motion: {fileID: 7400000, guid: 851ab4c8b1d32d7458ccf48a30a9d783, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: 2407328439627686310}
+      m_Motion: {fileID: 7400000, guid: daf7d52db6fc91c428dee4f5cc6bda97, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -3915247013888172608}
+      m_Motion: {fileID: 6443572783760608071, guid: 13c04e84db6ce3749bb2720cadd2b784, type: 3}
+    - serializedVersion: 2
+      m_State: {fileID: -4713424767482705836}
+      m_Motion: {fileID: -1254189684410552900, guid: 13c04e84db6ce3749bb2720cadd2b784, type: 3}
+    - serializedVersion: 2
+      m_State: {fileID: -8758409106107373452}
+      m_Motion: {fileID: 7400000, guid: b7ff714df34f6e94694ea25034f1176c, type: 2}
+    m_Behaviours: []
+    m_BlendingMode: 0
+    m_SyncedLayerIndex: 0
+    m_DefaultWeight: 1
+    m_IKPass: 0
+    m_SyncedLayerAffectsTiming: 0
+    m_Controller: {fileID: 9100000}
+  - serializedVersion: 5
+    m_Name: Kasa
+    m_StateMachine: {fileID: 320227188439660630}
+    m_Mask: {fileID: 0}
+    m_Motions:
+    - serializedVersion: 2
+      m_State: {fileID: -4274678746808417515}
+      m_Motion: {fileID: 7400000, guid: 829cbd1a8275fb74a850420ca47456bd, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: 2407328439627686310}
+      m_Motion: {fileID: 7400000, guid: 48ad5309d143f144f9c3302937c1e10b, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -8758409106107373452}
+      m_Motion: {fileID: 7400000, guid: 8f17e67b371c06a4c9c27f0b5aa403a0, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -3915247013888172608}
+      m_Motion: {fileID: 7400000, guid: 3705f5fad0a77f8468f7c0663174371a, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -4713424767482705836}
+      m_Motion: {fileID: 7400000, guid: b80863fb6f1828d4e9b20dc28a4bd0b5, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: 4693863295576550693}
+      m_Motion: {fileID: 7400000, guid: 581f0564276c07c46be8814d44e9a061, type: 2}
+    m_Behaviours: []
+    m_BlendingMode: 0
+    m_SyncedLayerIndex: 0
+    m_DefaultWeight: 1
+    m_IKPass: 0
+    m_SyncedLayerAffectsTiming: 0
+    m_Controller: {fileID: 9100000}
+--- !u!1107 &320227188439660630
+AnimatorStateMachine:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Kasa
+  m_ChildStates: []
+  m_ChildStateMachines: []
+  m_AnyStateTransitions: []
+  m_EntryTransitions: []
+  m_StateMachineTransitions: {}
+  m_StateMachineBehaviours: []
+  m_AnyStatePosition: {x: 50, y: 20, z: 0}
+  m_EntryPosition: {x: 50, y: 120, z: 0}
+  m_ExitPosition: {x: 800, y: 120, z: 0}
+  m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
+  m_DefaultState: {fileID: 0}
 --- !u!1102 &2407328439627686310
 AnimatorState:
   serializedVersion: 6
@@ -425,7 +504,7 @@ AnimatorState:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Hurt
-  m_Speed: 0.4
+  m_Speed: 1
   m_CycleOffset: 0
   m_Transitions:
   - {fileID: -1325362336547191548}
@@ -584,6 +663,25 @@ AnimatorStateTransition:
   m_InterruptionSource: 0
   m_OrderedInterruption: 1
   m_CanTransitionToSelf: 1
+--- !u!1107 &7311953537455255041
+AnimatorStateMachine:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Chochin
+  m_ChildStates: []
+  m_ChildStateMachines: []
+  m_AnyStateTransitions: []
+  m_EntryTransitions: []
+  m_StateMachineTransitions: {}
+  m_StateMachineBehaviours: []
+  m_AnyStatePosition: {x: 50, y: 20, z: 0}
+  m_EntryPosition: {x: 50, y: 120, z: 0}
+  m_ExitPosition: {x: 800, y: 120, z: 0}
+  m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
+  m_DefaultState: {fileID: 0}
 --- !u!1102 &8670960437695314668
 AnimatorState:
   serializedVersion: 6
@@ -651,7 +749,7 @@ AnimatorStateTransition:
   m_IsExit: 0
   serializedVersion: 3
   m_TransitionDuration: 0
-  m_TransitionOffset: 0
+  m_TransitionOffset: 0.31
   m_ExitTime: 1
   m_HasExitTime: 1
   m_HasFixedDuration: 1
