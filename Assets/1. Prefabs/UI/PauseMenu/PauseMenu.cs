@@ -15,19 +15,9 @@ public class PauseMenu : MonoBehaviour
     private VisualElement settingsMenuElement;
     
     private Button resumeButton;
-    private Button settingsButton;
     private Button exitButton;
-    private Button quitButton;
-
-    //private Button backToMenuButton;
-    //private Button saveSettingsButton;
 
     private bool isGamePaused = false;
-
-    /*Slider volumeSliderMaster;
-    Slider volumeSliderMusic;
-    Slider volumeSliderSFX;
-    Slider volumeSliderEnvironment;*/
 
     [SerializeField] private MainMenu mainMenu;
 
@@ -37,11 +27,6 @@ public class PauseMenu : MonoBehaviour
         root = uiDocument.rootVisualElement;
         pauseMenuElement = root.MQ("PauseMenu");
         settingsMenuElement = root.MQ("SettingsMenu");
-        
-        /*volumeSliderMaster = settingsMenuElement.MQ<Slider>("Slider_Volume_Master");
-        volumeSliderMusic = settingsMenuElement.MQ<Slider>("Slider_Volume_Music");
-        volumeSliderSFX = settingsMenuElement.MQ<Slider>("Slider_Volume_SFX");
-        volumeSliderEnvironment = settingsMenuElement.MQ<Slider>("Slider_Volume_Environment");*/
     }
 
     private void OnEnable()
@@ -57,7 +42,13 @@ public class PauseMenu : MonoBehaviour
 
     private void BindEvents()
     {
-        BindPauseMenuEvents();
+        inputManager.Exit_Performed += ExitPressed;
+
+        resumeButton = pauseMenuElement.MQ<Button>("Resume");
+        resumeButton.clicked += OnResumeButtonClicked;
+
+        exitButton = pauseMenuElement.MQ<Button>("Exit");
+        exitButton.clicked += OnExitButtonClicked;
     }
 
     private void PausePerformed()
@@ -144,22 +135,6 @@ public class PauseMenu : MonoBehaviour
         PausePerformed();
     }
 
-    private void BindPauseMenuEvents()
-    {
-        resumeButton = pauseMenuElement.MQ<Button>("Resume");
-        resumeButton.clicked += OnResumeButtonClicked;
-        
-        exitButton = pauseMenuElement.MQ<Button>("Exit");
-        exitButton.clicked += OnExitButtonClicked;
-    }
-
-
-    private void OnBackButtonClicked()
-    {
-        pauseMenuElement.style.display = DisplayStyle.Flex;
-        settingsMenuElement.style.display = DisplayStyle.None;
-    }
-
     public void ShowUI()
     {
         pauseMenuElement.style.display = DisplayStyle.Flex;
@@ -183,12 +158,6 @@ public class PauseMenu : MonoBehaviour
         ResumeGame();
     }
 
-    private void OnSettingsButtonClicked()
-    {
-        pauseMenuElement.style.display = DisplayStyle.None;
-        settingsMenuElement.style.display = DisplayStyle.Flex;
-    }
-
     private void OnExitButtonClicked()
     {
         ExitToStartScreen();
@@ -201,6 +170,7 @@ public class PauseMenu : MonoBehaviour
 
     private void OnDisable()
     {
+        inputManager.Exit_Performed -= ExitPressed;
         resumeButton.clicked -= OnResumeButtonClicked;
         exitButton.clicked -= OnExitButtonClicked;
     }
