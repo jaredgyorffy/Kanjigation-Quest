@@ -3,6 +3,14 @@ VisualElement {
 
 .Button {
     font-size: 14%;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
 }
 
 .Title {
@@ -31,7 +39,6 @@ VisualElement {
     flex-grow: 0;
     background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/YellowSheet.png?fileID=-1926428315&guid=11afec88915b7fc4686138c34cd887c4&type=3#YellowSheet_1");
     -unity-slice-scale: 2px;
-    -unity-slice-left: 6;
     height: auto;
     margin-top: 0%;
     margin-right: 0%;
@@ -44,26 +51,14 @@ VisualElement {
     width: 100%;
     flex-shrink: 1;
     -unity-slice-type: sliced;
-    -unity-slice-top: 6;
-    -unity-slice-right: 6;
-    -unity-slice-bottom: 6;
 }
 
 .BigButton {
     background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/BlackWhiteUISheet.png?fileID=-1378027541&guid=521c2714e2143f743aa3c488f5e0232f&type=3#BlackWhiteUISheet_31");
-    -unity-slice-scale: 1.5px;
     color: rgb(255, 255, 255);
     -unity-font-definition: url("project://database/Assets/4.%20Art/Fonts/DotGothic16-Regular.ttf?fileID=12800000&guid=b453dfa22041ecd42bd87cff4ce4aa64&type=3#DotGothic16-Regular");
     -unity-text-generator: advanced;
     -unity-text-auto-size: best-fit 10px 25px;
-    border-top-width: 0;
-    border-right-width: 0;
-    border-bottom-width: 0;
-    border-left-width: 0;
-    border-left-color: rgba(0, 0, 0, 0);
-    border-right-color: rgba(0, 0, 0, 0);
-    border-top-color: rgba(0, 0, 0, 0);
-    border-bottom-color: rgba(0, 0, 0, 0);
     background-color: rgba(0, 0, 0, 0);
     transition-timing-function: ease-out-back;
     margin-top: 2.5%;
@@ -79,6 +74,14 @@ VisualElement {
     white-space: nowrap;
     -unity-font-style: bold;
     -unity-background-image-tint-color: rgb(255, 214, 132);
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
 }
 
 .BigButton:active {
@@ -99,10 +102,6 @@ VisualElement {
 .unity-progress-bar__progress {
     background-color: rgb(255, 0, 0);
     transition-duration: 1s;
-    -unity-slice-left: 0;
-    -unity-slice-top: 0;
-    -unity-slice-right: 0;
-    -unity-slice-bottom: 0;
     -unity-slice-type: sliced;
 }
 
@@ -120,12 +119,6 @@ VisualElement {
     margin-left: 0%;
     transition-duration: 0.25s;
     background-image: url("project://database/Assets/4.%20Art/Textures/UI/Dialogue/Buttons/20240709dragonButtonA-Sheet.png?fileID=1039246304&guid=94895963f3638ee4e8fc32d4ac3687d6&type=3#orange button");
-    -unity-slice-scale: 1px;
-    -unity-slice-left: 0;
-    -unity-slice-top: 0;
-    -unity-slice-right: 0;
-    -unity-slice-bottom: 0;
-    -unity-slice-type: sliced;
     padding-top: 2.5%;
     padding-right: 2.5%;
     padding-bottom: 2.5%;
@@ -161,8 +154,6 @@ VisualElement {
 .QuestionBox {
     flex-grow: 0;
     background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/RoyalBlueUISheet.png?fileID=1442199244&guid=9b8bd7c2f9638764ab2226431eae409c&type=3#Box_Filled");
-    -unity-slice-scale: 1.5px;
-    -unity-slice-left: 60;
     height: auto;
     margin-top: 0%;
     margin-right: 0%;
@@ -174,10 +165,6 @@ VisualElement {
     padding-left: 5%;
     width: 100%;
     flex-shrink: 1;
-    -unity-slice-type: sliced;
-    -unity-slice-top: 60;
-    -unity-slice-right: 60;
-    -unity-slice-bottom: 60;
 }
 
 .FullScreenButton {
@@ -201,6 +188,14 @@ VisualElement {
     -unity-text-auto-size: best-fit 10px 100px;
     white-space: pre-wrap;
     -unity-text-align: middle-center;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-left-color: rgba(0, 0, 0, 0);
+    border-right-color: rgba(0, 0, 0, 0);
+    border-top-color: rgba(0, 0, 0, 0);
+    border-bottom-color: rgba(0, 0, 0, 0);
 }
 
 .Foldout {

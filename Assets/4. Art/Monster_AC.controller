@@ -27,6 +27,25 @@ AnimatorState:
   m_MirrorParameter: 
   m_CycleOffsetParameter: 
   m_TimeParameter: 
+--- !u!1107 &-7728345192071294099
+AnimatorStateMachine:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Kodama
+  m_ChildStates: []
+  m_ChildStateMachines: []
+  m_AnyStateTransitions: []
+  m_EntryTransitions: []
+  m_StateMachineTransitions: {}
+  m_StateMachineBehaviours: []
+  m_AnyStatePosition: {x: 50, y: 20, z: 0}
+  m_EntryPosition: {x: 50, y: 120, z: 0}
+  m_ExitPosition: {x: 800, y: 120, z: 0}
+  m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
+  m_DefaultState: {fileID: 0}
 --- !u!1101 &-7542938573547014610
 AnimatorStateTransition:
   m_ObjectHideFlags: 1
@@ -77,6 +96,25 @@ AnimatorStateTransition:
   m_InterruptionSource: 0
   m_OrderedInterruption: 1
   m_CanTransitionToSelf: 1
+--- !u!1107 &-5508505063031201146
+AnimatorStateMachine:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Mushroom
+  m_ChildStates: []
+  m_ChildStateMachines: []
+  m_AnyStateTransitions: []
+  m_EntryTransitions: []
+  m_StateMachineTransitions: {}
+  m_StateMachineBehaviours: []
+  m_AnyStatePosition: {x: 50, y: 20, z: 0}
+  m_EntryPosition: {x: 50, y: 120, z: 0}
+  m_ExitPosition: {x: 800, y: 120, z: 0}
+  m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
+  m_DefaultState: {fileID: 0}
 --- !u!1102 &-4713424767482705836
 AnimatorState:
   serializedVersion: 6
@@ -88,7 +126,7 @@ AnimatorState:
   m_Speed: 1
   m_CycleOffset: 0
   m_Transitions:
-  - {fileID: 5419310047492818583}
+  - {fileID: 6145863810683989026}
   m_StateMachineBehaviours: []
   m_Position: {x: 50, y: 50, z: 0}
   m_IKOnFeet: 0
@@ -174,6 +212,25 @@ AnimatorTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 1
+--- !u!1107 &-2983525826958808739
+AnimatorStateMachine:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Tengu
+  m_ChildStates: []
+  m_ChildStateMachines: []
+  m_AnyStateTransitions: []
+  m_EntryTransitions: []
+  m_StateMachineTransitions: {}
+  m_StateMachineBehaviours: []
+  m_AnyStatePosition: {x: 50, y: 20, z: 0}
+  m_EntryPosition: {x: 50, y: 120, z: 0}
+  m_ExitPosition: {x: 800, y: 120, z: 0}
+  m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
+  m_DefaultState: {fileID: 0}
 --- !u!1101 &-2551194104718025179
 AnimatorStateTransition:
   m_ObjectHideFlags: 1
@@ -199,6 +256,25 @@ AnimatorStateTransition:
   m_InterruptionSource: 0
   m_OrderedInterruption: 1
   m_CanTransitionToSelf: 1
+--- !u!1107 &-2438442548378509526
+AnimatorStateMachine:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Grub
+  m_ChildStates: []
+  m_ChildStateMachines: []
+  m_AnyStateTransitions: []
+  m_EntryTransitions: []
+  m_StateMachineTransitions: {}
+  m_StateMachineBehaviours: []
+  m_AnyStatePosition: {x: 50, y: 20, z: 0}
+  m_EntryPosition: {x: 50, y: 120, z: 0}
+  m_ExitPosition: {x: 800, y: 120, z: 0}
+  m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
+  m_DefaultState: {fileID: 0}
 --- !u!1107 &-2417173966043197719
 AnimatorStateMachine:
   serializedVersion: 6
@@ -350,6 +426,9 @@ AnimatorController:
     - serializedVersion: 2
       m_State: {fileID: -4713424767482705836}
       m_Motion: {fileID: 7400000, guid: 51a6f63e8fe68b94cbda98905a45fa27, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: 8670960437695314668}
+      m_Motion: {fileID: -988057290152270751, guid: 27347426b9efebf4ea9ef0dae7da50e9, type: 3}
     m_Behaviours: []
     m_BlendingMode: 0
     m_SyncedLayerIndex: 0
@@ -380,6 +459,9 @@ AnimatorController:
     - serializedVersion: 2
       m_State: {fileID: -4713424767482705836}
       m_Motion: {fileID: 7400000, guid: f9292a20949352d40bae9c4163612264, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: 8670960437695314668}
+      m_Motion: {fileID: -988057290152270751, guid: 27347426b9efebf4ea9ef0dae7da50e9, type: 3}
     m_Behaviours: []
     m_BlendingMode: 0
     m_SyncedLayerIndex: 0
@@ -410,6 +492,9 @@ AnimatorController:
     - serializedVersion: 2
       m_State: {fileID: -4713424767482705836}
       m_Motion: {fileID: 7400000, guid: d3f510f547eee3f4b91ad4e048eb2ace, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: 8670960437695314668}
+      m_Motion: {fileID: -988057290152270751, guid: 27347426b9efebf4ea9ef0dae7da50e9, type: 3}
     m_Behaviours: []
     m_BlendingMode: 0
     m_SyncedLayerIndex: 0
@@ -440,6 +525,9 @@ AnimatorController:
     - serializedVersion: 2
       m_State: {fileID: -8758409106107373452}
       m_Motion: {fileID: 7400000, guid: b7ff714df34f6e94694ea25034f1176c, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: 8670960437695314668}
+      m_Motion: {fileID: -988057290152270751, guid: 27347426b9efebf4ea9ef0dae7da50e9, type: 3}
     m_Behaviours: []
     m_BlendingMode: 0
     m_SyncedLayerIndex: 0
@@ -470,6 +558,174 @@ AnimatorController:
     - serializedVersion: 2
       m_State: {fileID: 4693863295576550693}
       m_Motion: {fileID: 7400000, guid: 581f0564276c07c46be8814d44e9a061, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: 8670960437695314668}
+      m_Motion: {fileID: -988057290152270751, guid: 27347426b9efebf4ea9ef0dae7da50e9, type: 3}
+    m_Behaviours: []
+    m_BlendingMode: 0
+    m_SyncedLayerIndex: 0
+    m_DefaultWeight: 1
+    m_IKPass: 0
+    m_SyncedLayerAffectsTiming: 0
+    m_Controller: {fileID: 9100000}
+  - serializedVersion: 5
+    m_Name: Grub
+    m_StateMachine: {fileID: -2438442548378509526}
+    m_Mask: {fileID: 0}
+    m_Motions:
+    - serializedVersion: 2
+      m_State: {fileID: 4693863295576550693}
+      m_Motion: {fileID: 7400000, guid: f7318c93f901e7c43baaeb6f32e9f06d, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: 8670960437695314668}
+      m_Motion: {fileID: -988057290152270751, guid: 27347426b9efebf4ea9ef0dae7da50e9, type: 3}
+    - serializedVersion: 2
+      m_State: {fileID: -4274678746808417515}
+      m_Motion: {fileID: 7400000, guid: 33c891ddeada6974e9166cfb351bf954, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: 2407328439627686310}
+      m_Motion: {fileID: 7400000, guid: 56ed9c2019c974f46b827b52a6a85d13, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -8758409106107373452}
+      m_Motion: {fileID: 7400000, guid: 0b368a12cb92a3d428cd0c30c76021df, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -3915247013888172608}
+      m_Motion: {fileID: 7400000, guid: d1b824bf1d6f4c948b0583e83755d926, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -4713424767482705836}
+      m_Motion: {fileID: 7400000, guid: 3631491d5bbd2294b89add98802f9d60, type: 2}
+    m_Behaviours: []
+    m_BlendingMode: 0
+    m_SyncedLayerIndex: 0
+    m_DefaultWeight: 1
+    m_IKPass: 0
+    m_SyncedLayerAffectsTiming: 0
+    m_Controller: {fileID: 9100000}
+  - serializedVersion: 5
+    m_Name: Kodama
+    m_StateMachine: {fileID: -7728345192071294099}
+    m_Mask: {fileID: 0}
+    m_Motions:
+    - serializedVersion: 2
+      m_State: {fileID: 8670960437695314668}
+      m_Motion: {fileID: -988057290152270751, guid: 27347426b9efebf4ea9ef0dae7da50e9, type: 3}
+    - serializedVersion: 2
+      m_State: {fileID: 4693863295576550693}
+      m_Motion: {fileID: 7400000, guid: e86000e0a85d94c46a1ef9ca39ff64a3, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -4274678746808417515}
+      m_Motion: {fileID: 7400000, guid: fbc73c92c0a12464086f681ff6fd1266, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: 2407328439627686310}
+      m_Motion: {fileID: 7400000, guid: 911c814d90405bf429c9df3fa1a668ed, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -8758409106107373452}
+      m_Motion: {fileID: 7400000, guid: 760f1499c88127e43ac8c1c0f87f7cbd, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -3915247013888172608}
+      m_Motion: {fileID: 7400000, guid: de1c26b6fc632fc4a9df47aff2d6151d, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -4713424767482705836}
+      m_Motion: {fileID: 7400000, guid: 0bc923e46edeeb448bbd9dca479ffa8b, type: 2}
+    m_Behaviours: []
+    m_BlendingMode: 0
+    m_SyncedLayerIndex: 0
+    m_DefaultWeight: 1
+    m_IKPass: 0
+    m_SyncedLayerAffectsTiming: 0
+    m_Controller: {fileID: 9100000}
+  - serializedVersion: 5
+    m_Name: Mushroom
+    m_StateMachine: {fileID: -5508505063031201146}
+    m_Mask: {fileID: 0}
+    m_Motions:
+    - serializedVersion: 2
+      m_State: {fileID: 8670960437695314668}
+      m_Motion: {fileID: -988057290152270751, guid: 27347426b9efebf4ea9ef0dae7da50e9, type: 3}
+    - serializedVersion: 2
+      m_State: {fileID: 4693863295576550693}
+      m_Motion: {fileID: 7400000, guid: 4bcdc1a673105824d91bcec7c96ff017, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -4274678746808417515}
+      m_Motion: {fileID: 7400000, guid: 29f55c2ade132d64db4b783019c8cdcc, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: 2407328439627686310}
+      m_Motion: {fileID: 7400000, guid: 968af332d5c585f45bd491370a82e1f0, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -8758409106107373452}
+      m_Motion: {fileID: 7400000, guid: e78cff708027f4d48b9a7ab5bb191715, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -3915247013888172608}
+      m_Motion: {fileID: 7400000, guid: 3c89215ff1b98554b85a39a6759d16f6, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -4713424767482705836}
+      m_Motion: {fileID: 7400000, guid: 325d31355d98d314e88d79a66b03a6d5, type: 2}
+    m_Behaviours: []
+    m_BlendingMode: 0
+    m_SyncedLayerIndex: 0
+    m_DefaultWeight: 1
+    m_IKPass: 0
+    m_SyncedLayerAffectsTiming: 0
+    m_Controller: {fileID: 9100000}
+  - serializedVersion: 5
+    m_Name: Tengu
+    m_StateMachine: {fileID: -2983525826958808739}
+    m_Mask: {fileID: 0}
+    m_Motions:
+    - serializedVersion: 2
+      m_State: {fileID: 8670960437695314668}
+      m_Motion: {fileID: -988057290152270751, guid: 27347426b9efebf4ea9ef0dae7da50e9, type: 3}
+    - serializedVersion: 2
+      m_State: {fileID: 4693863295576550693}
+      m_Motion: {fileID: 7400000, guid: 725c17f000dd2444ca85898537a270d3, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -4274678746808417515}
+      m_Motion: {fileID: 7400000, guid: 2e6aecb79165b6540ad752c1b72885d4, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -8758409106107373452}
+      m_Motion: {fileID: 7400000, guid: 689ebfbf59bed1f4c9ec280428f5e1b3, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: 2407328439627686310}
+      m_Motion: {fileID: 7400000, guid: 50bad13159af5bf4c9dab52b365f8f23, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -3915247013888172608}
+      m_Motion: {fileID: 7400000, guid: e04b32892f51426488702510daac7d3e, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -4713424767482705836}
+      m_Motion: {fileID: 7400000, guid: 325d31355d98d314e88d79a66b03a6d5, type: 2}
+    m_Behaviours: []
+    m_BlendingMode: 0
+    m_SyncedLayerIndex: 0
+    m_DefaultWeight: 1
+    m_IKPass: 0
+    m_SyncedLayerAffectsTiming: 0
+    m_Controller: {fileID: 9100000}
+  - serializedVersion: 5
+    m_Name: Boss_Shadow
+    m_StateMachine: {fileID: 7028922853166756843}
+    m_Mask: {fileID: 0}
+    m_Motions:
+    - serializedVersion: 2
+      m_State: {fileID: 8670960437695314668}
+      m_Motion: {fileID: -988057290152270751, guid: 27347426b9efebf4ea9ef0dae7da50e9, type: 3}
+    - serializedVersion: 2
+      m_State: {fileID: 4693863295576550693}
+      m_Motion: {fileID: 7400000, guid: 9f048fcd45a52d44f97220a7d10760db, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -4274678746808417515}
+      m_Motion: {fileID: 7400000, guid: ebbbb67d1a6c95649b30b9943b1d8bd6, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: 2407328439627686310}
+      m_Motion: {fileID: 7400000, guid: 0baf8d2bacb893345a8572ccb1caf8bf, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -8758409106107373452}
+      m_Motion: {fileID: 7400000, guid: a6ba0e30a36cc154096909520bfec2eb, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -3915247013888172608}
+      m_Motion: {fileID: 7400000, guid: f85f34cf11f8202428e049d9e05d5a42, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: -4713424767482705836}
+      m_Motion: {fileID: 7400000, guid: 325d31355d98d314e88d79a66b03a6d5, type: 2}
     m_Behaviours: []
     m_BlendingMode: 0
     m_SyncedLayerIndex: 0
@@ -503,7 +759,7 @@ AnimatorState:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Hurt
+  m_Name: Hit
   m_Speed: 1
   m_CycleOffset: 0
   m_Transitions:
@@ -635,34 +891,47 @@ AnimatorState:
   m_MirrorParameter: 
   m_CycleOffsetParameter: 
   m_TimeParameter: 
---- !u!1101 &5419310047492818583
+--- !u!1101 &6145863810683989026
 AnimatorStateTransition:
   m_ObjectHideFlags: 1
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: 
-  m_Conditions:
-  - m_ConditionMode: 2
-    m_ConditionEvent: Death
-    m_EventTreshold: 0
-  - m_ConditionMode: 1
-    m_ConditionEvent: Spawned
-    m_EventTreshold: 0
+  m_Conditions: []
   m_DstStateMachine: {fileID: 0}
-  m_DstState: {fileID: 4693863295576550693}
+  m_DstState: {fileID: 8670960437695314668}
   m_Solo: 0
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
   m_TransitionDuration: 0
   m_TransitionOffset: 0
-  m_ExitTime: 0.00000001771881
-  m_HasExitTime: 0
-  m_HasFixedDuration: 0
+  m_ExitTime: 1
+  m_HasExitTime: 1
+  m_HasFixedDuration: 1
   m_InterruptionSource: 0
   m_OrderedInterruption: 1
   m_CanTransitionToSelf: 1
+--- !u!1107 &7028922853166756843
+AnimatorStateMachine:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Boss_Shadow
+  m_ChildStates: []
+  m_ChildStateMachines: []
+  m_AnyStateTransitions: []
+  m_EntryTransitions: []
+  m_StateMachineTransitions: {}
+  m_StateMachineBehaviours: []
+  m_AnyStatePosition: {x: 50, y: 20, z: 0}
+  m_EntryPosition: {x: 50, y: 120, z: 0}
+  m_ExitPosition: {x: 800, y: 120, z: 0}
+  m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
+  m_DefaultState: {fileID: 0}
 --- !u!1107 &7311953537455255041
 AnimatorStateMachine:
   serializedVersion: 6
@@ -703,7 +972,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: 539922b2c6a050e4e8d7262c4ee05b6a, type: 2}
+  m_Motion: {fileID: -988057290152270751, guid: 27347426b9efebf4ea9ef0dae7da50e9, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -719,6 +988,9 @@ AnimatorStateTransition:
   m_Conditions:
   - m_ConditionMode: 1
     m_ConditionEvent: Spawned
+    m_EventTreshold: 0
+  - m_ConditionMode: 2
+    m_ConditionEvent: Death
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 4693863295576550693}

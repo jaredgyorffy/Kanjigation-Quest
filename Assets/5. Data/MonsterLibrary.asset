@@ -13,54 +13,61 @@ MonoBehaviour:
   m_Name: MonsterLibrary
   m_EditorClassIdentifier: Assembly-CSharp::MonsterLibrary
   EasyMonsters:
-  - Name: "\u30D4\u30F3\u30AD\u30FC"
+  - Name: "\u5B50\u30AD\u30CE\u30B3"
     Description: 
     MaxHP: 3
-    Tint: {r: 0.9960785, g: 0.7607844, b: 0.8313726, a: 1}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
     Scale: 5
-    MonsterType: 0
+    MonsterType: 8
     MonsterDifficulty: 0
-  - Name: "\u304B\u3055"
+  - Name: "\u3053\u3060\u307E"
     Description: 
     MaxHP: 3
     Tint: {r: 1, g: 1, b: 1, a: 1}
     Scale: 4.96
-    MonsterType: 5
+    MonsterType: 7
     MonsterDifficulty: 0
-  - Name: "\u3061\u3087\u3046\u3061\u3093"
+  - Name: "\u30B0\u30E9\u30D6 "
     Description: 
     MaxHP: 3
-    Tint: {r: 0.98823535, g: 0.23137257, b: 0.058823533, a: 1}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
     Scale: 5
-    MonsterType: 4
+    MonsterType: 6
     MonsterDifficulty: 0
   MediumMonsters:
-  - Name: "\u30C7\u30A4\u30D6"
-    Description: 
-    MaxHP: 4
-    Tint: {r: 1, g: 0, b: 0, a: 1}
-    Scale: 5
-    MonsterType: 1
-    MonsterDifficulty: 1
-  - Name: "\u3061\u3087\u3046\u3061\u3093"
+  - Name: "\u305F\u306C\u304D"
     Description: 
     MaxHP: 4
     Tint: {r: 1, g: 1, b: 1, a: 1}
     Scale: 5
-    MonsterType: 4
+    MonsterType: 10
+    MonsterDifficulty: 1
+  - Name: "\u30B9\u30B1\u30EB\u30C8\u30F3"
+    Description: 
+    MaxHP: 4
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+    Scale: 5
+    MonsterType: 1
     MonsterDifficulty: 1
   HardMonsters:
-  - Name: "\u30DE\u30CB\u30FC"
+  - Name: "\u304B\u3055"
     Description: 
     MaxHP: 5
     Tint: {r: 1, g: 1, b: 1, a: 1}
     Scale: 5
-    MonsterType: 2
+    MonsterType: 5
+    MonsterDifficulty: 2
+  - Name: "\u3061\u3087\u3046\u3061\u3093"
+    Description: 
+    MaxHP: 5
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+    Scale: 5
+    MonsterType: 4
     MonsterDifficulty: 2
   - Name: "\u3070\u3051\u3082\u306E"
     Description: 
     MaxHP: 5
-    Tint: {r: 1, g: 0, b: 0, a: 1}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
     Scale: 5
     MonsterType: 2
     MonsterDifficulty: 2
@@ -70,5 +77,5 @@ MonoBehaviour:
     MaxHP: 10
     Tint: {r: 1, g: 1, b: 1, a: 1}
     Scale: 5
-    MonsterType: 3
+    MonsterType: 11
     MonsterDifficulty: 3
