@@ -656,7 +656,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: c3a50dc17882ebb45956c13a829b415e, type: 2}
+  - {fileID: 2100000, guid: 66536a301869f6f4aa23dc2f5f26cc22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1144,12 +1144,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DungeonGenerator
   tiles:
-  - {fileID: 7331002870531163759, guid: c544650a8e306ad4bbfe7321c6fd5e34, type: 3}
-  - {fileID: 3068739266856041062, guid: ec0ae127d32d8bd4baa921de4da32ee4, type: 3}
-  - {fileID: 867099293555120590, guid: dfab02c80743a0a4fb418f87f59f05bd, type: 3}
-  - {fileID: 7081146523479863795, guid: 9e4ee0d7e8376934a804d0c1d9f2521c, type: 3}
-  - {fileID: 7331002870531163759, guid: 2bfc751f4b2cbe24d9f7038e601d8ea3, type: 3}
-  - {fileID: 7331002870531163759, guid: 95e72008a750a884395c9096381e3813, type: 3}
+  - {fileID: 4396623644203297163, guid: de57ccd0252f659408b7fe82bd1f4497, type: 3}
   DungeonSize: 5
 --- !u!114 &1649793490
 MonoBehaviour:
@@ -1163,7 +1158,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2dc4a15b64ae9124ab6dd646597e03e5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DungeonCrawler
-  walkDuration: 3
+  walkDuration: 5
   decisionPointDuration: 2
   positionOffset: {x: 0, y: 5, z: 0}
   rotationOffset: {x: 20, y: 0, z: 0}

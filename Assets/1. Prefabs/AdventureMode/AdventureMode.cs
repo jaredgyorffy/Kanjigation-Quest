@@ -297,6 +297,7 @@ public class AdventureMode : MonoBehaviour
             }
             yield return null;
         }
+        SetDialogueBoxText("");
         NextQuestionOrQuiz();
     }
 
