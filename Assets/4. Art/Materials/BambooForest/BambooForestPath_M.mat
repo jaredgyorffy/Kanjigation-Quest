@@ -149,7 +149,7 @@ Material:
     - _ColorAddSubDiff: {r: 0, g: 0, b: 0, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _FadeColor: {r: 0.5176471, g: 0.5176471, b: 0.5176471, a: 1}
-    - _MainColor: {r: 4.2370954, g: 4.2370954, b: 4.2370954, a: 1}
+    - _MainColor: {r: 2.2415786, g: 4.1589003, b: 11.614396, a: 1}
     - _NearFarDistance: {r: 50, g: 100, b: 0, a: 0}
     - _Offset: {r: 0, g: 0, b: 0, a: 0}
     - _Offset_1: {r: 0, g: 0, b: 0, a: 0}

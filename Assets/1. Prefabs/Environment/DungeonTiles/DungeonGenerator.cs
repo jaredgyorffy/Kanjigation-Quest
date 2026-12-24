@@ -7,7 +7,8 @@ using Random = UnityEngine.Random;
 public class DungeonGenerator : MonoBehaviour
 {
     private DungeonCrawler dungeonCrawler;
-    [SerializeField] private List<GameObject> tiles;
+    [SerializeField] private List<WeightedChoice<GameObject>> tiles;
+    private WeightedChooser<GameObject> weightedChooser;
     private List<DungeonTile> dungeonLayout = new();
     [SerializeField] private int DungeonSize;
     public DungeonTile CurrentTile {get; private set;}
@@ -22,13 +23,15 @@ public class DungeonGenerator : MonoBehaviour
         dungeonCrawler.Initialize(transform);
         dungeonCrawler.TileSequenceComplete += TileSequenceComplete;
         dungeonCrawler.TileSequenceStart += TileSequenceStart;
+
+        weightedChooser = new WeightedChooser<GameObject>();
+        foreach (var item in tiles)
+        {
+            weightedChooser.AddChoice(item.Value, item.Weight);
+        }
+
         DungeonTile tile = GenerateTile(this.transform);
         CurrentTile = tile;
-        /*dungeonLayout.Add(tile);
-        for (int i = 0; i < DungeonSize; i++)
-        {
-            dungeonLayout.Add(GenerateTile(dungeonLayout[i].Endpoints[Random.Range(0, dungeonLayout[i].Endpoints.Count)]));
-        }*/
     }
 
     private void EndTileSequence()
@@ -76,7 +79,8 @@ public class DungeonGenerator : MonoBehaviour
 
     private DungeonTile GenerateTile(Transform transform)
     {
-        GameObject tile = Instantiate(tiles[Random.Range(0, tiles.Count)], transform);
+        weightedChooser.Choose(out var choice);
+        GameObject tile = Instantiate(choice, transform);
         tile.transform.parent = this.transform;
         DungeonTile dungeonTile = tile.GetComponent<DungeonTile>();
         return dungeonTile;

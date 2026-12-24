@@ -1144,7 +1144,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DungeonGenerator
   tiles:
-  - {fileID: 4396623644203297163, guid: de57ccd0252f659408b7fe82bd1f4497, type: 3}
+  - Value: {fileID: 867099293555120590, guid: c8513995b187c53479ba5dc866edfbfc, type: 3}
+    Weight: 1
+  - Value: {fileID: 867099293555120590, guid: 0328fd6591cf5db4397102b583a0a19c, type: 3}
+    Weight: 1
+  - Value: {fileID: 867099293555120590, guid: cee37c8a13d259b4ab2c00aa91f99f3c, type: 3}
+    Weight: 1
+  - Value: {fileID: 867099293555120590, guid: 8d4d642514178ea4b9ef74eda75ff095, type: 3}
+    Weight: 5
+  - Value: {fileID: 867099293555120590, guid: 1b7681947aaf98c4f9c82766d180794a, type: 3}
+    Weight: 3
   DungeonSize: 5
 --- !u!114 &1649793490
 MonoBehaviour:
