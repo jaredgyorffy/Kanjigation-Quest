@@ -162,7 +162,6 @@ public class QuizMenu : MonoBehaviour
 
     public void OnSelectedChoice(int choice)
     {
-        Debug.Log(choice);
         SubmitButtonPressed?.Invoke(MultipleChoiceAnswers[choice]);
     }
 

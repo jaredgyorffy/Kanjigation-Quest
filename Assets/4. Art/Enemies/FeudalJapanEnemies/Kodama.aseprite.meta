@@ -7,7 +7,7 @@ ScriptedImporter:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: GreenSpirit_Idle
-    second: {fileID: 7400000, guid: fbc73c92c0a12464086f681ff6fd1266, type: 2}
+    second: {instanceID: 0}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
@@ -33,6 +33,11 @@ ScriptedImporter:
       assembly: UnityEngine.AnimationModule
       name: Kodama_Hit
     second: {fileID: 7400000, guid: 911c814d90405bf429c9df3fa1a668ed, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: Kodama_Idle
+    second: {fileID: 7400000, guid: fbc73c92c0a12464086f681ff6fd1266, type: 2}
   serializedVersion: 2
   userData: 
   assetBundleName: 
@@ -132,7 +137,7 @@ ScriptedImporter:
     generateIndividualEvents: 1
     generateSpriteAtlas: 1
   importFileNodeState: 1
-  platformSettingsDirtyTick: 639336232771280339
+  platformSettingsDirtyTick: 639337123981749527
   textureAssetName: 
   singleSpriteImportData:
   - name: 
@@ -1354,6 +1359,27 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 504, y: 604}
+  - name: Frame_61
+    originalName: 
+    pivot: {x: 0.5, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 504
+      y: 704
+      width: 92
+      height: 92
+    spriteID: 4f5b3589a43ee8e48bdb8decbe88716a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 504, y: 704}
   spriteSheetImportData: []
   tileSetImportData: []
   asepriteLayers:
@@ -1801,8 +1827,8 @@ ScriptedImporter:
         width: 92
         height: 92
       spriteId: 3c249aa6b2f75d545a0e22fd6ea06c05
-    - name: Frame_51
-      frameIndex: 51
+    - name: Frame_50
+      frameIndex: 50
       additiveSortOrder: 0
       cellRect:
         x: 0
@@ -1819,8 +1845,8 @@ ScriptedImporter:
         width: 92
         height: 92
       spriteId: cbbd4c251893f3d4fb8897aa33e8a4e9
-    - name: Frame_54
-      frameIndex: 54
+    - name: Frame_53
+      frameIndex: 53
       additiveSortOrder: 0
       cellRect:
         x: 0
@@ -1873,8 +1899,8 @@ ScriptedImporter:
         width: 92
         height: 92
       spriteId: fd19d06eed2b1c24fa4c74beb41ab163
-    - name: Frame_61
-      frameIndex: 61
+    - name: Frame_60
+      frameIndex: 60
       additiveSortOrder: 0
       cellRect:
         x: 0
@@ -1882,6 +1908,15 @@ ScriptedImporter:
         width: 92
         height: 92
       spriteId: 467c1291fdef25945ab382c52165283a
+    - name: Frame_62
+      frameIndex: 62
+      additiveSortOrder: 0
+      cellRect:
+        x: 0
+        y: 0
+        width: 92
+        height: 92
+      spriteId: 4f5b3589a43ee8e48bdb8decbe88716a
     linkedCells: []
     tileCells: []
     tileSetIndex: 0
