@@ -17,7 +17,7 @@ public class SimpleTest : MonoBehaviour, IQuiz
     private bool confirmAnswer = false;
 
     private bool PracticeMode = false;
-    private bool studyNewItems = false;
+    private bool selfTest = false;
     private bool useKanaKeyboard;
     private string previousAnswer;
 
@@ -52,7 +52,7 @@ public class SimpleTest : MonoBehaviour, IQuiz
         useKanaKeyboard = config.UseKanaKeyboard;
         quizMenu.SetKanaKeyboard(useKanaKeyboard);
         PracticeMode = config.PracticeMode;
-        studyNewItems = config.StudyNewItems;
+        selfTest = config.SelfTest;
     }
 
     public void SetInformationText(string text)
@@ -107,10 +107,11 @@ public class SimpleTest : MonoBehaviour, IQuiz
 
                 SetInformationText("");
                 AnswerSubmitted?.Invoke(false, true, "");
-                if (!PracticeMode && !studyNewItems && QuestionStatisticsManager.IsSupported(questionType) && !string.IsNullOrEmpty(currentQuestion.GUID))
+                if (!PracticeMode && QuestionStatisticsManager.IsSupported(questionType) && !string.IsNullOrEmpty(currentQuestion.GUID))
                 {
                     QuestionStatisticsManager.RecordAnswer(currentQuestion.GUID, GetAnswerType(), false);
                 }
+
                 incorrectlyAnsweredQuestions.Add(currentQuestion);
                 return (false, true, GetAnswer());
             }
@@ -177,12 +178,27 @@ public class SimpleTest : MonoBehaviour, IQuiz
 
     private bool ShouldConfirmAnswer() => PracticeMode && confirmAnswer == false;
 
+    public void SetNextQuestion(Question question)
+    {
+        currentQuestion = question;
+        QuestionType newQuestionType = new();
+        newQuestionType.Title = question.Category.ToString();
+        newQuestionType.Category = question.Category;
+        newQuestionType.UseKanaKeyboard = false;
+        SetQuestionType(newQuestionType);
+        PrepareForQuestion(question);
+    }
+
     public void PrepareNextQuestion(QuestionDifficulty questionDifficulty = QuestionDifficulty.Medium)
     {
         askedQuestions.Add(currentQuestion);
         Question question = GetQuestion(questionDifficulty);
         currentQuestion = question;
+        PrepareForQuestion(question);
+    }
 
+    private void PrepareForQuestion(Question question)
+    {
         if (question.Category != QuestionCategory.KoSoADo)
         {
             SetKana(question.Word);
@@ -208,7 +224,6 @@ public class SimpleTest : MonoBehaviour, IQuiz
             quizMenu.SetMenuType(MenuType.TextAnswer);
             quizMenu.SetTextQuestion(question.QuestionText);
         }
-
     }
 
     private void SetKana(string kana, string Kanji)
@@ -251,7 +266,6 @@ public class SimpleTest : MonoBehaviour, IQuiz
     {
         (Question question, Texture texture) data = QuizUtility.GetKoSOADoQuestion(WordLists);
         quizMenu.SetQuestionImage(data.texture);
-
         return data.question;
     }
 
@@ -272,7 +286,7 @@ public class SimpleTest : MonoBehaviour, IQuiz
 
     private Question GetVocabQuestion(QuestionDifficulty questionDifficulty = QuestionDifficulty.Medium)
     {
-        if (studyNewItems)
+        if (selfTest)
         {
             return QuizUtility.GetVocabQuestion(ref WordLists, QuestionDifficulty.New);
         }

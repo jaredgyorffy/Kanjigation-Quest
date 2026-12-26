@@ -19,6 +19,7 @@ public enum QuestionCategory
 
     Vocab = 300,
     Expression = 301,
+    VocabLearning = 302,
 
     Verb = 401,
     Noun = 402,

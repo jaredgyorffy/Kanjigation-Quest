@@ -12,7 +12,11 @@ public class AdventureMode : MonoBehaviour
     [SerializeField] private UIDocument testScreen;
     private VisualElement testScreenRoot;
 
+    [SerializeField] private UIDocument learningScreen;
+    private VisualElement learningScreenRoot;
+
     [SerializeField] private QuizMediator quizMediator;
+    [SerializeField] private LearningMenu learningMenu;
 
     [SerializeField] private UIDocument battleMenu;
     private VisualElement battleMenuRoot;
@@ -61,9 +65,7 @@ public class AdventureMode : MonoBehaviour
     private DungeonDirection currentDirectionInput;
     private QuestionCategory currentCategory;
 
-    public Action leftButtonPressed;
-    public Action rightButtonPressed;
-    public Action centerButtonPressed;
+    private float learningChance = 0.5f;
 
     private PlayerInventory inventory;
     public bool Initialized { get; private set; }
@@ -72,6 +74,8 @@ public class AdventureMode : MonoBehaviour
     {
         battleMenuRoot = battleMenu.rootVisualElement;
         testScreenRoot = testScreen.rootVisualElement.MQ<VisualElement>("Panel");
+        learningScreenRoot = learningScreen.rootVisualElement;
+        SetlearningVisible(false);
         uiMonsterSprite = battleMenuRoot.MQ<Image>("EnemySprite");
         enemy = battleMenuRoot.MQ<VisualElement>("Enemy");
         player = battleMenuRoot.MQ<VisualElement>("Player");
@@ -81,7 +85,8 @@ public class AdventureMode : MonoBehaviour
         battleMenuRoot.dataSource = this;
         SetBattleScreenVisible(false);
         monsterSprite.enabled = false;
-        dungeonGenerator.TileSequenceComplete += DeployMonster;
+        dungeonGenerator.TileSequenceComplete += GenerateEncounter;
+        learningMenu.SubmitButtonPressed += DeployLearningMonster;
         leftButton = battleMenuRoot.MQ<Button>("Left");
         rightButton = battleMenuRoot.MQ<Button>("Right");
         centerButton = battleMenuRoot.MQ<Button>("Forward");
@@ -134,6 +139,7 @@ public class AdventureMode : MonoBehaviour
         this.config = config;
         quizMediator.SetQuizType(QuestionCategory.Vocab);
         quizMediator.InitializeQuiz(config);
+        learningMenu.InitializeQuiz(config);
         debugEnemyHealth = config.DebugEnemyHealth;
         battleMenu.enabled = true;
         this.playerMaxHP = playerMaxHP;
@@ -142,9 +148,6 @@ public class AdventureMode : MonoBehaviour
         this.restartAction = restartAction;
         if (Initialized != true)
         {
-            leftButton.clicked += leftButtonPressed;
-            rightButton.clicked += rightButtonPressed;
-            centerButton.clicked += centerButtonPressed;
             leftButton.clicked += () => SetNextDirection(DungeonDirection.Left);
             centerButton.clicked += () => SetNextDirection(DungeonDirection.Forward);
             rightButton.clicked += () => SetNextDirection(DungeonDirection.Right);
@@ -269,6 +272,22 @@ public class AdventureMode : MonoBehaviour
         }
     }
 
+    private void SetlearningVisible(bool visible)
+    {
+        if (visible)
+        {
+            learningScreenRoot.AddToClassList("Visible");
+            learningScreenRoot.RemoveFromClassList("Disabled");
+            learningScreen.sortingOrder = 3;
+        }
+        else
+        {
+            learningScreenRoot.AddToClassList("Disabled");
+            learningScreenRoot.RemoveFromClassList("Visible");
+            learningScreen.sortingOrder = 0;
+        }
+    }
+
     IEnumerator WaitForInputBeforeProceeding()
     {
         float timeDelay = inputDelay;
@@ -298,7 +317,16 @@ public class AdventureMode : MonoBehaviour
             yield return null;
         }
         SetDialogueBoxText("");
-        NextQuestionOrQuiz();
+
+        if (currentMonster.MonsterType == MonsterType.Kodama && enemyCurrentHP > 0)
+        {
+            quizMediator.CurrentQuiz.SetNextQuestion(learningMenu.currentQuestion);
+            SetTestVisible(true);
+        }
+        else
+        {
+            NextQuestionOrQuiz();
+        }
     }
 
     private void NextQuestionOrQuiz()
@@ -306,6 +334,8 @@ public class AdventureMode : MonoBehaviour
         if (enemyCurrentHP <= 0)
         {
             CombatRewards();
+
+
             if (dungeonGenerator.CurrentTile.Endpoints.Count > 1)
             {
                 if (campaignOrder.TryPeek(out _) == false)
@@ -399,7 +429,15 @@ public class AdventureMode : MonoBehaviour
         SetDirectionButtonVisibility(false);
         int currentQuestionTypeIndex = GetSelectedDirectionIndex(currentDirectionInput, dungeonGenerator.CurrentTile.Endpoints);
         SetQuizQuestionType(questionTypes[currentQuestionTypeIndex]);
-        TryGenerateRandomMonster();
+        if (currentCategory == QuestionCategory.VocabLearning)
+        {
+            GenerateLearningMonster();
+        }
+        else
+        {
+            TryGenerateRandomMonster();
+        }
+
         DungeonTile nextTile = dungeonGenerator.GenerateNextTile(currentDirectionInput);
     }
 
@@ -431,10 +469,21 @@ public class AdventureMode : MonoBehaviour
         }
 
         questionLibrary.AddRange(config.questionTypes);
+
         List <QuestionType> choices = new();
 
+        bool canStudy = !config.SelfTest && currentMonster.MonsterType != MonsterType.Kodama;
         for (int i = 0; i < endpoints.Count; i++)
         {
+            if (canStudy && RandomUtility.PercentageChanceOfTrue(learningChance))
+            {
+                QuestionType vocabWord = new QuestionType();
+                vocabWord.Title = "New Vocab Word";
+                vocabWord.Category = QuestionCategory.VocabLearning;
+                choices.Add(vocabWord);
+                canStudy = false;
+                continue;
+            }
             QuestionType questionType = GetRandomQuestionType(questionLibrary);
             if (questionLibrary.Count > endpoints.Count - i)
             {
@@ -526,6 +575,85 @@ public class AdventureMode : MonoBehaviour
             player.RemoveFromClassList("Visible");
         }
     }
+
+    private void GenerateEncounter()
+    {
+        if (currentCategory == QuestionCategory.VocabLearning)
+        {
+            DeployShrine();
+        }
+        else
+        {
+            DeployMonster();
+        }
+    }
+
+    private void DeployShrine()
+    {
+        SetBattleUIVisibility(false);
+        uiMonsterSprite.AddToClassList("Visible");
+        uiMonsterSprite.RemoveFromClassList("Hidden");
+        SetDialogueBoxText($"Discovered a shrine to a forgotten word.");
+        SetMonsterSprite((int)currentMonster.MonsterType);
+        animator.SetBool("Death", false);
+        animator.SetBool("Spawned", false);
+        monsterSprite.enabled = true;
+
+        StartCoroutine("WaitForInputBeforeLearning");
+    }
+
+    IEnumerator WaitForInputBeforeLearning()
+    {
+        float timeDelay = inputDelay;
+
+        float time = 0;
+        currentDirectionInput = DungeonDirection.None;
+        while (time < timeDelay)
+        {
+            time += Time.deltaTime;
+            if (currentDirectionInput != DungeonDirection.None)
+            {
+                time = timeDelay;
+            }
+            yield return null;
+        }
+        SetDialogueBoxText("");
+        NextLearning();
+    }
+
+    private void DeployLearningMonster()
+    {
+        SetlearningVisible(false);
+        SetMonsterSprite((int)currentMonster.MonsterType);
+        animator.SetBool("Death", false);
+        animator.SetBool("Spawned", true);
+        monsterSprite.enabled = true;
+        enemyName = currentMonster.Name;
+        enemyCurrentHP = currentMonster.MaxHP;
+        enemyMaxHP = currentMonster.MaxHP;
+        SetDialogueBoxText("");
+
+        enemy.AddToClassList("Visible");
+        SetBattleUIVisibility(true);
+        SetDialogueBoxText($"{currentMonster.Name} appears!");
+        StartCoroutine("WaitForInputBeforeProceeding");
+    }
+
+    private void GenerateLearningMonster()
+    {
+        currentMonster = new Monster();
+        currentMonster.MaxHP = 1;
+        currentMonster.MonsterType = MonsterType.Kodama;
+        currentMonster.MonsterDifficulty = MonsterDifficulty.Easy;
+    }
+
+    private void NextLearning()
+    {
+        SetDialogueBoxText("");
+        learningMenu.PrepareNextLearning();
+        SetlearningVisible(true);
+    }
+
     private void DeployMonster()
     {
         if (debugEnemyHealth)
@@ -538,6 +666,7 @@ public class AdventureMode : MonoBehaviour
         }
         enemyCurrentHP = enemyMaxHP;
 
+        currentMonster.Name = learningMenu.CurrentKanji + "神";
         enemyName = currentMonster.Name;
         uiMonsterSprite.style.unityBackgroundImageTintColor = currentMonster.Tint;
         enemy.RemoveFromClassList("Hidden");
@@ -608,15 +737,26 @@ public class AdventureMode : MonoBehaviour
         }
         else
         {
-            ModifyPlayerHealth(-1);
+            if (currentMonster.MonsterType != MonsterType.Kodama)
+            {
+                ModifyPlayerHealth(-1);
+                animator.SetTrigger("Attack");
+            }
+
             SetDialogueBoxText($"Incorrect! The correct answer was {answer}.");
-            animator.SetTrigger("Attack");
         }
 
         if (enemyCurrentHP <= 0)
         {
             animator.SetBool("Death", true);
-            SetDialogueBoxText($"{answer} is Correct! You defeated the {enemyName}!");
+            if (currentMonster.MonsterType == MonsterType.Kodama)
+            {
+                SetDialogueBoxText($"{answer} is Correct! You are filled with the power of {learningMenu.CurrentKana}!");
+            }
+            else
+            {
+                SetDialogueBoxText($"{answer} is Correct! You defeated the {enemyName}!");
+            }
         }
 
         if (playerCurrentHP <= 0)
@@ -629,8 +769,6 @@ public class AdventureMode : MonoBehaviour
 
     private void OnDestroy()
     {
-        leftButton.clicked -= leftButtonPressed;
-        rightButton.clicked -= rightButtonPressed;
-        centerButton.clicked -= centerButtonPressed;
+
     }
 }

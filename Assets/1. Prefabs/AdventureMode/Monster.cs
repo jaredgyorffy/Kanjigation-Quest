@@ -28,6 +28,7 @@ public enum MonsterType
     Tengu = 9,
     Tanuki = 10,
     Boss_Shadow = 11,
+    Shrine = 12,
 }
 
 public enum MonsterDifficulty

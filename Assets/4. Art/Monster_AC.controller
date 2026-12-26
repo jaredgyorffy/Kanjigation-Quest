@@ -115,6 +115,34 @@ AnimatorStateMachine:
   m_ExitPosition: {x: 800, y: 120, z: 0}
   m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
   m_DefaultState: {fileID: 0}
+--- !u!1101 &-4997938506228126403
+AnimatorStateTransition:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_Conditions:
+  - m_ConditionMode: 2
+    m_ConditionEvent: Death
+    m_EventTreshold: 0
+  - m_ConditionMode: 1
+    m_ConditionEvent: Spawned
+    m_EventTreshold: 0
+  m_DstStateMachine: {fileID: 0}
+  m_DstState: {fileID: 4693863295576550693}
+  m_Solo: 0
+  m_Mute: 0
+  m_IsExit: 0
+  serializedVersion: 3
+  m_TransitionDuration: 0
+  m_TransitionOffset: 0
+  m_ExitTime: 0.0000000099089394
+  m_HasExitTime: 0
+  m_HasFixedDuration: 0
+  m_InterruptionSource: 0
+  m_OrderedInterruption: 1
+  m_CanTransitionToSelf: 1
 --- !u!1102 &-4713424767482705836
 AnimatorState:
   serializedVersion: 6
@@ -122,10 +150,11 @@ AnimatorState:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: FadeOut
+  m_Name: Unspawned
   m_Speed: 1
   m_CycleOffset: 0
   m_Transitions:
+  - {fileID: -4997938506228126403}
   - {fileID: 6145863810683989026}
   m_StateMachineBehaviours: []
   m_Position: {x: 50, y: 50, z: 0}
@@ -596,7 +625,7 @@ AnimatorController:
       m_Motion: {fileID: 7400000, guid: 3631491d5bbd2294b89add98802f9d60, type: 2}
     - serializedVersion: 2
       m_State: {fileID: 0}
-      m_Motion: {fileID: 7400000, guid: e86000e0a85d94c46a1ef9ca39ff64a3, type: 2}
+      m_Motion: {fileID: 0}
     m_Behaviours: []
     m_BlendingMode: 0
     m_SyncedLayerIndex: 0
@@ -611,7 +640,7 @@ AnimatorController:
     m_Motions:
     - serializedVersion: 2
       m_State: {fileID: 8670960437695314668}
-      m_Motion: {fileID: -988057290152270751, guid: 27347426b9efebf4ea9ef0dae7da50e9, type: 3}
+      m_Motion: {fileID: 7400000, guid: afc7dae373b1a9b49bb3b993aa1a0903, type: 2}
     - serializedVersion: 2
       m_State: {fileID: 4693863295576550693}
       m_Motion: {fileID: 7400000, guid: e86000e0a85d94c46a1ef9ca39ff64a3, type: 2}
@@ -629,7 +658,10 @@ AnimatorController:
       m_Motion: {fileID: 7400000, guid: de1c26b6fc632fc4a9df47aff2d6151d, type: 2}
     - serializedVersion: 2
       m_State: {fileID: -4713424767482705836}
-      m_Motion: {fileID: -988057290152270751, guid: 27347426b9efebf4ea9ef0dae7da50e9, type: 3}
+      m_Motion: {fileID: 7400000, guid: 0bc923e46edeeb448bbd9dca479ffa8b, type: 2}
+    - serializedVersion: 2
+      m_State: {fileID: 0}
+      m_Motion: {fileID: 7400000, guid: 0bc923e46edeeb448bbd9dca479ffa8b, type: 2}
     m_Behaviours: []
     m_BlendingMode: 0
     m_SyncedLayerIndex: 0
@@ -953,7 +985,10 @@ AnimatorStateTransition:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: 
-  m_Conditions: []
+  m_Conditions:
+  - m_ConditionMode: 2
+    m_ConditionEvent: Death
+    m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 8670960437695314668}
   m_Solo: 0
@@ -962,9 +997,9 @@ AnimatorStateTransition:
   serializedVersion: 3
   m_TransitionDuration: 0
   m_TransitionOffset: 0
-  m_ExitTime: 1
-  m_HasExitTime: 1
-  m_HasFixedDuration: 1
+  m_ExitTime: 5.455225e-10
+  m_HasExitTime: 0
+  m_HasFixedDuration: 0
   m_InterruptionSource: 0
   m_OrderedInterruption: 1
   m_CanTransitionToSelf: 1
@@ -1013,7 +1048,7 @@ AnimatorState:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Initial Spawn
+  m_Name: PreparingToSpawn
   m_Speed: 1
   m_CycleOffset: 0
   m_Transitions:

@@ -8,6 +8,7 @@ public interface IQuiz
     public void SetInformationText(string text);
     public (bool, bool, string) OnPressSubmit(string answer);
     public bool CheckAnswer(string userAnswer);
+    public void SetNextQuestion(Question quesiton);
     public void PrepareNextQuestion(QuestionDifficulty questionDifficulty = QuestionDifficulty.Medium);
     public void ToggleHint(bool hintVisible);
 }

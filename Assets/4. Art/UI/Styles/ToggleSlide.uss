@@ -9,6 +9,10 @@
     border-top-color: rgba(0, 0, 0, 0);
     border-bottom-color: rgba(0, 0, 0, 0);
     color: rgba(27, 27, 27, 0);
+    -unity-slice-left: 10;
+    -unity-slice-right: 10;
+    -unity-slice-top: 9;
+    -unity-slice-bottom: 9;
 }
 
 .Toggle:checked > .unity-toggle__input > .unity-toggle__checkmark {
@@ -26,4 +30,8 @@
     border-right-width: 0;
     border-bottom-width: 0;
     border-left-width: 0;
+    background-size: 75% 75%;
+    background-position-x: center;
+    background-position-y: center;
+    left: -1px;
 }

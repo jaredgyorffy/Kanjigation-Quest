@@ -108,7 +108,7 @@ public class MainMenu : MonoBehaviour
 
         CreateOption("PracticeMode", "Practice Mode", option);
 
-        CreateOption("PlacementTest", "Study New Items", option);
+        CreateOption("PlacementTest", "Placement Mode", option);
 
         CreateOption("AutoKeyboard", "Use Kana Keyboard", option);
 
@@ -259,7 +259,7 @@ public class MainMenu : MonoBehaviour
         }
 
         config.PracticeMode = optionsToggles[0].value;
-        config.StudyNewItems = optionsToggles[1].value;
+        config.SelfTest = optionsToggles[1].value;
         config.UseKanaKeyboard = optionsToggles[2].value;
         config.DebugEnemyHealth = optionsToggles[3].value;
         config.EndlessMode = optionsToggles[4].value;
@@ -302,7 +302,7 @@ public class QuizConfiguration
     public bool PracticeMode = false;
     public bool UseKanaKeyboard = false;
     public bool EndlessMode = false;
-    public bool StudyNewItems = false;
+    public bool SelfTest = false;
 
     public List<QuestionType> questionTypes = new();
     public List<Verb> Verbs = new();

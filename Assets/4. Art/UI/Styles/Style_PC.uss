@@ -57,12 +57,6 @@ VisualElement {
     margin-left: 0%;
     transition-duration: 0.25s;
     background-image: url("project://database/Assets/4.%20Art/Textures/UI/Dialogue/Buttons/20240709dragonButtonA-Sheet.png?fileID=1039246304&guid=94895963f3638ee4e8fc32d4ac3687d6&type=3#orange button");
-    -unity-slice-scale: 2.5px;
-    -unity-slice-left: 0;
-    -unity-slice-top: 0;
-    -unity-slice-right: 0;
-    -unity-slice-bottom: 0;
-    -unity-slice-type: sliced;
     padding-top: 2.5%;
     padding-right: 2.5%;
     padding-bottom: 2.5%;

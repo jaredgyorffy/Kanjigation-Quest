@@ -8,6 +8,7 @@ using UnityEngine;
 [Serializable]
 public class AnswerStatistics
 {
+    public bool Unlocked;
     public int correctCount;
     public int incorrectCount;
 
@@ -67,6 +68,20 @@ public class AnswerStatistics
 
     public void RecordAnswer(bool correct)
     {
+        lastEncounteredUtc =
+        DateTime.UtcNow.ToString("O");
+
+        if ((!Unlocked && TotalAttempts > 0))
+        {
+            Unlocked = true;
+        }
+
+        if ((!Unlocked) && correct)
+        {
+            Unlocked = true;
+            return;
+        }
+
         if (correct)
         {
             correctCount++;
@@ -79,9 +94,6 @@ public class AnswerStatistics
             consecutiveIncorrect++;
             consecutiveCorrect = 0;
         }
-
-        lastEncounteredUtc =
-            DateTime.UtcNow.ToString("O");
     }
 }
 
@@ -315,7 +327,7 @@ public static class QuestionStatisticsManager
 
     internal static bool IsSupported(QuestionType questionType)
     {
-        if (questionType.Category == QuestionCategory.Vocab)
+        if (questionType.Category == QuestionCategory.Vocab || questionType.Category == QuestionCategory.VocabLearning)
         {
             return true;
         }
