@@ -464,6 +464,7 @@ MonoBehaviour:
   monster: {fileID: 1255470992}
   monsterLibrary: {fileID: 11400000, guid: cd4e58cfc7e89b645958adbed3160838, type: 2}
   dungeonGenerator: {fileID: 1649793489}
+  inputManager: {fileID: 130747970}
 --- !u!4 &689657736
 Transform:
   m_ObjectHideFlags: 0

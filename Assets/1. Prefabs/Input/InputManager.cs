@@ -1,5 +1,4 @@
 
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -11,7 +10,16 @@ public class InputManager : MonoBehaviour, Actions.IQuizActions
     public event InputDelegate Submit_Cancelled;
     public event InputDelegate Exit_Performed;
     public event InputDelegate Exit_Cancelled;
-    
+
+    public event InputDelegate Left_Performed;
+    public event InputDelegate Left_Cancelled;
+
+    public event InputDelegate Forward_Performed;
+    public event InputDelegate Forward_Cancelled;
+
+    public event InputDelegate Right_Performed;
+    public event InputDelegate Right_Cancelled;
+
     private void Awake()
     {
        actions = new Actions();
@@ -42,6 +50,45 @@ public class InputManager : MonoBehaviour, Actions.IQuizActions
         if (context.canceled)
         {
             Submit_Cancelled?.Invoke(context);
+        }
+    }
+
+    public void OnLeft(InputAction.CallbackContext context)
+    {
+        if (context.performed)
+        {
+            Left_Performed?.Invoke(context);
+        }
+
+        if (context.canceled)
+        {
+            Left_Cancelled?.Invoke(context);
+        }
+    }
+
+    public void OnRight(InputAction.CallbackContext context)
+    {
+        if (context.performed)
+        {
+            Right_Performed?.Invoke(context);
+        }
+
+        if (context.canceled)
+        {
+            Right_Cancelled?.Invoke(context);
+        }
+    }
+
+    public void OnForward(InputAction.CallbackContext context)
+    {
+        if (context.performed)
+        {
+            Forward_Performed?.Invoke(context);
+        }
+
+        if (context.canceled)
+        {
+            Forward_Cancelled?.Invoke(context);
         }
     }
 }

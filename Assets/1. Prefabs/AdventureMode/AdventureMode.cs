@@ -68,6 +68,7 @@ public class AdventureMode : MonoBehaviour
     private float learningChance = 0.5f;
 
     private PlayerInventory inventory;
+    [SerializeField] private InputManager inputManager;
     public bool Initialized { get; private set; }
 
     void Start()
@@ -151,6 +152,11 @@ public class AdventureMode : MonoBehaviour
             leftButton.clicked += () => SetNextDirection(DungeonDirection.Left);
             centerButton.clicked += () => SetNextDirection(DungeonDirection.Forward);
             rightButton.clicked += () => SetNextDirection(DungeonDirection.Right);
+            inputManager.Submit_Performed += SubmitPerformed;
+            inputManager.Forward_Performed += ForwardPerformed;
+            inputManager.Left_Performed += LeftPerformed;
+            inputManager.Right_Performed += RightPerformed;
+
             quizMediator.AnswerSubmitted += ResolveBattle;
         }
 
@@ -158,6 +164,26 @@ public class AdventureMode : MonoBehaviour
         SetQuizQuestionType(GetRandomQuestionType(config.questionTypes));
         SetDirectionButtonVisibility(false);
         StartAdventure();
+    }
+
+    private void SubmitPerformed(UnityEngine.InputSystem.InputAction.CallbackContext obj)
+    {
+        SetNextDirection(DungeonDirection.Forward);
+    }
+
+    private void LeftPerformed(UnityEngine.InputSystem.InputAction.CallbackContext obj)
+    {
+        SetNextDirection(DungeonDirection.Left);
+    }
+
+    private void RightPerformed(UnityEngine.InputSystem.InputAction.CallbackContext obj)
+    {
+        SetNextDirection(DungeonDirection.Right);
+    }
+
+    private void ForwardPerformed(UnityEngine.InputSystem.InputAction.CallbackContext obj)
+    {
+        SetNextDirection(DungeonDirection.Forward);
     }
 
     private void StartAdventure()
@@ -320,8 +346,9 @@ public class AdventureMode : MonoBehaviour
 
         if (currentMonster.MonsterType == MonsterType.Kodama && enemyCurrentHP > 0)
         {
-            quizMediator.CurrentQuiz.SetNextQuestion(learningMenu.currentQuestion);
             SetTestVisible(true);
+            quizMediator.CurrentQuiz.SetNextQuestion(learningMenu.currentQuestion);
+
         }
         else
         {
@@ -334,7 +361,6 @@ public class AdventureMode : MonoBehaviour
         if (enemyCurrentHP <= 0)
         {
             CombatRewards();
-
 
             if (dungeonGenerator.CurrentTile.Endpoints.Count > 1)
             {
@@ -769,6 +795,13 @@ public class AdventureMode : MonoBehaviour
 
     private void OnDestroy()
     {
-
+        leftButton.clicked -= () => SetNextDirection(DungeonDirection.Left);
+        centerButton.clicked -= () => SetNextDirection(DungeonDirection.Forward);
+        rightButton.clicked -= () => SetNextDirection(DungeonDirection.Right);
+        inputManager.Submit_Performed -= SubmitPerformed;
+        inputManager.Forward_Performed -= ForwardPerformed;
+        inputManager.Left_Performed -= LeftPerformed;
+        inputManager.Right_Performed -= RightPerformed;
+        quizMediator.AnswerSubmitted -= ResolveBattle;
     }
 }
