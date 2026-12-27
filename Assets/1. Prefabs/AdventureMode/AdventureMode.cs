@@ -628,6 +628,7 @@ public class AdventureMode : MonoBehaviour
         animator.SetBool("Death", false);
         animator.SetBool("Spawned", true);
         monsterSprite.enabled = true;
+        currentMonster.Name = learningMenu.CurrentKanji + "神";
         enemyName = currentMonster.Name;
         enemyCurrentHP = currentMonster.MaxHP;
         enemyMaxHP = currentMonster.MaxHP;
@@ -666,7 +667,6 @@ public class AdventureMode : MonoBehaviour
         }
         enemyCurrentHP = enemyMaxHP;
 
-        currentMonster.Name = learningMenu.CurrentKanji + "神";
         enemyName = currentMonster.Name;
         uiMonsterSprite.style.unityBackgroundImageTintColor = currentMonster.Tint;
         enemy.RemoveFromClassList("Hidden");

@@ -34,8 +34,8 @@ public class AnswerStatistics
     {
         get
         {
-            if (TotalAttempts == 0)
-                return 50;
+            if (!Unlocked)
+                return (int)BaseDifficulty;
 
             float adjustment =
                 consecutiveIncorrect * 10f -
@@ -71,10 +71,7 @@ public class AnswerStatistics
         lastEncounteredUtc =
         DateTime.UtcNow.ToString("O");
 
-        if ((!Unlocked && TotalAttempts > 0))
-        {
-            Unlocked = true;
-        }
+        CheckIfUnlocked();
 
         if ((!Unlocked) && correct)
         {
@@ -94,6 +91,15 @@ public class AnswerStatistics
             consecutiveIncorrect++;
             consecutiveCorrect = 0;
         }
+    }
+
+    public bool CheckIfUnlocked()
+    {
+        if ((!Unlocked && TotalAttempts > 0))
+        {
+            Unlocked = true;
+        }
+        return Unlocked;
     }
 }
 
@@ -122,14 +128,45 @@ public class QuestionStatistics
         };
     }
 
-    public int TotalAttempts =>
-        meaning.TotalAttempts + reading.TotalAttempts;
+    public bool IsUnlocked(AnswerType type = AnswerType.Meaning)
+    {
+        switch (type)
+        {
+        case AnswerType.Meaning:
+            return meaning.CheckIfUnlocked();
+        case AnswerType.Reading:
+            return reading.CheckIfUnlocked();
+        default:
+            return meaning.CheckIfUnlocked();
+        }
+    }
 
-    // Combined difficulty for the vocabulary word.
-    public int Difficulty =>
-        Mathf.RoundToInt(
-            (meaning.Difficulty + reading.Difficulty) / 2f
-        );
+    public int TotalAttempts(AnswerType type)
+    {
+        switch (type)
+        {
+        case AnswerType.Meaning:
+            return meaning.TotalAttempts;
+        case AnswerType.Reading:
+            return reading.TotalAttempts;
+        default:
+            return meaning.TotalAttempts;
+        }
+    }
+
+    public int Difficulty(AnswerType type)
+    {
+        switch (type)
+        {
+        case AnswerType.Meaning:
+            return meaning.Difficulty;
+        case AnswerType.Reading:
+            return reading.Difficulty;
+        default:
+            return meaning.Difficulty;
+        }
+    }
+
 }
 
 [Serializable]
@@ -197,8 +234,8 @@ public static class QuestionStatisticsManager
     }
 
     public static AnswerStatistics Get(
-        string questionId,
-        AnswerType type)
+    string questionId,
+    AnswerType type)
     {
         return Get(questionId).Get(type);
     }
@@ -220,11 +257,6 @@ public static class QuestionStatisticsManager
         AnswerType type)
     {
         return Get(questionId, type).Difficulty;
-    }
-
-    public static int GetDifficulty(string questionId)
-    {
-        return Get(questionId).Difficulty;
     }
 
     public static void Save()
@@ -327,7 +359,11 @@ public static class QuestionStatisticsManager
 
     internal static bool IsSupported(QuestionType questionType)
     {
-        if (questionType.Category == QuestionCategory.Vocab || questionType.Category == QuestionCategory.VocabLearning)
+        if (questionType.Category == QuestionCategory.Vocab || 
+            questionType.Category == QuestionCategory.VocabLearning || 
+            questionType.Category == QuestionCategory.Grammar ||
+            questionType.Category == QuestionCategory.Reading ||
+            questionType.Category == QuestionCategory.Expression)
         {
             return true;
         }

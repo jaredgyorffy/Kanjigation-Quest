@@ -984,11 +984,14 @@ MonoBehaviour:
       - "I rarely go to my friend\u2019s house"
       - "I often go to my parents\u2019 house"
     GrammerList:
-    - Kana: "\u3092"
-      Kanji: 
-      Explanation: Indicates "direct objects", the kind of things that are directly
+    - kana: "\u3092"
+      kanji: 
+      meaning:
+      - Indicates "direct objects", the kind of things that are directly involved
+        in or affect by the event.
+      meaningFull: Indicates "direct objects", the kind of things that are directly
         involved in or affect by the event.
-      GUID: 51c1eb53-3b74-40df-bdba-57a79749e28f
+      guid: 51c1eb53-3b74-40df-bdba-57a79749e28f
       Examples:
       - Question: "\u6F22\u5B57__\u899A\u3048\u308B\u3002"
         Answer: "\u3092"
@@ -1015,11 +1018,13 @@ MonoBehaviour:
         Translation: To look at the clock. (object marker)
         Hint: Object marking particle
         GUID: 51c1eb53-3b74-40df-bdba-57a79749e28f
-    - Kana: "\u3067"
-      Kanji: 
-      Explanation: This particle indicates where the event described by the verb
+    - kana: "\u3067"
+      kanji: 
+      meaning:
+      - This particle indicates where the event described by the verb takes place
+      meaningFull: This particle indicates where the event described by the verb
         takes place
-      GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
+      guid: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
       Examples:
       - Question: "\u305D\u3053____\u5BDD\u308B\u3002"
         Answer: "\u3067"
@@ -1061,11 +1066,13 @@ MonoBehaviour:
         Translation: He BBQs at the park.
         Hint: At, In
         GUID: 47cb8d87-18e5-46f8-8644-a561c2caa7a5
-    - Kana: "\u306B"
-      Kanji: 
-      Explanation: The goal towards which things move, or the time at which an event
+    - kana: "\u306B"
+      kanji: 
+      meaning:
+      - The goal towards which things move, or the time at which an event takes place.
+      meaningFull: The goal towards which things move, or the time at which an event
         takes place.
-      GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
+      guid: fb1e0c91-6327-4720-a95b-557bdf94384b
       Examples:
       - Question: "\u5F7C\u306F\u90E8\u5C4B____\u3044\u307E\u3059\u3088\u3002"
         Answer: "\u306B"
@@ -1127,12 +1134,16 @@ MonoBehaviour:
         Translation: To go to the hospital.
         Hint: In, At, To, For, On
         GUID: fb1e0c91-6327-4720-a95b-557bdf94384b
-    - Kana: "\u3078"
-      Kanji: 
-      Explanation: "With verbs \u884C\u304F, \u6765\u308B, \u5E30\u308B, you can
+    - kana: "\u3078"
+      kanji: 
+      meaning:
+      - "With verbs \u884C\u304F, \u6765\u308B, \u5E30\u308B, you can replace the
+        goal of movement with \u3078. This changes the nuance to focus more on the
+        journey than the destination."
+      meaningFull: "With verbs \u884C\u304F, \u6765\u308B, \u5E30\u308B, you can
         replace the goal of movement with \u3078. This changes the nuance to focus
         more on the journey than the destination."
-      GUID: e402b710-83dd-47db-8c7d-4de2651561d9
+      guid: e402b710-83dd-47db-8c7d-4de2651561d9
       Examples:
       - Question: "\u79C1\u306F\u30D5\u30E9\u30F3\u30B9\u3078\u884C\u304F\u3002"
         Answer: "\u3078"
@@ -1179,12 +1190,16 @@ MonoBehaviour:
         Translation: To run toward the road.
         Hint: To, Toward
         GUID: e402b710-83dd-47db-8c7d-4de2651561d9
-    - Kana: Time Reference
-      Kanji: 
-      Explanation: "Use \u306B with the day of the week like \"on Sunday\", and numerical
+    - kana: Time Reference
+      kanji: 
+      meaning:
+      - "Use \u306B with the day of the week like \"on Sunday\", and numerical time
+        expressions like \"at 10:45\", and \"in September\". Do not use it with relative
+        time expressions like \"today\", \"every day\", and \"when\"."
+      meaningFull: "Use \u306B with the day of the week like \"on Sunday\", and numerical
         time expressions like \"at 10:45\", and \"in September\". Do not use it with
         relative time expressions like \"today\", \"every day\", and \"when\"."
-      GUID: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
+      guid: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
       Examples:
       - Question: "\u65E5\u66DC\u65E5____\u6620\u753B\u3092\u898B\u307E\u3059\u3002"
         Answer: "\u306B"
@@ -1216,12 +1231,16 @@ MonoBehaviour:
         Translation: I study Japanese every day.
         Hint: "Time References (\u306B or _)"
         GUID: 6b874cca-d43a-4f49-8aa1-53a2d5c033f2
-    - Kana: Infrequency Adverbs
-      Kanji: 
-      Explanation: "\u305C\u3093\u305C\u3093 and \u3042\u307E\u308A must be used
+    - kana: Infrequency Adverbs
+      kanji: 
+      meaning:
+      - "\u305C\u3093\u305C\u3093 and \u3042\u307E\u308A must be used with a negative
+        form verb in order to maintain their meaning as describing the infrequency
+        of a activity or event."
+      meaningFull: "\u305C\u3093\u305C\u3093 and \u3042\u307E\u308A must be used
         with a negative form verb in order to maintain their meaning as describing
         the infrequency of a activity or event."
-      GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
+      guid: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
       Examples:
       - Question: "\u79C1\u306F\u6620\u753B\u3092____\u898B\u307E\u305B\u3093\u3002"
         Answer: "\u305C\u3093\u305C\u3093"
@@ -1273,11 +1292,14 @@ MonoBehaviour:
         Translation: I don't cook very often on weekends.
         Hint: "Infrequently, Rarely (\u3059\u308B)"
         GUID: 76d5a10b-1d71-407b-b895-e2d5ff2bc2d7
-    - Kana: "\u307E\u305B\u3093\u304B"
-      Kanji: 
-      Explanation: is an expression that is used after verbs as an invitation. It
+    - kana: "\u307E\u305B\u3093\u304B"
+      kanji: 
+      meaning:
+      - is an expression that is used after verbs as an invitation. It basically
+        translates to 'won't you do (A) with me?'.
+      meaningFull: is an expression that is used after verbs as an invitation. It
         basically translates to 'won't you do (A) with me?'.
-      GUID: 0250798c-6f17-4bbe-a610-a0e977cc49d0
+      guid: 0250798c-6f17-4bbe-a610-a0e977cc49d0
       Examples:
       - Question: "\u5BFF\u53F8\u3092\u98DF\u3079\u306B_____?"
         Answer: "\u3044\u304D\u307E\u305B\u3093\u304B"

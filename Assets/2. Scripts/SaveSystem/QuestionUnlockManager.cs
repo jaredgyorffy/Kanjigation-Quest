@@ -4,7 +4,7 @@ using UnityEngine;
 
 public static class QuestionUnlockManager
 {
-    public static int GetAmountUnlocked(List<IWord> words)
+    public static int GetAmountUnlocked(List<IWord> words, AnswerType type = AnswerType.Meaning)
     {
         int amountUnlocked = 0;
         foreach (var word in words)
@@ -15,7 +15,7 @@ public static class QuestionUnlockManager
                 continue;
             }
 
-            if (QuestionStatisticsManager.Get(word.GUID).TotalAttempts > 0)
+            if (QuestionStatisticsManager.Get(word.GUID).IsUnlocked(type))
             {
                 amountUnlocked++;
             }
@@ -39,6 +39,9 @@ public static class QuestionUnlockManager
             return words;
         case QuestionCategory.Reading:
             words.AddRange(source.ReadingList);
+            return words;
+        case QuestionCategory.Grammar:
+            words.AddRange(source.GrammerList);
             return words;
         default:
             return null;

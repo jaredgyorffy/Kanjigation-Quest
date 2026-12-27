@@ -104,6 +104,8 @@ public class DataSource : ScriptableObject
             {
                 if (grammer.GUID == example.GUID)
                 {
+
+
                     grammer.Examples.Add(example);
                     containsKey = true;
                 }
@@ -118,6 +120,12 @@ public class DataSource : ScriptableObject
             newGrammer.Examples = new();
             newGrammer.Examples.Add(example);
             VocabData.GrammerList.Add(newGrammer);
+        }
+
+        foreach (var grammer in VocabData.GrammerList)
+        {
+            grammer.Meaning.Clear();
+            grammer.Meaning.Add(grammer.MeaningFull);
         }
     }
 

@@ -90,7 +90,7 @@ public class SimpleTest : MonoBehaviour, IQuiz
                 AnswerSubmitted?.Invoke(true, true, answer);
                 if (!PracticeMode && QuestionStatisticsManager.IsSupported(questionType) && !string.IsNullOrEmpty(currentQuestion.GUID))
                 {
-                    QuestionStatisticsManager.RecordAnswer(currentQuestion.GUID, GetAnswerType(), true);
+                    QuestionStatisticsManager.RecordAnswer(currentQuestion.GUID, QuizUtility.GetAnswerType(questionType.Category), true);
                 }
 
                 return (true, true, answer);
@@ -109,60 +109,12 @@ public class SimpleTest : MonoBehaviour, IQuiz
                 AnswerSubmitted?.Invoke(false, true, "");
                 if (!PracticeMode && QuestionStatisticsManager.IsSupported(questionType) && !string.IsNullOrEmpty(currentQuestion.GUID))
                 {
-                    QuestionStatisticsManager.RecordAnswer(currentQuestion.GUID, GetAnswerType(), false);
+                    QuestionStatisticsManager.RecordAnswer(currentQuestion.GUID, QuizUtility.GetAnswerType(questionType.Category), false);
                 }
 
                 incorrectlyAnsweredQuestions.Add(currentQuestion);
                 return (false, true, GetAnswer());
             }
-        }
-    }
-
-    private AnswerType GetAnswerType()
-    {
-        switch (questionType.Category)
-        {
-        case QuestionCategory.None:
-            return AnswerType.Meaning;
-
-        case QuestionCategory.Conjugation:
-            return AnswerType.Reading;
-
-        case QuestionCategory.Vocab:
-            return AnswerType.Meaning;
-
-        case QuestionCategory.Expression:
-            return AnswerType.Meaning;
-
-        case QuestionCategory.Verb:
-            return AnswerType.Reading;
-
-        case QuestionCategory.Noun:
-            return AnswerType.Reading;
-
-        case QuestionCategory.Adjective:
-            return AnswerType.Reading;
-
-        case QuestionCategory.Adverb:
-            return AnswerType.Reading;
-
-        case QuestionCategory.Grammar:
-            return AnswerType.Reading;
-
-        case QuestionCategory.Numbers:
-            return AnswerType.Reading;
-
-        case QuestionCategory.KoSoADo:
-            return AnswerType.Reading;
-
-        case QuestionCategory.Reading:
-            return AnswerType.Meaning;
-
-        case QuestionCategory.FinalBoss:
-            return AnswerType.Meaning;
-
-        default:
-            return AnswerType.Meaning;
         }
     }
 
@@ -204,7 +156,7 @@ public class SimpleTest : MonoBehaviour, IQuiz
             SetKana(question.Word);
         }
 
-        if (GetAnswerType() == AnswerType.Meaning)
+        if (QuizUtility.GetAnswerType(questionType.Category) == AnswerType.Meaning)
         {
             quizMenu.SetUseEnglishCharacters(true);
         }
@@ -243,9 +195,9 @@ public class SimpleTest : MonoBehaviour, IQuiz
         case QuestionCategory.Conjugation:
             return GetConjugationQuesiton();
         case QuestionCategory.Grammar:
-            return GetGrammerQuestion();
+            return GetGrammerQuestion(questionDifficulty);
         case QuestionCategory.Expression:
-            return GetExpressionQuestion();
+            return GetExpressionQuestion(questionDifficulty);
         case QuestionCategory.Vocab:
             return GetVocabQuestion(questionDifficulty);
         case QuestionCategory.Numbers:
@@ -255,7 +207,7 @@ public class SimpleTest : MonoBehaviour, IQuiz
         case QuestionCategory.KoSoADo:
             return GetKoSoADoQuestion();
         case QuestionCategory.Reading:
-            return GetReadingQuestion();
+            return GetReadingQuestion(questionDifficulty);
         default:
             Debug.LogError($"invalid Question Category {questionType.Category}");
             return null;
@@ -297,14 +249,16 @@ public class SimpleTest : MonoBehaviour, IQuiz
             
     }
 
-    private Question GetExpressionQuestion()
+    private Question GetExpressionQuestion(QuestionDifficulty difficulty = QuestionDifficulty.Medium)
     {
-        IWord word = QuizUtility.GetRandomWordByType(ref WordLists, WordType.Expression);
-        if (word == null)
+        if (selfTest)
         {
-            Debug.LogError("Ran out of expressions");
+            return QuizUtility.GetExpressionQuestion(ref WordLists, QuestionDifficulty.New);
         }
-        return QuizUtility.GetExpressionQuestion(word);
+        else
+        {
+            return QuizUtility.GetExpressionQuestion(ref WordLists, difficulty);
+        }
     }
 
     private Question GetConjugationQuesiton()
@@ -323,14 +277,21 @@ public class SimpleTest : MonoBehaviour, IQuiz
         return QuizUtility.GetConjugationQuestion(wordType, form, word);
     }
 
-    private Question GetGrammerQuestion()
+    private Question GetGrammerQuestion(QuestionDifficulty difficulty = QuestionDifficulty.Medium)
     {
-        return QuizUtility.GetRandomGrammer(WordLists);
+        if (selfTest)
+        {
+            return QuizUtility.GetRandomGrammer(WordLists, QuestionDifficulty.New);
+        }
+        else
+        {
+            return QuizUtility.GetRandomGrammer(WordLists, difficulty);
+        }
     }
 
-    private Question GetReadingQuestion()
+    private Question GetReadingQuestion(QuestionDifficulty difficulty = QuestionDifficulty.Medium)
     {
-        Question reading = QuizUtility.GetRandomReading(WordLists);
+        Question reading = QuizUtility.GetRandomReading(WordLists, difficulty);
         return QuizUtility.GetRandomReading(WordLists);
     }
 

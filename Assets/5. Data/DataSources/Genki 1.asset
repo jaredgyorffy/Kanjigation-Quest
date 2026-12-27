@@ -684,11 +684,14 @@ MonoBehaviour:
       - "I am Professor Yamashita\u2019s student"
       - Professor Yamashita works at a library
     GrammerList:
-    - Kana: "\u3067\u3059"
-      Kanji: 
-      Explanation: "\u3067\u3059 is an auxiliary verb that is an expression of determination
+    - kana: "\u3067\u3059"
+      kanji: 
+      meaning:
+      - "\u3067\u3059 is an auxiliary verb that is an expression of determination
         or assertion. It states that something 'is' a certain way. "
-      GUID: 20fac94d-283b-46cc-ae5a-664116f53045
+      meaningFull: "\u3067\u3059 is an auxiliary verb that is an expression of determination
+        or assertion. It states that something 'is' a certain way. "
+      guid: 20fac94d-283b-46cc-ae5a-664116f53045
       Examples:
       - Question: "\u3042\u306A\u305F___\u3002"
         Answer: "\u3067\u3059"
@@ -760,15 +763,22 @@ MonoBehaviour:
         Translation: (He/she) is Japanese.
         Hint: '(He/she) is '
         GUID: 20fac94d-283b-46cc-ae5a-664116f53045
-    - Kana: "\u3058\u3083\u306A\u3044"
-      Kanji: 
-      Explanation: "\u3058\u3083\u306A\u3044 is the casual form of \u3067\u306F\u306A\u3044.
+    - kana: "\u3058\u3083\u306A\u3044"
+      kanji: 
+      meaning:
+      - "\u3058\u3083\u306A\u3044 is the casual form of \u3067\u306F\u306A\u3044.
         \u3067\u306F is regularly contracted to \u3058\u3083 in Japanese, so is worth
         remembering as its own structure. \u3058\u3083\u306A\u3044 (casual), or \u3067\u306F\u306A\u3044
         (semi-polite) are the structures used for creating the negative form of nouns
         and \u306A-Adjectives. These structures are simply added to the base form
         of the noun or \u306A-Adjective."
-      GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
+      meaningFull: "\u3058\u3083\u306A\u3044 is the casual form of \u3067\u306F\u306A\u3044.
+        \u3067\u306F is regularly contracted to \u3058\u3083 in Japanese, so is worth
+        remembering as its own structure. \u3058\u3083\u306A\u3044 (casual), or \u3067\u306F\u306A\u3044
+        (semi-polite) are the structures used for creating the negative form of nouns
+        and \u306A-Adjectives. These structures are simply added to the base form
+        of the noun or \u306A-Adjective."
+      guid: 6950460b-ef44-4bb4-ac12-252a1a760eac
       Examples:
       - Question: "\u72AC____\u3002"
         Answer: "\u3058\u3083\u306A\u3044"
@@ -805,13 +815,18 @@ MonoBehaviour:
         Translation: That is not sugar, right?
         Hint: It is not
         GUID: 6950460b-ef44-4bb4-ac12-252a1a760eac
-    - Kana: "\u306E"
-      Kanji: 
-      Explanation: "From the perspective of English, \u306E has several different
+    - kana: "\u306E"
+      kanji: 
+      meaning:
+      - "From the perspective of English, \u306E has several different meanings.
+        It can indicate possession, like putting (A)'s on the end of a word. In Japanese,
+        however, the meaning is a bit broader, and shows that (B) is an attribute/possession
+        of (A)."
+      meaningFull: "From the perspective of English, \u306E has several different
         meanings. It can indicate possession, like putting (A)'s on the end of a
         word. In Japanese, however, the meaning is a bit broader, and shows that
         (B) is an attribute/possession of (A)."
-      GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
+      guid: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
       Examples:
       - Question: "\u3042\u308C\u306F\u79C1___\u30DA\u30F3\u3067\u3059\u3002"
         Answer: "\u306E"
@@ -873,12 +888,16 @@ MonoBehaviour:
         Translation: This is mom's room.
         Hint: Possessive Indicator
         GUID: 42d10cfc-de44-4fff-9d6d-91558c6b9d89
-    - Kana: "\u306F"
-      Kanji: 
-      Explanation: "\u306F (pronounced \u308F) is often considered to be one of the
+    - kana: "\u306F"
+      kanji: 
+      meaning:
+      - "\u306F (pronounced \u308F) is often considered to be one of the most difficult
+        particles to master in Japanese. \u306F marks the topic of the sentence,
+        and describes the whole sentence broadly."
+      meaningFull: "\u306F (pronounced \u308F) is often considered to be one of the
         most difficult particles to master in Japanese. \u306F marks the topic of
         the sentence, and describes the whole sentence broadly."
-      GUID: e2ac8639-261b-4705-9171-bc5b0da62089
+      guid: e2ac8639-261b-4705-9171-bc5b0da62089
       Examples:
       - Question: "\u79C1___\u30C8\u30E0\u3067\u3059\u3002"
         Answer: "\u306F"
@@ -940,14 +959,20 @@ MonoBehaviour:
         Translation: Mr. Hayao Miyazaki (as the topic of this sentence) is famous.
         Hint: As for... (Highlights sentence topic)
         GUID: e2ac8639-261b-4705-9171-bc5b0da62089
-    - Kana: "\u304B"
-      Kanji: 
-      Explanation: "\u304B is a particle that frequently comes at the end of sentences
+    - kana: "\u304B"
+      kanji: 
+      meaning:
+      - "\u304B is a particle that frequently comes at the end of sentences in Japanese,
+        and carries the same meaning as a question mark in English. (It is not limited
+        to appearing at the end of sentences, however). In addition to questions,
+        \u304B can also express uncertainty about something, without strictly being
+        a question."
+      meaningFull: "\u304B is a particle that frequently comes at the end of sentences
         in Japanese, and carries the same meaning as a question mark in English.
         (It is not limited to appearing at the end of sentences, however). In addition
         to questions, \u304B can also express uncertainty about something, without
         strictly being a question."
-      GUID: 1d39341e-fb6f-49af-b39a-88561f7e78a2
+      guid: 1d39341e-fb6f-49af-b39a-88561f7e78a2
       Examples:
       - Question: "\u3053\u308C\u306F\u672C\u3067\u3059__\u3002"
         Answer: "\u304B"

@@ -147,7 +147,7 @@ public class MainMenu : MonoBehaviour
                 if (questions != null && questions.Count > 0)
                 {
                     int questionCount = questions.Count;
-                    int amountUnlocked = QuestionUnlockManager.GetAmountUnlocked(questions);
+                    int amountUnlocked = QuestionUnlockManager.GetAmountUnlocked(questions, QuizUtility.GetAnswerType(globalVariables.WordLists[i].QuestionTypes[j].Category));
                     string completion = $" ({amountUnlocked} / {questionCount})";
                     title += completion;
                 }
@@ -175,7 +175,7 @@ public class MainMenu : MonoBehaviour
                 if (questions != null && questions.Count > 0)
                 {
                     int questionCount = questions.Count;
-                    int amountUnlocked = QuestionUnlockManager.GetAmountUnlocked(questions);
+                    int amountUnlocked = QuestionUnlockManager.GetAmountUnlocked(questions, QuizUtility.GetAnswerType(globalVariables.WordLists[i].QuestionTypes[j].Category));
                     string completion = $" ({amountUnlocked} / {questionCount})";
                     title += completion;
                 }

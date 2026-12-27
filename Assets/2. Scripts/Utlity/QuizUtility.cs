@@ -121,8 +121,24 @@ public static class QuizUtility
         return wordlist.KoSoADos[UnityEngine.Random.Range(0, wordlist.KoSoADos.Count)];
     }
 
-    public static Question GetExpressionQuestion(IWord word)
+    public static Question GetExpressionQuestion(ref WordLists wordlist, QuestionDifficulty difficulty = QuestionDifficulty.Medium)
     {
+        IWord word = QuestionSelectionUtility.SelectWordByOptions(
+        GetWordListByType(wordlist, WordType.Expression),
+        AnswerType.Meaning,
+        QuestionSelectionUtility.GetOptionsByDifficulty(difficulty)
+        );
+
+        if (word == null)
+        {
+            Debug.LogWarning("No valid Expression Found, defaulting to new word");
+            word = QuestionSelectionUtility.SelectWordByOptions(
+            GetWordListByType(wordlist, WordType.Expression),
+            AnswerType.Meaning,
+            QuestionSelectionUtility.GetOptionsByDifficulty(QuestionDifficulty.New)
+        );
+        }
+
         string questionType = "Expression Meaning";
         string hint = "No hints currently available for Expressions";
         return new Question(questionType, word.Meaning, word, QuestionCategory.Expression, hint, word.GUID);
@@ -162,6 +178,11 @@ public static class QuizUtility
         AnswerType.Meaning,
         QuestionSelectionUtility.GetOptionsByDifficulty(questionDifficulty)
         );
+        if (word != null)
+        {
+            Debug.Log($"Target: {questionDifficulty}, Actual: {QuestionStatisticsManager.Get(word.GUID)?.Difficulty(AnswerType.Meaning)}");
+        }
+
 
         return new Question(questionType, word.Meaning, word, QuestionCategory.Vocab, hint, word.GUID);
     }
@@ -176,6 +197,7 @@ public static class QuizUtility
             WordType.Adverb => wordlist.Adverbs,
             WordType.Expression => wordlist.Expressions,
             WordType.Reading => wordlist.Reading,
+            WordType.Grammer => wordlist.Grammers,
             _ => Enumerable.Empty<IWord>()
         };
     }
@@ -335,6 +357,55 @@ public static class QuizUtility
 
         return new Question(questionType, answer, word, QuestionCategory.Conjugation, hint, "");
     }
+
+    public static AnswerType GetAnswerType(QuestionCategory category)
+    {
+        switch (category)
+        {
+        case QuestionCategory.None:
+            return AnswerType.Meaning;
+
+        case QuestionCategory.Conjugation:
+            return AnswerType.Reading;
+
+        case QuestionCategory.Vocab:
+            return AnswerType.Meaning;
+
+        case QuestionCategory.Expression:
+            return AnswerType.Meaning;
+
+        case QuestionCategory.Verb:
+            return AnswerType.Reading;
+
+        case QuestionCategory.Noun:
+            return AnswerType.Reading;
+
+        case QuestionCategory.Adjective:
+            return AnswerType.Reading;
+
+        case QuestionCategory.Adverb:
+            return AnswerType.Reading;
+
+        case QuestionCategory.Grammar:
+            return AnswerType.Reading;
+
+        case QuestionCategory.Numbers:
+            return AnswerType.Reading;
+
+        case QuestionCategory.KoSoADo:
+            return AnswerType.Reading;
+
+        case QuestionCategory.Reading:
+            return AnswerType.Meaning;
+
+        case QuestionCategory.FinalBoss:
+            return AnswerType.Meaning;
+
+        default:
+            return AnswerType.Meaning;
+        }
+    }
+
     public static WordType GetRandomWordType(ConjugationTypes words, WordLists lists)
     {
         WordType wordtype;
@@ -424,14 +495,30 @@ public static class QuizUtility
         return wordTypes[UnityEngine.Random.Range(0, wordTypes.Count)];
     }
 
-    public static Question GetRandomGrammer(WordLists words)
+    public static Question GetRandomGrammer(WordLists words, QuestionDifficulty difficulty = QuestionDifficulty.Medium)
     {
-        Grammer grammer = words.Grammers[UnityEngine.Random.Range(0, words.Grammers.Count)];
+        IWord word = QuestionSelectionUtility.SelectWordByOptions(
+        GetWordListByType(words, WordType.Grammer),
+        AnswerType.Reading,
+        QuestionSelectionUtility.GetOptionsByDifficulty(difficulty)
+        );
+
+        if (word == null)
+        {
+            Debug.LogWarning("No valid Expression Found, defaulting to new word");
+            word = QuestionSelectionUtility.SelectWordByOptions(
+            GetWordListByType(words, WordType.Grammer),
+            AnswerType.Reading,
+            QuestionSelectionUtility.GetOptionsByDifficulty(QuestionDifficulty.New)
+            );
+        }
+
+        Grammer grammer = word as Grammer;
+
         GrammerExample example = grammer.Examples[UnityEngine.Random.Range(0, grammer.Examples.Count)];
         List<string> answers = new List<string>();
         answers.Add(example.Answer);
-        Noun fakeWord = new Noun(example.Question, "", answers, grammer.GUID);
-
+        Grammer fakeWord = new Grammer(example.Question, "", example.Answer, grammer.GUID);
         return new Question(example.Hint, answers, fakeWord, QuestionCategory.Grammar, example.Translation, fakeWord.GUID);
     }
 
@@ -444,41 +531,51 @@ public static class QuizUtility
             index = UnityEngine.Random.Range(0, words.Verbs.Count);
 
             word = words.Verbs[index];
-            words.Verbs.RemoveAt(index);
         }
         else if (wordtype == WordType.Adjective && words.Adjectives.Count > 0)
         {
             index = UnityEngine.Random.Range(0, words.Adjectives.Count);
 
             word = words.Adjectives[index];
-            words.Adjectives.RemoveAt(index);
         }
         else if (wordtype == WordType.Noun && words.Nouns.Count > 0)
         {
             index = UnityEngine.Random.Range(0, words.Nouns.Count);
 
             word = words.Nouns[index];
-            words.Nouns.RemoveAt(index);
         }
         else if (wordtype == WordType.Expression && words.Expressions.Count > 0)
         {
             index = UnityEngine.Random.Range(0, words.Expressions.Count);
 
             word = words.Expressions[index];
-            words.Expressions.RemoveAt(index);
         }
         else if (wordtype == WordType.Adverb && words.Adverbs.Count > 0)
         {
             index = UnityEngine.Random.Range(0, words.Adverbs.Count);
 
             word = words.Adverbs[index];
-            words.Adverbs.RemoveAt(index);
         }
         return word;
     }
 
-    public static Question GetRandomReading(WordLists wordLists)
+    public static Question GetRandomReading(WordLists wordLists, QuestionDifficulty difficulty = QuestionDifficulty.Medium)
     {
+        IWord word = QuestionSelectionUtility.SelectWordByOptions(
+        GetWordListByType(wordLists, WordType.Reading),
+        AnswerType.Meaning,
+        QuestionSelectionUtility.GetOptionsByDifficulty(difficulty)
+        );
+
+        if (word == null)
+        {
+            word = QuestionSelectionUtility.SelectWordByOptions(
+            GetWordListByType(wordLists, WordType.Reading),
+            AnswerType.Meaning,
+            QuestionSelectionUtility.GetOptionsByDifficulty(QuestionDifficulty.New)
+            );
+        }
+
         int index = UnityEngine.Random.Range(0, wordLists.Reading.Count);
         ReadingQuestion reading = wordLists.Reading[index];
         wordLists.Reading.RemoveAt(index);

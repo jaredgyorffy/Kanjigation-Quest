@@ -9,7 +9,7 @@ public static class QuestionSelectionUtility
     {
         public QuestionSelectionMode Mode = QuestionSelectionMode.Difficulty;
         public int Difficulty = 50;
-        public int Tolerance = 15;
+        public int Tolerance = 25;
         public QuestionOptions(QuestionSelectionMode mode, int difficulty, int tolerance)
         {
             Mode = mode;
@@ -31,8 +31,9 @@ public static class QuestionSelectionUtility
     {
         return difficulty switch
         {
-            QuestionDifficulty.New => new QuestionOptions(QuestionSelectionMode.UnseenWord, 0, TOLERANCE),
-            QuestionDifficulty.Trivial => new QuestionOptions(QuestionSelectionMode.Difficulty, 25, TOLERANCE),
+            QuestionDifficulty.New => new QuestionOptions(QuestionSelectionMode.UnseenWord, 50, TOLERANCE),
+            QuestionDifficulty.Trivial => new QuestionOptions(QuestionSelectionMode.Difficulty, 0, TOLERANCE),
+            QuestionDifficulty.Easy => new QuestionOptions(QuestionSelectionMode.Difficulty, 25, TOLERANCE),
             QuestionDifficulty.Medium => new QuestionOptions(QuestionSelectionMode.Difficulty, 50, TOLERANCE),
             QuestionDifficulty.Hard => new QuestionOptions(QuestionSelectionMode.Difficulty, 75, TOLERANCE),
             QuestionDifficulty.Impossible => new QuestionOptions(QuestionSelectionMode.Difficulty, 90, TOLERANCE),
@@ -99,14 +100,14 @@ public static class QuestionSelectionUtility
             // Select a completely unseen word.
             if (mode == QuestionSelectionMode.UnseenWord)
             {
-                if (stats.TotalAttempts == 0)
+                if (!stats.IsUnlocked())
                     candidates.Add(word);
 
                 continue;
             }
 
             // Difficulty selection requires previous attempts.
-            if (answerStats.TotalAttempts == 0)
+            if (answerStats.CheckIfUnlocked())
                 continue;
 
             int difference = Mathf.Abs(
@@ -199,10 +200,10 @@ public static class QuestionSelectionUtility
             float elapsedHours =
                 Mathf.Max(0f, (float)hours);
 
-            // Just seen: 15% weight.
+            // Just seen: 5% weight.
             // After 24 hours: 100% weight.
             recencyWeight = Mathf.Lerp(
-                0.15f,
+                0.05f,
                 1f,
                 Mathf.Clamp01(elapsedHours / 24f)
             );

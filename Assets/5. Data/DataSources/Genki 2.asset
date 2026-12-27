@@ -612,14 +612,19 @@ MonoBehaviour:
       - That is my umbrella.
       - How much is that umbrella?
     GrammerList:
-    - Kana: "\u306D"
-      Kanji: 
-      Explanation: "\u306D is classified as a sentence ending particle in Japanese.
+    - kana: "\u306D"
+      kanji: 
+      meaning:
+      - "\u306D is classified as a sentence ending particle in Japanese. \u306D is
+        used when the speaker is looking for agreement from someone, or wants confirmation
+        about something. Due to this, it is often translated as 'right?', or 'isn't
+        it?'. To use \u306D, simply add it to the end of almost any sentence."
+      meaningFull: "\u306D is classified as a sentence ending particle in Japanese.
         \u306D is used when the speaker is looking for agreement from someone, or
         wants confirmation about something. Due to this, it is often translated as
         'right?', or 'isn't it?'. To use \u306D, simply add it to the end of almost
         any sentence."
-      GUID: 7fdcf0ef-1349-4324-93fd-bd5aaa7ae39c
+      guid: 7fdcf0ef-1349-4324-93fd-bd5aaa7ae39c
       Examples:
       - Question: "\u3044\u3044\u3067\u3059___\u3002"
         Answer: "\u306D"
@@ -646,13 +651,18 @@ MonoBehaviour:
         Translation: Bicycles are nice, aren't they?
         Hint: Agreement Indicator (sentence ending)
         GUID: 7fdcf0ef-1349-4324-93fd-bd5aaa7ae39c
-    - Kana: "\u3088"
-      Kanji: 
-      Explanation: "\u3088 is classified as a sentence ending particle in Japanese.
+    - kana: "\u3088"
+      kanji: 
+      meaning:
+      - "\u3088 is classified as a sentence ending particle in Japanese. In most
+        cases, it is used to convey new information to the listener, or just to add
+        a bit of emphasis. Like most sentence ending particles, it is simply added
+        to the end of almost any sentence."
+      meaningFull: "\u3088 is classified as a sentence ending particle in Japanese.
         In most cases, it is used to convey new information to the listener, or just
         to add a bit of emphasis. Like most sentence ending particles, it is simply
         added to the end of almost any sentence."
-      GUID: fa487baf-fbd8-454b-924f-a9387faab837
+      guid: fa487baf-fbd8-454b-924f-a9387faab837
       Examples:
       - Question: "\u30C8\u30E0\u306F\u8DB3\u304C\u901F\u3044___\u3002"
         Answer: "\u3088"
@@ -679,13 +689,18 @@ MonoBehaviour:
         Translation: That is good.
         Hint: Emphasis indicator (Sentence ending)
         GUID: fa487baf-fbd8-454b-924f-a9387faab837
-    - Kana: "\u3082"
-      Kanji: 
-      Explanation: "\u3082 can mean 'too/also', or 'even', or 'neither/either', depending
+    - kana: "\u3082"
+      kanji: 
+      meaning:
+      - "\u3082 can mean 'too/also', or 'even', or 'neither/either', depending on
+        if the sentence is affirmative or negative. Multiple meanings like this are
+        quite common for Japanese particles, as there is no need to use different
+        words simply to agree with other statements in the sentence (unlike English)."
+      meaningFull: "\u3082 can mean 'too/also', or 'even', or 'neither/either', depending
         on if the sentence is affirmative or negative. Multiple meanings like this
         are quite common for Japanese particles, as there is no need to use different
         words simply to agree with other statements in the sentence (unlike English)."
-      GUID: 09c6692a-82ce-48d4-8fa1-241d46e02d16
+      guid: 09c6692a-82ce-48d4-8fa1-241d46e02d16
       Examples:
       - Question: "\u3042\u306A\u305F___\u30C8\u30E0\u3067\u3059\u3002"
         Answer: "\u3082"
@@ -712,12 +727,16 @@ MonoBehaviour:
         Translation: You are also busy.
         Hint: Also, Too, As well, even, either, neither
         GUID: 09c6692a-82ce-48d4-8fa1-241d46e02d16
-    - Kana: "\u3060\u308C\u306E"
-      Kanji: 
-      Explanation: "means \u201Cwhose\u201D and it\u2019s used to ask about possession
+    - kana: "\u3060\u308C\u306E"
+      kanji: 
+      meaning:
+      - "means \u201Cwhose\u201D and it\u2019s used to ask about possession or ownership.
+        When followed by a noun, it forms a question asking who something belongs
+        to."
+      meaningFull: "means \u201Cwhose\u201D and it\u2019s used to ask about possession
         or ownership. When followed by a noun, it forms a question asking who something
         belongs to."
-      GUID: 7d6df423-eb1b-41a1-8716-0c077e784423
+      guid: 7d6df423-eb1b-41a1-8716-0c077e784423
       Examples:
       - Question: "___\u304B\u3070\u3093\u3067\u3059\u304B\uFF1F"
         Answer: "\u3060\u308C\u306E"
@@ -835,52 +854,4 @@ MonoBehaviour:
       Translation: Whose book is this?
       Hint: Whose
       GUID: 7d6df423-eb1b-41a1-8716-0c077e784423
-    KoSoDoAs:
-    - Question: "\uFF3F\uFF3F\uFF3F\u308A\u3093\u3054\u306F\u304A\u3044\u3057\u3044\u3067\u3059\u304B"
-      Image: {fileID: 2800000, guid: f724752ad573e5d49a6db7becaa3a096, type: 3}
-      Answer:
-      - "\u3042\u306E"
-    - Question: "\uFF3F\uFF3F\uFF3F\u306F\u308A\u3093\u3054\u3067\u3059\u3002"
-      Image: {fileID: 2800000, guid: 28e4acae217be8349be5761fe107537c, type: 3}
-      Answer:
-      - "\u3042\u308C"
-    - Question: "\uFF3F\uFF3F\uFF3F\u3002"
-      Image: {fileID: 2800000, guid: 97dc2e52227882b458ef3c5b31f1e62a, type: 3}
-      Answer:
-      - "\u3042\u305D\u3053"
-    - Question: "\uFF3F\uFF3F\uFF3F\u3002"
-      Image: {fileID: 2800000, guid: 754c45ca6155216478d8f5128fc36902, type: 3}
-      Answer:
-      - "\u3069\u3053"
-    - Question: "\uFF3F\uFF3F\uFF3F\u308A\u3093\u3054\u304C\u3059\u304D\u3067\u3059\u304B"
-      Image: {fileID: 2800000, guid: 3c7c3d599f6bc99408781ccd0c211823, type: 3}
-      Answer:
-      - "\u3069\u306E"
-    - Question: "\uFF3F\uFF3F\uFF3F\u304C\u308A\u3093\u3054\u3067\u3059\u304B"
-      Image: {fileID: 2800000, guid: 35f3db1eec45fed4bbe4f49ff4bf5b87, type: 3}
-      Answer:
-      - "\u3069\u308C"
-    - Question: "\uFF3F\uFF3F\uFF3F\u3002"
-      Image: {fileID: 2800000, guid: d989abd6713fab44bb4c3698e3ba6295, type: 3}
-      Answer:
-      - "\u3053\u3053"
-    - Question: "\uFF3F\uFF3F\uFF3F\u308A\u3093\u3054\u306F\u304A\u3044\u3057\u3044\u3067\u3059\u3046"
-      Image: {fileID: 2800000, guid: 6c78e15e9f13620419e4da74018052d4, type: 3}
-      Answer:
-      - "\u3053\u306E"
-    - Question: "\uFF3F\uFF3F\uFF3F\u306F\u308A\u3093\u3054\u304A\u3067\u3059"
-      Image: {fileID: 2800000, guid: ceeace879f8a7b749be04b31098e3870, type: 3}
-      Answer:
-      - "\u3053\u308C"
-    - Question: "\uFF3F\uFF3F\uFF3F\u3002"
-      Image: {fileID: 2800000, guid: 94898f1be51ec8042bb6e6ac2aff7b52, type: 3}
-      Answer:
-      - "\u305D\u3053"
-    - Question: "\uFF3F\uFF3F\uFF3F\u308A\u3093\u3054\u306F\u304A\u3044\u3057\u3044\u3067\u3059\u304B"
-      Image: {fileID: 2800000, guid: 6254c6b81d3a0974aa120c9e28122fdf, type: 3}
-      Answer:
-      - "\u305D\u306E"
-    - Question: "\uFF3F\uFF3F\uFF3F\u306F\u308A\u3093\u3054\u3067\u3059"
-      Image: {fileID: 2800000, guid: 388799b4ba4641f4686a46e421d4dbb7, type: 3}
-      Answer:
-      - "\u305D\u308C"
+    KoSoDoAs: []
