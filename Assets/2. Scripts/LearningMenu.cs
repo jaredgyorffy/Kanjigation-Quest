@@ -72,20 +72,34 @@ public class LearningMenu : MonoBehaviour//, IQuiz
         SubmitButtonPressed.Invoke();
     }
 
-    public void PrepareNextLearning()
+    public void PrepareNextLearning(QuestionCategory category)
     {
-        currentQuestion = GetQuestion(QuestionCategory.Vocab);
-        informationText = QuizUtility.GetAnswer(currentQuestion.Answers);
-        question = currentQuestion.Category.ToString();
-        SetKana(currentQuestion.Word.Kana, currentQuestion.Word.Kanji);
+        currentQuestion = GetQuestion(category);
     }
 
     private Question GetQuestion(QuestionCategory category)
     {
+        Question newQuestion;
         switch (category)
         {
-        case QuestionCategory.Vocab:
-            return QuizUtility.GetVocabQuestion(ref WordLists, QuestionDifficulty.New);
+        case QuestionCategory.VocabLearning:
+            newQuestion = QuizUtility.GetVocabQuestion(ref WordLists, QuestionDifficulty.New);
+            informationText = QuizUtility.GetAnswer(newQuestion.Answers);
+            question = currentQuestion.Category.ToString();
+            SetKana(newQuestion.Word.Kana, newQuestion.Word.Kanji);
+            return newQuestion;
+        case QuestionCategory.ExpressionLearning:
+            newQuestion = QuizUtility.GetExpressionQuestion(ref WordLists, QuestionDifficulty.New);
+            informationText = QuizUtility.GetAnswer(newQuestion.Answers);
+            question = newQuestion.Category.ToString();
+            SetKana(newQuestion.Word.Kana, newQuestion.Word.Kanji);
+            return newQuestion;
+        case QuestionCategory.GrammarLearning:
+            newQuestion = QuizUtility.GetRandomGrammer(WordLists, QuestionDifficulty.New);
+            informationText = QuizUtility.GetAnswer(newQuestion.Answers);
+            question = newQuestion.Category.ToString();
+            SetKana(newQuestion.Word.Kana, newQuestion.Word.Kanji);
+            return QuizUtility.GetGrammerExample(newQuestion.Word);
         default:
             Debug.LogError($"invalid Question Category {category}");
             return null;

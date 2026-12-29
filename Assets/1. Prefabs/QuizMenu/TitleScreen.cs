@@ -22,8 +22,8 @@ public class TitleScreen : MonoBehaviour
     private void SetupYoyo()
     {
         tapToContinue = titleScreen.rootVisualElement.MQ<VisualElement>("Prompt");
-        //tapToContinue.RegisterCallback<TransitionEndEvent>(evt => tapToContinue.ToggleInClassList("SlowFadeIn"));
-        //root.schedule.Execute(() => tapToContinue.ToggleInClassList("SlowFadeOut")).StartingIn(100);
+        tapToContinue.RegisterCallback<TransitionEndEvent>(evt => tapToContinue.ToggleInClassList("Visible"));
+        root.schedule.Execute(() => tapToContinue.ToggleInClassList("Hidden")).StartingIn(100);
     }
 
     private void OnTouched()
@@ -36,5 +36,6 @@ public class TitleScreen : MonoBehaviour
     {
         root.AddToClassList("Disabled");
         root.pickingMode = PickingMode.Ignore;
+        titleScreen.sortingOrder = -1;
     }
 }

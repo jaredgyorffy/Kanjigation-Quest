@@ -11,4 +11,5 @@ public interface IQuiz
     public void SetNextQuestion(Question quesiton);
     public void PrepareNextQuestion(QuestionDifficulty questionDifficulty = QuestionDifficulty.Medium);
     public void ToggleHint(bool hintVisible);
+    public bool Perfect {get;}
 }

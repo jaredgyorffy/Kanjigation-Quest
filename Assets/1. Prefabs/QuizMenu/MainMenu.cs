@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.UIElements;
 
@@ -30,7 +31,7 @@ public class MainMenu : MonoBehaviour
     private void GetReferences()
     {
         uiDocument = GetComponent<UIDocument>();
-        root = uiDocument.rootVisualElement.MQ<VisualElement>("StartScreen");
+        root = uiDocument.rootVisualElement;
         root.dataSource = this;
         AdventureLength = root.MQ<IntegerField>("AdventureLength");
         StartingHealth = root.MQ<IntegerField>("StartingHealth");
@@ -68,7 +69,32 @@ public class MainMenu : MonoBehaviour
         }
 
         adventure.InitializeAdventure(startingHealth, config, Restart);
-        root.visible = false;
+        SetVisible(false);
+    }
+    private void SetVisible(bool visible)
+    {
+        if (visible)
+        {
+            root.AddToClassList("Visible");
+            root.RemoveFromClassList("Hidden");
+            root.SetEnabled(true);
+            root.pickingMode = PickingMode.Position;
+            root.style.display = DisplayStyle.Flex;
+            root.visible = true;
+        }
+        else
+        {
+            root.SetEnabled(false);
+            root.RemoveFromClassList("Visible");
+            root.AddToClassList("Hidden");
+            root.pickingMode = PickingMode.Ignore;
+            Invoke("DisableMenu", 0.5f);
+        }
+    }
+
+    private void DisableMenu()
+    {
+        root.style.display = DisplayStyle.None;
     }
 
     private void InitializeOptions()
@@ -102,8 +128,17 @@ public class MainMenu : MonoBehaviour
         VisualElement content = root.MQ<VisualElement>("Content");
         for (int i = 0; i < globalVariables.WordLists.Count; i++)
         {
-            int SavedSourceEnabled = PlayerPrefs.GetInt($"Source.{globalVariables.WordLists[i].SourceName}", 1);
-            bool sourceEnabled = SavedSourceEnabled == 1 ? true : false;
+            string SavedSourceEnabled = PlayerPrefs.GetString($"Source.{globalVariables.WordLists[i].SourceName}", "false");
+
+            List<string> items = SavedSourceEnabled
+            .Split(new[] { ',', ';' }, StringSplitOptions.RemoveEmptyEntries)
+            .Select(x => x.Trim())
+            .Where(x => !string.IsNullOrEmpty(x))
+            .ToList();
+
+            //Debug.Log($"Source.{globalVariables.WordLists[i].SourceName}: {SavedSourceEnabled}");
+
+            bool sourceEnabled = items[0] == "true";
 
             List<Toggle> subjectToggles = new List<Toggle>();
             contentToggles.Add(subjectToggles);
@@ -135,7 +170,16 @@ public class MainMenu : MonoBehaviour
                 label.text = title;
                 label.name = globalVariables.WordLists[i] + globalVariables.WordLists[i].QuestionTypes[j].Title;
                 var toggle = subject.MQ<Toggle>();
-                toggle.value = globalVariables.WordLists[i].QuestionTypes[j].EnabledByDefault;
+
+                if (j + 1 >= items.Count)
+                {
+                    toggle.value = false;
+                }
+                else
+                {
+                    toggle.value = items[j+1] == "true";
+                }
+
                 subjectToggles.Add(toggle);
                 section.contentContainer.Add(subject);
             }
@@ -248,10 +292,16 @@ public class MainMenu : MonoBehaviour
 
     private void SetPlayerPrefs()
     {
-
         for (int i = 0; i < contentToggles.Count; i++)
         {
-            PlayerPrefs.SetInt($"Source.{globalVariables.WordLists[i].SourceName}", contentToggles[i][0].value ? 1 : 0);
+            string packedData = "";
+            for (int j = 0; j < contentToggles[i].Count; j++)
+            {
+                packedData += contentToggles[i][j].value ? "true" : "false";
+                packedData += ",";
+            }
+
+            PlayerPrefs.SetString($"Source.{globalVariables.WordLists[i].SourceName}", packedData);
         }
 
         PlayerPrefs.SetInt("AdventureLength", AdventureLength.value);
@@ -267,7 +317,7 @@ public class MainMenu : MonoBehaviour
     public void Restart()
     {
         UpdateStats();
-        root.visible = true;
+        SetVisible(true);
     }
 }
 

@@ -100,15 +100,17 @@ public static class QuestionSelectionUtility
             // Select a completely unseen word.
             if (mode == QuestionSelectionMode.UnseenWord)
             {
-                if (!stats.IsUnlocked())
+                if (!stats.IsUnlocked(category))
                     candidates.Add(word);
 
                 continue;
             }
 
             // Difficulty selection requires previous attempts.
-            if (answerStats.CheckIfUnlocked())
+            if (!answerStats.CheckIfUnlocked())
+            {
                 continue;
+            }
 
             int difference = Mathf.Abs(
                 answerStats.Difficulty - targetDifficulty);

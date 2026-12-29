@@ -254,7 +254,6 @@ public class QuizMenu : MonoBehaviour
         }
 
         SubmitButtonPressed?.Invoke(textField.value);
-        textField.Focus();
     }
 
     public void SetKanaKeyboard(bool useKanaKeyboard)
@@ -311,6 +310,7 @@ public class QuizMenu : MonoBehaviour
             QuestionImageElement.style.display = DisplayStyle.None;
         }
     }
+
     public void SetTextQuestion(string question)
     {
         textField.value = "";

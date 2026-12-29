@@ -20,6 +20,7 @@ public class SimpleTest : MonoBehaviour, IQuiz
     private bool selfTest = false;
     private bool useKanaKeyboard;
     private string previousAnswer;
+    public bool Perfect { get; private set; }
 
     private List<Question> incorrectlyAnsweredQuestions = new();
 
@@ -28,12 +29,13 @@ public class SimpleTest : MonoBehaviour, IQuiz
     public void SetQuestionType(QuestionType types)
     {
         questionType = types;
+        Perfect = true;
 
         if (useKanaKeyboard == false)
         {
             return;
         }
-        if (types.UseKanaKeyboard)
+        if (types.Category.UseKanaKeyboard())
         {
             quizMenu.SetKanaKeyboard(true);
         }
@@ -110,6 +112,7 @@ public class SimpleTest : MonoBehaviour, IQuiz
                 if (!PracticeMode && QuestionStatisticsManager.IsSupported(questionType) && !string.IsNullOrEmpty(currentQuestion.GUID))
                 {
                     QuestionStatisticsManager.RecordAnswer(currentQuestion.GUID, QuizUtility.GetAnswerType(questionType.Category), false);
+                    Perfect = false;
                 }
 
                 incorrectlyAnsweredQuestions.Add(currentQuestion);
@@ -136,7 +139,6 @@ public class SimpleTest : MonoBehaviour, IQuiz
         QuestionType newQuestionType = new();
         newQuestionType.Title = question.Category.ToString();
         newQuestionType.Category = question.Category;
-        newQuestionType.UseKanaKeyboard = false;
         SetQuestionType(newQuestionType);
         PrepareForQuestion(question);
     }
@@ -281,11 +283,11 @@ public class SimpleTest : MonoBehaviour, IQuiz
     {
         if (selfTest)
         {
-            return QuizUtility.GetRandomGrammer(WordLists, QuestionDifficulty.New);
+            return QuizUtility.GetRandomGrammerExample(WordLists, QuestionDifficulty.New);
         }
         else
         {
-            return QuizUtility.GetRandomGrammer(WordLists, difficulty);
+            return QuizUtility.GetRandomGrammerExample(WordLists, difficulty);
         }
     }
 

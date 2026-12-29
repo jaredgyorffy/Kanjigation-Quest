@@ -129,7 +129,7 @@ public static class QuizUtility
         QuestionSelectionUtility.GetOptionsByDifficulty(difficulty)
         );
 
-        if (word == null)
+        if (word == null || difficulty == QuestionDifficulty.New)
         {
             Debug.LogWarning("No valid Expression Found, defaulting to new word");
             word = QuestionSelectionUtility.SelectWordByOptions(
@@ -178,11 +178,16 @@ public static class QuizUtility
         AnswerType.Meaning,
         QuestionSelectionUtility.GetOptionsByDifficulty(questionDifficulty)
         );
-        if (word != null)
-        {
-            Debug.Log($"Target: {questionDifficulty}, Actual: {QuestionStatisticsManager.Get(word.GUID)?.Difficulty(AnswerType.Meaning)}");
-        }
 
+        if (word == null)
+        {
+            Debug.LogWarning("No valid Word Found, defaulting to new word");
+            word = QuestionSelectionUtility.SelectWordByOptions(
+            GetWordListByType(wordlist, WordType.Expression),
+            AnswerType.Meaning,
+            QuestionSelectionUtility.GetOptionsByDifficulty(QuestionDifficulty.New)
+        );
+        }
 
         return new Question(questionType, word.Meaning, word, QuestionCategory.Vocab, hint, word.GUID);
     }
@@ -495,6 +500,38 @@ public static class QuizUtility
         return wordTypes[UnityEngine.Random.Range(0, wordTypes.Count)];
     }
 
+    public static Question GetRandomGrammerExample(WordLists words, QuestionDifficulty difficulty = QuestionDifficulty.Medium)
+    {
+        IWord word = QuestionSelectionUtility.SelectWordByOptions(
+        GetWordListByType(words, WordType.Grammer),
+        AnswerType.Reading,
+        QuestionSelectionUtility.GetOptionsByDifficulty(difficulty)
+        );
+
+        if (word == null)
+        {
+            Debug.LogWarning("No valid Expression Found, defaulting to new word");
+            word = QuestionSelectionUtility.SelectWordByOptions(
+            GetWordListByType(words, WordType.Grammer),
+            AnswerType.Reading,
+            QuestionSelectionUtility.GetOptionsByDifficulty(QuestionDifficulty.New)
+            );
+        }
+
+
+        return GetGrammerExample(word);
+    }
+
+    public static Question GetGrammerExample(IWord word)
+    {
+        Grammer grammer = word as Grammer;
+        GrammerExample example = grammer.Examples[UnityEngine.Random.Range(0, grammer.Examples.Count)];
+        List<string> answers = new List<string>();
+        answers.Add(example.Answer);
+        Grammer fakeWord = new Grammer(example.Question, "", example.Answer, grammer.GUID);
+        return new Question(example.Hint, answers, fakeWord, QuestionCategory.Grammar, example.Translation, fakeWord.GUID);
+    }
+
     public static Question GetRandomGrammer(WordLists words, QuestionDifficulty difficulty = QuestionDifficulty.Medium)
     {
         IWord word = QuestionSelectionUtility.SelectWordByOptions(
@@ -515,11 +552,7 @@ public static class QuizUtility
 
         Grammer grammer = word as Grammer;
 
-        GrammerExample example = grammer.Examples[UnityEngine.Random.Range(0, grammer.Examples.Count)];
-        List<string> answers = new List<string>();
-        answers.Add(example.Answer);
-        Grammer fakeWord = new Grammer(example.Question, "", example.Answer, grammer.GUID);
-        return new Question(example.Hint, answers, fakeWord, QuestionCategory.Grammar, example.Translation, fakeWord.GUID);
+        return new Question("Grammar Point", grammer.Meaning, grammer, QuestionCategory.Grammar, grammer.Examples[0].Question, grammer.GUID);
     }
 
     public static IWord GetRandomWordByType(ref WordLists words, WordType wordtype)
@@ -578,7 +611,6 @@ public static class QuizUtility
 
         int index = UnityEngine.Random.Range(0, wordLists.Reading.Count);
         ReadingQuestion reading = wordLists.Reading[index];
-        wordLists.Reading.RemoveAt(index);
         return new Question("Choose the best translation.", reading.Meaning, reading, QuestionCategory.Reading, "", reading.GUID, reading.Answers);
     }
 }
