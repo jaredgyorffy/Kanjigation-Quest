@@ -99,6 +99,7 @@ public class LearningMenu : MonoBehaviour//, IQuiz
             informationText = QuizUtility.GetAnswer(newQuestion.Answers);
             question = newQuestion.Category.ToString();
             SetKana(newQuestion.Word.Kana, newQuestion.Word.Kanji);
+            hint = newQuestion.Hint;
             return QuizUtility.GetGrammerExample(newQuestion.Word);
         default:
             Debug.LogError($"invalid Question Category {category}");
@@ -136,7 +137,6 @@ public class LearningMenu : MonoBehaviour//, IQuiz
         {
             hintVisible = true;
             hintButton.AddToClassList("Pressed");
-            hintButton.Focus();
             SetInformationText(hint);
             HintPressed?.Invoke(false);
         }

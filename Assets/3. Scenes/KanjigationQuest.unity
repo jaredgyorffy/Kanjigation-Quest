@@ -365,10 +365,10 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1637073434}
-  - {fileID: 543165419}
-  - {fileID: 1169017269}
   - {fileID: 742139359}
-  - {fileID: 2088165661}
+  - {fileID: 1169017269}
+  - {fileID: 543165419}
+  - {fileID: 1857765046}
   - {fileID: 1255470995}
   - {fileID: 756147373}
   m_Father: {fileID: 0}
@@ -569,10 +569,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fb9911097462e2d468468c35c3df65d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  sequenceTest: {fileID: 0}
   adventure: {fileID: 689657735}
   togglePrefab: {fileID: 9197481963319205126, guid: 57db5c9776dabb6468ad1ea3148be33b, type: 3}
-  inputManager: {fileID: 0}
+  inputManager: {fileID: 130747970}
   globalVariables: {fileID: 11400000, guid: f7703807486d42a4fb706ff31f7d471a, type: 2}
 --- !u!114 &742139358
 MonoBehaviour:
@@ -1306,6 +1305,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e1e0f1e146fd824ea32957b6317a7f7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TitleScreen
+  mainMenu: {fileID: 742139358}
 --- !u!1 &1649793487
 GameObject:
   m_ObjectHideFlags: 0
@@ -1355,13 +1355,13 @@ MonoBehaviour:
   - Value: {fileID: 867099293555120590, guid: de57ccd0252f659408b7fe82bd1f4497, type: 3}
     Weight: 1
   - Value: {fileID: 867099293555120590, guid: 0328fd6591cf5db4397102b583a0a19c, type: 3}
-    Weight: 1
+    Weight: 2
   - Value: {fileID: 867099293555120590, guid: cee37c8a13d259b4ab2c00aa91f99f3c, type: 3}
-    Weight: 1
+    Weight: 2
   - Value: {fileID: 867099293555120590, guid: 8d4d642514178ea4b9ef74eda75ff095, type: 3}
     Weight: 5
   - Value: {fileID: 867099293555120590, guid: 1b7681947aaf98c4f9c82766d180794a, type: 3}
-    Weight: 3
+    Weight: 5
   DungeonSize: 5
 --- !u!114 &1649793490
 MonoBehaviour:
@@ -1376,16 +1376,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DungeonCrawler
   walkDuration: 5
-  decisionPointDuration: 2
+  decisionPointDuration: 0
   positionOffset: {x: 0, y: 5, z: 0}
   rotationOffset: {x: 20, y: 0, z: 0}
   rotationRemap: {x: 0.5, y: 0.6}
---- !u!4 &2088165661 stripped
+--- !u!4 &1857765046 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1435375219362356029, guid: 4f89c3e25444b574daa26671063e9949, type: 3}
   m_PrefabInstance: {fileID: 1601830646599895931}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &2088165662 stripped
+--- !u!114 &1857765047 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4127859573383404110, guid: 4f89c3e25444b574daa26671063e9949, type: 3}
   m_PrefabInstance: {fileID: 1601830646599895931}
@@ -1451,7 +1451,7 @@ PrefabInstance:
     - target: {fileID: 3974243327342740572, guid: 4f89c3e25444b574daa26671063e9949, type: 3}
       propertyPath: uiDocument
       value: 
-      objectReference: {fileID: 2088165662}
+      objectReference: {fileID: 1857765047}
     - target: {fileID: 3974243327342740572, guid: 4f89c3e25444b574daa26671063e9949, type: 3}
       propertyPath: inputManager
       value: 

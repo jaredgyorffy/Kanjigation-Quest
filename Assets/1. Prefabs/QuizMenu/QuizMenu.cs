@@ -254,6 +254,7 @@ public class QuizMenu : MonoBehaviour
         }
 
         SubmitButtonPressed?.Invoke(textField.value);
+        textField.value = "";
     }
 
     public void SetKanaKeyboard(bool useKanaKeyboard)

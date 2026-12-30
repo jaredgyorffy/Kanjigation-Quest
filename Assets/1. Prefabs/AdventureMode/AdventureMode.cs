@@ -282,17 +282,19 @@ public class AdventureMode : MonoBehaviour
     {
         if (visible)
         {
+            testScreenRoot.RemoveFromClassList("Hidden");
             testScreenRoot.AddToClassList("Visible");
-            testScreenRoot.RemoveFromClassList("Disabled");
-            testScreenRoot.SetEnabled(true);
-            testScreenRoot.pickingMode = PickingMode.Position;
+            testScreen.sortingOrder = 3;
+            //testScreenRoot.SetEnabled(true);
+            //testScreenRoot.pickingMode = PickingMode.Position;
         }
         else
         {
-            testScreenRoot.SetEnabled(false);
             testScreenRoot.RemoveFromClassList("Visible");
-            testScreenRoot.AddToClassList("Disabled");
-            testScreenRoot.pickingMode = PickingMode.Ignore;
+            testScreenRoot.AddToClassList("Hidden");
+            testScreen.sortingOrder = 0;
+            //testScreenRoot.SetEnabled(false);
+            //testScreenRoot.pickingMode = PickingMode.Ignore;
         }
     }
 
@@ -301,12 +303,12 @@ public class AdventureMode : MonoBehaviour
         if (visible)
         {
             learningScreenRoot.AddToClassList("Visible");
-            learningScreenRoot.RemoveFromClassList("Disabled");
+            learningScreenRoot.RemoveFromClassList("Hidden");
             learningScreen.sortingOrder = 3;
         }
         else
         {
-            learningScreenRoot.AddToClassList("Disabled");
+            learningScreenRoot.AddToClassList("Hidden");
             learningScreenRoot.RemoveFromClassList("Visible");
             learningScreen.sortingOrder = 0;
         }

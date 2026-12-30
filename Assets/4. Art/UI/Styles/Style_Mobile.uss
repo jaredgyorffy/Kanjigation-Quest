@@ -210,8 +210,6 @@ VisualElement {
 
 .Visible {
     opacity: 1;
-    display: flex;
-    visibility: visible;
 }
 
 .Hidden {
@@ -224,10 +222,10 @@ VisualElement {
 
 .Disabled {
     opacity: 0;
-    transition-property: opacity, visibility;
-    transition-duration: 0.5s, 0s;
-    transition-timing-function: linear, linear;
-    transition-delay: 0s, 0.5s;
+    transition-property: opacity;
+    transition-duration: 0.5s;
+    transition-timing-function: linear;
+    transition-delay: 0s;
     visibility: hidden;
     display: none;
 }

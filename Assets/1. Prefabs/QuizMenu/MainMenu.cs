@@ -6,7 +6,6 @@ using UnityEngine.UIElements;
 
 public class MainMenu : MonoBehaviour
 {
-    [SerializeField] private SequenceTest sequenceTest;
     [SerializeField] private AdventureMode adventure;
     [SerializeField] private VisualTreeAsset togglePrefab;
     [SerializeField] private InputManager inputManager;

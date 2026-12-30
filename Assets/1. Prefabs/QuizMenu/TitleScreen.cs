@@ -6,6 +6,8 @@ public class TitleScreen : MonoBehaviour
     private UIDocument titleScreen;
     private VisualElement root;
     private VisualElement tapToContinue;
+
+    [SerializeField] private UIDocument mainMenu;
     private void Awake()
     {
         PlayerInventory playerInventory = new PlayerInventory();
@@ -22,13 +24,15 @@ public class TitleScreen : MonoBehaviour
     private void SetupYoyo()
     {
         tapToContinue = titleScreen.rootVisualElement.MQ<VisualElement>("Prompt");
-        tapToContinue.RegisterCallback<TransitionEndEvent>(evt => tapToContinue.ToggleInClassList("Visible"));
-        root.schedule.Execute(() => tapToContinue.ToggleInClassList("Hidden")).StartingIn(100);
+        //tapToContinue.RegisterCallback<TransitionEndEvent>(evt => tapToContinue.ToggleInClassList("Visible"));
+        //root.schedule.Execute(() => tapToContinue.ToggleInClassList("Hidden")).StartingIn(100);
     }
 
     private void OnTouched()
     {
         titleScreen.rootVisualElement.MandatoryQ<VisualElement>("Background").AddToClassList("SlowFadeOut");
+
+        mainMenu.rootVisualElement.MQ<Button>("Adventure").Focus();
         Invoke("TurnOff", 1);
     }
 
