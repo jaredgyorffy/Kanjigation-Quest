@@ -13,6 +13,8 @@ public class LearningMenu : MonoBehaviour//, IQuiz
     private Button hintButton;
     private VisualElement informationBox;
 
+    private bool isEnabled;
+
 
     public WordLists WordLists;
     public Question currentQuestion;
@@ -38,6 +40,8 @@ public class LearningMenu : MonoBehaviour//, IQuiz
     public Action SubmitButtonPressed;
     public bool Initialized { get; private set; }
 
+    [SerializeField] private InputManager inputManager;
+
     public void InitializeQuiz(QuizConfiguration config)
     {
         if (Initialized) return;
@@ -50,6 +54,7 @@ public class LearningMenu : MonoBehaviour//, IQuiz
         QuestionTextElement = menuRoot.MQ<VisualElement>("QuestionText");
         hintButton = menuRoot.MQ<Button>("Example");
         hintButton.clicked += OnPressHint;
+        inputManager.Submit_Performed += OnPressSubmit;
         Initialized = true;
     }
     public void SetTypeText(string type)
@@ -67,14 +72,24 @@ public class LearningMenu : MonoBehaviour//, IQuiz
             : Visibility.Visible;
     }
 
-    public void OnPressSubmit()
+    private void OnPressSubmit()
     {
         SubmitButtonPressed.Invoke();
+        isEnabled = false;
+    }
+
+    private void OnPressSubmit(UnityEngine.InputSystem.InputAction.CallbackContext obj)
+    {
+        if (isEnabled)
+        {
+            OnPressSubmit();
+        }
     }
 
     public void PrepareNextLearning(QuestionCategory category)
     {
         currentQuestion = GetQuestion(category);
+        isEnabled = true;
     }
 
     private Question GetQuestion(QuestionCategory category)
