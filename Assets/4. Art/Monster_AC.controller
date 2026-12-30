@@ -93,7 +93,7 @@ AnimatorStateTransition:
   m_ExitTime: 2.1507997e-10
   m_HasExitTime: 0
   m_HasFixedDuration: 0
-  m_InterruptionSource: 0
+  m_InterruptionSource: 2
   m_OrderedInterruption: 1
   m_CanTransitionToSelf: 1
 --- !u!1107 &-5508505063031201146
@@ -751,7 +751,7 @@ AnimatorController:
       m_Motion: {fileID: 7400000, guid: 89fcc073262462843be481e2b39ed27e, type: 2}
     - serializedVersion: 2
       m_State: {fileID: 2407328439627686310}
-      m_Motion: {fileID: 7400000, guid: 1409a41d40047e74da3cad7683b15c91, type: 2}
+      m_Motion: {fileID: 7400000, guid: a8a78e89dcf463f43aa638e2d126cd11, type: 2}
     - serializedVersion: 2
       m_State: {fileID: -8758409106107373452}
       m_Motion: {fileID: 7400000, guid: 2260a745ae84c7941ad833be79d5f6ca, type: 2}

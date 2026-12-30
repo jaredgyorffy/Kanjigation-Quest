@@ -18,7 +18,7 @@ MonoBehaviour:
     MaxHP: 3
     Tint: {r: 1, g: 1, b: 1, a: 1}
     Scale: 5
-    MonsterType: 8
+    MonsterType: 10
     MonsterDifficulty: 0
   - Name: "\u3059\u308A\u3080"
     Description: 
@@ -32,7 +32,7 @@ MonoBehaviour:
     MaxHP: 3
     Tint: {r: 1, g: 1, b: 1, a: 1}
     Scale: 5
-    MonsterType: 6
+    MonsterType: 10
     MonsterDifficulty: 0
   MediumMonsters:
   - Name: "\u3070\u3051\u3082\u306E"

@@ -7,32 +7,32 @@ ScriptedImporter:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Mushroom_Attack
-    second: {fileID: 7400000, guid: e78cff708027f4d48b9a7ab5bb191715, type: 2}
+    second: {fileID: 7400000, guid: e13ffdbeb6a8c2d49b25821ef732e3ba, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Mushroom_Death
-    second: {fileID: 7400000, guid: 3c89215ff1b98554b85a39a6759d16f6, type: 2}
+    second: {fileID: 7400000, guid: 78c8d06e17407de4fa1f0b6582246088, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Mushroom_Fade_In
-    second: {fileID: 7400000, guid: 4bcdc1a673105824d91bcec7c96ff017, type: 2}
+    second: {fileID: 7400000, guid: 5c19b404ca6365c4e83cc138398a549d, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Mushroom_Fade_Out
-    second: {fileID: 7400000, guid: 325d31355d98d314e88d79a66b03a6d5, type: 2}
+    second: {fileID: 7400000, guid: ebc5948a540a4f54eb893d2f0238ecd0, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Mushroom_Hit
-    second: {fileID: 7400000, guid: 968af332d5c585f45bd491370a82e1f0, type: 2}
+    second: {fileID: 7400000, guid: ec2ce689b957d2d4f8ad61dcc6850a9b, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Mushroom_Idle
-    second: {fileID: 7400000, guid: 29f55c2ade132d64db4b783019c8cdcc, type: 2}
+    second: {fileID: 7400000, guid: 324e95b8067dacb429ee0a6c1a32bf77, type: 2}
   serializedVersion: 2
   userData: 
   assetBundleName: 
@@ -132,7 +132,7 @@ ScriptedImporter:
     generateIndividualEvents: 1
     generateSpriteAtlas: 1
   importFileNodeState: 1
-  platformSettingsDirtyTick: 639336232878985141
+  platformSettingsDirtyTick: 639342391427799082
   textureAssetName: 
   singleSpriteImportData:
   - name: 
@@ -955,6 +955,90 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 304, y: 704}
+  - name: Frame_43
+    originalName: 
+    pivot: {x: 0.5, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 304
+      y: 804
+      width: 92
+      height: 92
+    spriteID: 794c0deea447e684ebe06926c05c6f5a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 304, y: 804}
+  - name: Frame_44
+    originalName: 
+    pivot: {x: 0.5, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 304
+      y: 904
+      width: 92
+      height: 92
+    spriteID: be181a2a9be97e946bee0ddb43784348
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 304, y: 904}
+  - name: Frame_45
+    originalName: 
+    pivot: {x: 0.5, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 404
+      y: 4
+      width: 92
+      height: 92
+    spriteID: 99ac7708c1f1f9240b8a557667657bce
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 404, y: 4}
+  - name: Frame_46
+    originalName: 
+    pivot: {x: 0.5, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 404
+      y: 104
+      width: 92
+      height: 92
+    spriteID: 2941ea2fb36c79d4ea9669588a863166
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 404, y: 104}
   spriteSheetImportData: []
   tileSetImportData: []
   asepriteLayers:
@@ -1258,6 +1342,15 @@ ScriptedImporter:
         width: 92
         height: 92
       spriteId: 01d87ee1f968d5947b97320ddd5079b4
+    - name: Frame_36
+      frameIndex: 36
+      additiveSortOrder: 0
+      cellRect:
+        x: 0
+        y: 0
+        width: 92
+        height: 92
+      spriteId: c48d7b5a5e403224f86a6d54df46a92c
     - name: Frame_37
       frameIndex: 37
       additiveSortOrder: 0
@@ -1266,7 +1359,7 @@ ScriptedImporter:
         y: 0
         width: 92
         height: 92
-      spriteId: c48d7b5a5e403224f86a6d54df46a92c
+      spriteId: 2067b85439db94b429db760261bcc472
     - name: Frame_38
       frameIndex: 38
       additiveSortOrder: 0
@@ -1275,18 +1368,9 @@ ScriptedImporter:
         y: 0
         width: 92
         height: 92
-      spriteId: 2067b85439db94b429db760261bcc472
+      spriteId: d154cf088b4f65345bcb7a2a94a14c70
     - name: Frame_39
       frameIndex: 39
-      additiveSortOrder: 0
-      cellRect:
-        x: 0
-        y: 0
-        width: 92
-        height: 92
-      spriteId: d154cf088b4f65345bcb7a2a94a14c70
-    - name: Frame_40
-      frameIndex: 40
       additiveSortOrder: 0
       cellRect:
         x: 0
@@ -1312,6 +1396,42 @@ ScriptedImporter:
         width: 92
         height: 92
       spriteId: b279e26d001088347bc9045d3c759454
+    - name: Frame_43
+      frameIndex: 43
+      additiveSortOrder: 0
+      cellRect:
+        x: 0
+        y: 0
+        width: 92
+        height: 92
+      spriteId: 794c0deea447e684ebe06926c05c6f5a
+    - name: Frame_44
+      frameIndex: 44
+      additiveSortOrder: 0
+      cellRect:
+        x: 0
+        y: 0
+        width: 92
+        height: 92
+      spriteId: be181a2a9be97e946bee0ddb43784348
+    - name: Frame_45
+      frameIndex: 45
+      additiveSortOrder: 0
+      cellRect:
+        x: 0
+        y: 0
+        width: 92
+        height: 92
+      spriteId: 99ac7708c1f1f9240b8a557667657bce
+    - name: Frame_46
+      frameIndex: 46
+      additiveSortOrder: 0
+      cellRect:
+        x: 0
+        y: 0
+        width: 92
+        height: 92
+      spriteId: 2941ea2fb36c79d4ea9669588a863166
     linkedCells: []
     tileCells: []
     tileSetIndex: 0
