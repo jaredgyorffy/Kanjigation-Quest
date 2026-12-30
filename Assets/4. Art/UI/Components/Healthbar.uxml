@@ -1,0 +1,13 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/4.%20Art/UI/Styles/Style_Mobile.uss?fileID=7433441132597879392&amp;guid=805c508d13f039945a26e84fa781adcf&amp;type=3"/>
+    <Style src="project://database/Assets/4.%20Art/UI/Styles/HealthBar.uss?fileID=7433441132597879392&amp;guid=818a362be7cc92340a57e370ce0fc7ee&amp;type=3#HealthBar"/>
+    <ui:VisualElement name="HealthBarBackground" class="JumpDefault">
+        <ui:VisualElement name="PreviewMask" style="flex-grow: 1; position: absolute; width: 100%; height: 100%; flex-shrink: 0; overflow: hidden; transition-property: width, -unity-background-image-tint-color; transition-duration: 0.5s, 0.5s; transition-timing-function: ease, ease; transition-delay: 0.5s, 0s;">
+            <ui:VisualElement name="Preview" style="flex-grow: 1; position: absolute; flex-shrink: 0; width: auto; height: 100%; overflow: hidden; background-image: url(&quot;project://database/Assets/4.%20Art/Textures/UI/Health/GUISprite.png?fileID=-1300002099&amp;guid=55f6ffd8704e4664fb3cf10ded1bd396&amp;type=3#Healthbar_Ful&quot;); background-position-x: left 0; background-position-y: center; -unity-background-image-tint-color: rgb(204, 204, 204); aspect-ratio: 7.111111;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="HealthBarMask" style="flex-grow: 1; position: absolute; width: 83%; height: 100%; flex-shrink: 0; overflow: hidden; transition-property: width, -unity-background-image-tint-color; transition-duration: 0.5s, 0.5s;">
+            <ui:VisualElement name="Health" class="HealthColor"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="Flash" class="FlashDefault" style="flex-grow: 1; position: absolute; flex-shrink: 0; height: auto; aspect-ratio: 7.111111; width: 100%; background-image: url(&quot;project://database/Assets/4.%20Art/Textures/UI/Health/GUISprite.png?fileID=-1108467564&amp;guid=55f6ffd8704e4664fb3cf10ded1bd396&amp;type=3#Healthbar_Flash&quot;);"/>
+    </ui:VisualElement>
+</ui:UXML>

@@ -35,7 +35,7 @@ MonoBehaviour:
     MonsterType: 6
     MonsterDifficulty: 0
   MediumMonsters:
-  - Name: "\u305F\u306C\u304D"
+  - Name: "\u3070\u3051\u3082\u306E"
     Description: 
     MaxHP: 4
     Tint: {r: 1, g: 1, b: 1, a: 1}
@@ -64,7 +64,7 @@ MonoBehaviour:
     Scale: 5
     MonsterType: 4
     MonsterDifficulty: 2
-  - Name: "\u3070\u3051\u3082\u306E"
+  - Name: "\u3066\u3093\u3050"
     Description: 
     MaxHP: 5
     Tint: {r: 1, g: 1, b: 1, a: 1}

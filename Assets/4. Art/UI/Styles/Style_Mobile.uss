@@ -89,11 +89,6 @@ VisualElement {
     color: rgb(0, 0, 0);
 }
 
-.unity-progress-bar__progress {
-    background-color: rgb(255, 0, 0);
-    transition-duration: 1s;
-}
-
 .DungeonText {
     -unity-text-outline-width: 3px;
     -unity-text-outline-color: rgb(255, 255, 255);
@@ -118,18 +113,6 @@ VisualElement {
 }
 
 .unity-text-field {
-}
-
-.unity-base-field__input {
-    color: rgb(0, 0, 0);
-}
-
-.unity-progress-bar {
-}
-
-.unity-progress-bar__progress {
-    background-color: rgb(255, 0, 0);
-    transition-duration: 1s;
 }
 
 .WhiteText {
@@ -281,3 +264,7 @@ VisualElement {
 .Toggle #unity-checkmark {
     background-color: transparent;
 }
+
+
+
+

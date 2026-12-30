@@ -106,6 +106,19 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -198,7 +211,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GUISprite_5
+      name: Healthbar_Ful
       rect:
         serializedVersion: 2
         x: 16
@@ -220,7 +233,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GUISprite_6
+      name: HealthbarEmpty
       rect:
         serializedVersion: 2
         x: 16
@@ -242,12 +255,12 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GUISprite_7
+      name: Healthbar_Flash
       rect:
         serializedVersion: 2
-        x: 18
+        x: 16
         y: 148
-        width: 59
+        width: 64
         height: 9
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -695,13 +708,13 @@ TextureImporter:
       GUISprite_25: 70643539
       GUISprite_26: -982994066
       GUISprite_3: -1196922320
-      GUISprite_5: -1300002099
-      GUISprite_6: -454635849
-      GUISprite_7: -1108467564
       GUISprite_8: 1388742640
       GUISprite_9: 1369261485
       HealthBarMask: 2080491739
       HealthBar_Empty: 163312955
+      HealthbarEmpty: -454635849
+      Healthbar_Flash: -1108467564
+      Healthbar_Ful: -1300002099
       Healthbar_Full: 253104205
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

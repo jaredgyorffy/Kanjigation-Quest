@@ -7,42 +7,42 @@ ScriptedImporter:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Tanuki_Attack1
-    second: {fileID: 7400000, guid: e3b01d8722b0fe442975dcba382f6c86, type: 2}
+    second: {fileID: 7400000, guid: 343d2157df79bc54cb4e4062a04e2a84, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Tanuki_Attack2
-    second: {fileID: 7400000, guid: 2260a745ae84c7941ad833be79d5f6ca, type: 2}
+    second: {fileID: 7400000, guid: 41d2583a3f4e9ec40a801d71c7e4203f, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Tanuki_Death
-    second: {fileID: 7400000, guid: 9d8c19e9fd8c83f49a9bf8496f1c19ce, type: 2}
+    second: {fileID: 7400000, guid: 066596f56cb448947938c213eb755bf1, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Tanuki_Fade_In
-    second: {fileID: 7400000, guid: 15044e14df3e98644a2579e533b6643e, type: 2}
+    second: {fileID: 7400000, guid: 60a9a727d30dde043a0c14d3f6fe2a27, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Tanuki_Fade_Out
-    second: {fileID: 7400000, guid: c30cd065342009446875eb992007f15c, type: 2}
+    second: {fileID: 7400000, guid: 8755ad02cd8bdc547b1f5c61aa98db98, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Tanuki_Hit
-    second: {fileID: 7400000, guid: 1409a41d40047e74da3cad7683b15c91, type: 2}
+    second: {fileID: 7400000, guid: b7e36b52277dabf4e9786682437eaa45, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Tanuki_Idle1
-    second: {fileID: 7400000, guid: 51291c00b757d8d41a7339b7bcd30a3e, type: 2}
+    second: {fileID: 7400000, guid: 09e01688640102d46b9f669e7ff31769, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Tanuki_Idle2
-    second: {fileID: 7400000, guid: 89fcc073262462843be481e2b39ed27e, type: 2}
+    second: {fileID: 7400000, guid: b460c727b50e9ce49b4ebb57c360e61e, type: 2}
   serializedVersion: 2
   userData: 
   assetBundleName: 
@@ -142,7 +142,7 @@ ScriptedImporter:
     generateIndividualEvents: 1
     generateSpriteAtlas: 1
   importFileNodeState: 1
-  platformSettingsDirtyTick: 639336233111489300
+  platformSettingsDirtyTick: 639342166999094705
   textureAssetName: 
   singleSpriteImportData:
   - name: 
@@ -1093,6 +1093,90 @@ ScriptedImporter:
     uvTransform: {x: 404, y: 304}
   - name: Frame_1
     originalName: 
+    pivot: {x: 0.5, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 404
+      y: 404
+      width: 92
+      height: 92
+    spriteID: 13c9f18e148cb9349b32736973cd707e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 404, y: 404}
+  - name: Frame_53
+    originalName: 
+    pivot: {x: 0.5, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 404
+      y: 504
+      width: 92
+      height: 92
+    spriteID: 85c44c8d458a66d4c96f104f5bf096cf
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 404, y: 504}
+  - name: Frame_54
+    originalName: 
+    pivot: {x: 0.5, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 404
+      y: 604
+      width: 92
+      height: 92
+    spriteID: da1f4834c90ef90409ec34be3c1a706e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 404, y: 604}
+  - name: Frame_55
+    originalName: 
+    pivot: {x: 0.5, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 404
+      y: 704
+      width: 92
+      height: 92
+    spriteID: 47aaca47234419e47b10dd485658c879
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 404, y: 704}
+  - name: Frame_1
+    originalName: 
     pivot: {x: 0.54545456, y: -1.4375}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
@@ -1103,7 +1187,7 @@ ScriptedImporter:
       y: 1004
       width: 33
       height: 16
-    spriteID: 13c9f18e148cb9349b32736973cd707e
+    spriteID: ff10e9356fee12749a8c4ca2d91c8724
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -1523,6 +1607,42 @@ ScriptedImporter:
         width: 92
         height: 92
       spriteId: 044d6e3775af9bf45b95486f6f76eadb
+    - name: Frame_52
+      frameIndex: 52
+      additiveSortOrder: 0
+      cellRect:
+        x: 0
+        y: 0
+        width: 92
+        height: 92
+      spriteId: 13c9f18e148cb9349b32736973cd707e
+    - name: Frame_53
+      frameIndex: 53
+      additiveSortOrder: 0
+      cellRect:
+        x: 0
+        y: 0
+        width: 92
+        height: 92
+      spriteId: 85c44c8d458a66d4c96f104f5bf096cf
+    - name: Frame_54
+      frameIndex: 54
+      additiveSortOrder: 0
+      cellRect:
+        x: 0
+        y: 0
+        width: 92
+        height: 92
+      spriteId: da1f4834c90ef90409ec34be3c1a706e
+    - name: Frame_55
+      frameIndex: 55
+      additiveSortOrder: 0
+      cellRect:
+        x: 0
+        y: 0
+        width: 92
+        height: 92
+      spriteId: 47aaca47234419e47b10dd485658c879
     - name: Frame_1
       frameIndex: 1
       additiveSortOrder: 0
@@ -1531,7 +1651,7 @@ ScriptedImporter:
         y: 18
         width: 40
         height: 29
-      spriteId: 13c9f18e148cb9349b32736973cd707e
+      spriteId: ff10e9356fee12749a8c4ca2d91c8724
     linkedCells: []
     tileCells: []
     tileSetIndex: 0

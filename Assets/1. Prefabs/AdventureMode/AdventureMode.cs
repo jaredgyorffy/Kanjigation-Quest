@@ -27,12 +27,15 @@ public class AdventureMode : MonoBehaviour
     private string enemyName = "Test Enemy";
     [CreateProperty] public float EnemyCurrentHP => enemyCurrentHP;
     private float enemyCurrentHP = 100;
+
+    [CreateProperty] public StyleLength EnemyCurrentPercent => Length.Percent(EnemyCurrentHP / EnemyMaxHP * 100);
     [CreateProperty] public float PlayerCurrentHP => playerCurrentHP;
     private float playerCurrentHP = 100;
     [CreateProperty] public float EnemyMaxHP => enemyMaxHP;
     private float enemyMaxHP = 100;
     [CreateProperty] public float PlayerMaxHP => playerMaxHP;
     private float playerMaxHP = 100;
+    [CreateProperty] public StyleLength PlayerCurrentPercent => Length.Percent(PlayerCurrentHP / playerMaxHP * 100);
 
     [CreateProperty] public string LeftText => leftText;
     private string leftText;
@@ -62,6 +65,13 @@ public class AdventureMode : MonoBehaviour
     private Button leftButton;
     private Button rightButton;
     private Button centerButton;
+
+    private VisualElement playerHealth;
+    private VisualElement playerHealthbarFlash;
+
+    private VisualElement enemyHealth;
+    private VisualElement enemyHealthbarFlash;
+
     private DungeonDirection currentDirectionInput;
     private QuestionCategory currentCategory;
 
@@ -79,6 +89,41 @@ public class AdventureMode : MonoBehaviour
         enemy = battleMenuRoot.MQ<VisualElement>("Enemy");
         player = battleMenuRoot.MQ<VisualElement>("Player");
         dialogueBox = battleMenuRoot.MQ<VisualElement>("DialogueBox");
+        playerHealth = battleMenuRoot.MQ<VisualElement>("PlayerHP").MQ<VisualElement>("HealthBarBackground");
+        enemyHealth = battleMenuRoot.MQ<VisualElement>("EnemyHP").MQ<VisualElement>("HealthBarBackground"); ;
+        enemyHealthbarFlash = enemyHealth.MQ<VisualElement>("Flash");
+        playerHealthbarFlash = playerHealth.MQ<VisualElement>("Flash");
+
+        playerHealth.RegisterCallback<TransitionEndEvent>(evt => playerHealth.RemoveFromClassList("Jump"));
+        playerHealthbarFlash.RegisterCallback<TransitionEndEvent>(evt => playerHealthbarFlash.RemoveFromClassList("Flash"));
+
+        enemyHealth.RegisterCallback<TransitionEndEvent>(evt => enemyHealth.RemoveFromClassList("Jump"));
+        enemyHealthbarFlash.RegisterCallback<TransitionEndEvent>(evt => enemyHealthbarFlash.RemoveFromClassList("Flash"));
+
+        enemyHealth.MQ<VisualElement>("HealthBarMask").SetBinding("style.width", new DataBinding()
+        {
+            dataSource = this,
+            dataSourcePath = new PropertyPath(nameof(this.EnemyCurrentPercent)),
+        });
+
+        enemyHealth.MQ<VisualElement>("PreviewMask").SetBinding("style.width", new DataBinding()
+        {
+            dataSource = this,
+            dataSourcePath = new PropertyPath(nameof(this.EnemyCurrentPercent)),
+        });
+
+        playerHealth.MQ<VisualElement>("HealthBarMask").SetBinding("style.width", new DataBinding()
+        {
+            dataSource = this,
+            dataSourcePath = new PropertyPath(nameof(this.PlayerCurrentPercent)),
+        });
+
+        playerHealth.MQ<VisualElement>("PreviewMask").SetBinding("style.width", new DataBinding()
+        {
+            dataSource = this,
+            dataSourcePath = new PropertyPath(nameof(this.PlayerCurrentPercent)),
+        });
+
         SetDialogueBoxText("");
         animator = monster.GetComponent<Animator>();
         monsterSprite = monster.GetComponent<SpriteRenderer>();
@@ -142,6 +187,8 @@ public class AdventureMode : MonoBehaviour
         debugEnemyHealth = config.DebugEnemyHealth;
         this.playerMaxHP = playerMaxHP;
         playerCurrentHP = playerMaxHP;
+
+
 
         this.restartAction = restartAction;
         if (Initialized != true)
@@ -433,6 +480,8 @@ public class AdventureMode : MonoBehaviour
     private void ModifyPlayerHealth(int health)
     {
         playerCurrentHP = Mathf.Clamp(playerCurrentHP + health, 0, playerMaxHP);
+        playerHealth.AddToClassList("Jump");
+        playerHealthbarFlash.AddToClassList("Flash");
     }
 
     private void StartVictorySequence()
@@ -806,11 +855,14 @@ public class AdventureMode : MonoBehaviour
         if (answerCorrect)
         {
             enemyCurrentHP -= 1;
+            enemyHealth.AddToClassList("Jump");
+            enemyHealthbarFlash.AddToClassList("Flash");
+
             SetDialogueBoxText($"{answer} is Correct! Dealt damage to {enemyName}!");
             
             if (enemyCurrentHP > 0)
             {
-                Invoke("HurtEnemy", 0.25f);
+                Invoke("HurtEnemy", 0.1f);
             }
         }
         else
