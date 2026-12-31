@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: EnemyDeath
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: EnemyDeath
+  soundCategory: 1
   clips:
   - {fileID: 8300000, guid: 4c887349addf19d439afa175064c1713, type: 3}
   - {fileID: 8300000, guid: 6536ed3d718ecb943b36deffef08490f, type: 3}

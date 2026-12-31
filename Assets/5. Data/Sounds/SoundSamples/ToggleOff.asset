@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: ToggleOff
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: ToggleOff
+  soundCategory: 2
   clips:
   - {fileID: 8300000, guid: 0ab0c6d5752f3aa40a24511645b90e13, type: 3}
   volumeMinMax: {x: 1, y: 1}

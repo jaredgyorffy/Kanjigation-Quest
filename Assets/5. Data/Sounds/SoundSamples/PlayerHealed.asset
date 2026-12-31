@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: PlayerHealed
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: PlayerHealed
+  soundCategory: 1
   clips:
   - {fileID: 8300000, guid: 6e942709d27aa2244967165bc3187cc1, type: 3}
   - {fileID: 8300000, guid: ef0ff7ab4b762794dbe5fa3393c490e7, type: 3}

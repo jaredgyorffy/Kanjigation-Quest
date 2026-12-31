@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: TitleScreen
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: TitleScreen
+  soundCategory: 2
   clips:
   - {fileID: 8300000, guid: 0f66f20049863504f964e496c22841a1, type: 3}
   - {fileID: 8300000, guid: 4cff8ad79888e574391e8733fe594531, type: 3}

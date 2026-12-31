@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: PlayerDamaged
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: PlayerDamaged
+  soundCategory: 1
   clips:
   - {fileID: 8300000, guid: 55e2fb5ce95bf484da8f71cb7279a955, type: 3}
   - {fileID: 8300000, guid: 2ae2f772ead83a446a282f484ba312aa, type: 3}

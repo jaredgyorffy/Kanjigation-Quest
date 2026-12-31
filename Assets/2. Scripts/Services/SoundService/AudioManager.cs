@@ -7,6 +7,10 @@ public class AudioManager : IAudioManagerService
 {
     public SoundSampleLibrary sounds;
     private GameObject audioParent;
+    private float masterVolume;
+    private float sfxVolume;
+    private float uiVolume;
+    bool mute;
 
     public bool ShouldUnregisterOnSceneChange => false;
     public AudioManager(SoundSampleLibrary soundLibrary)
@@ -17,6 +21,26 @@ public class AudioManager : IAudioManagerService
     public void OnAfterGameplaySceneLoad()
     {
         InitializeGlobalSoundsIfNull();
+        InitializeVolumeSettings();
+    }
+
+    private void InitializeVolumeSettings()
+    {
+        masterVolume = PlayerPrefs.GetFloat("MasterVolume", 1);
+        sfxVolume = PlayerPrefs.GetFloat("SFXVolume", 1);
+        uiVolume = PlayerPrefs.GetFloat("UIVolume", 1);
+    }
+
+    public void SetAudioSettings(float masterVolume, float sfxVolume, float uiVolume)
+    {
+        this.masterVolume = masterVolume;
+        this.sfxVolume = sfxVolume;
+        this.uiVolume = uiVolume;
+    }
+
+    public void SetMute(bool mute)
+    {
+        this.mute = mute;
     }
 
     private void InitializeGlobalSoundsIfNull()
@@ -64,8 +88,24 @@ public class AudioManager : IAudioManagerService
         return null;
     }
 
+    public float GetSoundCategoryVolume(Soundcategory category)
+    {
+        switch (category)
+        {
+        case Soundcategory.None:
+            return 1;
+        case Soundcategory.SFX:
+            return sfxVolume;
+        case Soundcategory.UI:
+            return uiVolume;
+        default:
+            return 1;
+        }
+    }
+
     public AudioSource Play(string name, bool looping = false)
     {
+
         InitializeGlobalSoundsIfNull();
         SoundSample play = GetSound(name);
 
@@ -77,9 +117,12 @@ public class AudioManager : IAudioManagerService
         int index = UnityEngine.Random.Range(0, play.clips.Length);
         play.source.clip = play.clips[index];
         play.source.pitch = UnityEngine.Random.Range(play.pitchMinMax.x, play.pitchMinMax.y);
-        play.source.volume = UnityEngine.Random.Range(play.volumeMinMax.x, play.volumeMinMax.y);
+        play.source.volume = UnityEngine.Random.Range(play.volumeMinMax.x, play.volumeMinMax.y) * masterVolume * GetSoundCategoryVolume(play.soundCategory);
         play.source.loop = looping;
-        play.source.Play();
+        if (!mute)
+        {
+            play.source.Play();
+        }
         return play.source;
     }
 
@@ -96,9 +139,12 @@ public class AudioManager : IAudioManagerService
         int index = UnityEngine.Random.Range(0, play.clips.Length);
         play.source.clip = play.clips[index];
         play.source.pitch = pitch;
-        play.source.volume = volume;
+        play.source.volume = volume * masterVolume * GetSoundCategoryVolume(play.soundCategory);
         play.source.loop = looping;
-        play.source.Play();
+        if (!mute)
+        {
+            play.source.Play();
+        }
         return play.source;
     }
 
@@ -189,7 +235,7 @@ public class AudioManager : IAudioManagerService
         audioSource.clip = ss.clips[index];
         if (volume <= 0)
         {
-            audioSource.volume = UnityEngine.Random.Range(ss.volumeMinMax.x, ss.volumeMinMax.y);
+            audioSource.volume = UnityEngine.Random.Range(ss.volumeMinMax.x, ss.volumeMinMax.y) * masterVolume * GetSoundCategoryVolume(ss.soundCategory);
         }
         else
         {
@@ -210,12 +256,12 @@ public class AudioManager : IAudioManagerService
         {
             audioSource.Play();
         }
-        else if (volume <= 1)
+        else if (volume <= 1 && !mute)
         {
             audioSource.Play();
             UnityEngine.Object.Destroy(gameObject, audioSource.clip.length * ((Time.timeScale < 0.01f) ? 0.01f : Time.timeScale));
         }
-        else if (volume > 1)
+        else if (volume > 1 && !mute)
         {
             audioSource.PlayOneShot(audioSource.clip, volume);
             UnityEngine.Object.Destroy(gameObject, audioSource.clip.length * ((Time.timeScale < 0.01f) ? 0.01f : Time.timeScale));

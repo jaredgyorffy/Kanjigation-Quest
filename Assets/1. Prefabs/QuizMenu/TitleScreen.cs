@@ -42,6 +42,6 @@ public class TitleScreen : MonoBehaviour
     {
         root.AddToClassList("Disabled");
         root.pickingMode = PickingMode.Ignore;
-        titleScreen.sortingOrder = -1;
+        titleScreen.sortingOrder = 0;
     }
 }

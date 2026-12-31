@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: BossMonster
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: BossMonster
+  soundCategory: 1
   clips:
   - {fileID: 8300000, guid: 1f0c791f53d88cb44b955680fc64e4af, type: 3}
   - {fileID: 8300000, guid: 896f99cefa960004482b33426959f4da, type: 3}

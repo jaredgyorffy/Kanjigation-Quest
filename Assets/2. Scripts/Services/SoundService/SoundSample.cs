@@ -7,6 +7,7 @@ using UnityEngine;
 public class SoundSample : ScriptableObject
 {
     public string soundName;
+    public Soundcategory soundCategory;
     public AudioClip[] clips;
     [Tooltip("The minimum and Maximum volume to randomly play this clip at"), MinMaxSlider(0, 1)]
     public Vector2 volumeMinMax = new Vector2(1, 1);
@@ -17,4 +18,11 @@ public class SoundSample : ScriptableObject
 
     [HideInInspector]
     public AudioSource source;
+}
+
+public enum Soundcategory
+{
+    None = 0,
+    SFX = 1,
+    UI = 2,
 }

@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: EasyMonster
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: EasyMonster
+  soundCategory: 1
   clips:
   - {fileID: 8300000, guid: 94e4f3f6bf91b2844bc68d5275cff697, type: 3}
   - {fileID: 8300000, guid: ef6844c3cef7a58448cb3c1a6b191d9f, type: 3}

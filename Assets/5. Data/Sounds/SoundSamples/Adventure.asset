@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Adventure
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: Adventure
+  soundCategory: 2
   clips:
   - {fileID: 8300000, guid: 2b84c63b7a15ddd45ac729b716b664d1, type: 3}
   - {fileID: 8300000, guid: eef74898fb7ffa346b56958ee3ef14b6, type: 3}

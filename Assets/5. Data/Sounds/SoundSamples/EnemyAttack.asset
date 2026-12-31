@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: EnemyAttack
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: EnemyAttack
+  soundCategory: 1
   clips:
   - {fileID: 8300000, guid: 43652eb140861444392d5199a860785c, type: 3}
   - {fileID: 8300000, guid: 87b1ae65ded3d744caa3d9b6d8a0e2ae, type: 3}

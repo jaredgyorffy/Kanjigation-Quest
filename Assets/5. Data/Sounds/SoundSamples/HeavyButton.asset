@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: HeavyButton
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: HeavyButton
+  soundCategory: 2
   clips:
   - {fileID: 8300000, guid: 0c2a25ddc5da2984e8f2ce289f6ffa1c, type: 3}
   - {fileID: 8300000, guid: 1b9cc8b7d9717ef449456bb8a99dcbba, type: 3}

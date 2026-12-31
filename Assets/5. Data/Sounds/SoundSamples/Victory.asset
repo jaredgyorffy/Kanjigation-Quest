@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Victory
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: Victory
+  soundCategory: 1
   clips:
   - {fileID: 8300000, guid: 18e66376887b6f34b8bb65531c843d99, type: 3}
   - {fileID: 8300000, guid: 17882187234c057459a50aa0e8a8f46a, type: 3}

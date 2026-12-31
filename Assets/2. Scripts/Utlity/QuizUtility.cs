@@ -510,7 +510,7 @@ public static class QuizUtility
 
         if (word == null)
         {
-            Debug.LogWarning("No valid Expression Found, defaulting to new word");
+            Debug.LogWarning("No valid Grammar Found, defaulting to new word");
             word = QuestionSelectionUtility.SelectWordByOptions(
             GetWordListByType(words, WordType.Grammer),
             AnswerType.Reading,

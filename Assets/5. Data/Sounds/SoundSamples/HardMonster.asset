@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: HardMonster
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: HardMonster
+  soundCategory: 1
   clips:
   - {fileID: 8300000, guid: 28914cee7c42eb541a63ea892d8c35a6, type: 3}
   - {fileID: 8300000, guid: aa5b8b054972b464bb9e22f07c1455ad, type: 3}

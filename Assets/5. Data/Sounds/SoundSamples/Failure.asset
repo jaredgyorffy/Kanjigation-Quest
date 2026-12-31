@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Failure
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: ToggleOn
+  soundCategory: 1
   clips:
   - {fileID: 8300000, guid: 50cb5255a93c488429c065efa3588677, type: 3}
   - {fileID: 8300000, guid: 3c649f10644584347b67eb0f6428a2c4, type: 3}

@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: SceneTransition
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: SceneTransition
+  soundCategory: 2
   clips:
   - {fileID: 8300000, guid: 505deb88909521645a4f31d65299c80b, type: 3}
   - {fileID: 8300000, guid: f35f14e0eb015574d8f3dcf59a6dc45f, type: 3}

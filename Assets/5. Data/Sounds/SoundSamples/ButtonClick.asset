@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: ButtonClick
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: ButtonClick
+  soundCategory: 2
   clips:
   - {fileID: 8300000, guid: 771c5419eb7d205408fcc992d146a1eb, type: 3}
   - {fileID: 8300000, guid: 56974c82c62b8ce49b9c4f624ae477ea, type: 3}

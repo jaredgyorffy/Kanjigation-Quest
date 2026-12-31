@@ -174,4 +174,12 @@
     margin-left: 2.5%;
 }
 
-
+.PauseMenuButton {
+    background-image: url("project://database/Assets/4.%20Art/Textures/UI/Ornate/BlackWhiteUISheet.png?fileID=1153885782&guid=521c2714e2143f743aa3c488f5e0232f&type=3#BlackWhiteUISheet_34");
+    -unity-background-image-tint-color: rgb(146, 146, 146);
+    -unity-slice-left: 8;
+    -unity-slice-top: 8;
+    -unity-slice-right: 8;
+    -unity-slice-bottom: 8;
+    -unity-slice-scale: 3px;
+}

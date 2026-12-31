@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Sweep
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: Sweep
+  soundCategory: 2
   clips:
   - {fileID: 8300000, guid: e4137bf48dc79664ba6f790ee2a2b334, type: 3}
   - {fileID: 8300000, guid: 066e31cf05093ba4ba40647c4d54e3d6, type: 3}

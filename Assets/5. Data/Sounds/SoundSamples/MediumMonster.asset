@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: MediumMonster
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: MediumMonster
+  soundCategory: 1
   clips:
   - {fileID: 8300000, guid: 9ea9c6ee6a9868e4da8bb06ec0156aee, type: 3}
   - {fileID: 8300000, guid: 4bb5cddf19602004db84d8553e08ed6b, type: 3}
