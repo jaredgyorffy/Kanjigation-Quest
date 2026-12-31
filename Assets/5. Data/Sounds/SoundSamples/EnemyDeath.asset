@@ -14,12 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SoundSample
   soundName: EnemyDeath
   clips:
-  - {fileID: 8300000, guid: 120499e86b3d7b1408309ea7edefec0f, type: 3}
-  - {fileID: 8300000, guid: e961b0a0cd119f143bf090f02a603c80, type: 3}
-  - {fileID: 8300000, guid: 084bc272a43014f46a7b1d550933b548, type: 3}
-  - {fileID: 8300000, guid: acd59efc016227f4499574fd780ab801, type: 3}
-  - {fileID: 8300000, guid: b8e45ba02aa23d14d8bf52e0abee8d53, type: 3}
-  - {fileID: 8300000, guid: bd7aa60f0ac4632438415e0ffb34a0f1, type: 3}
+  - {fileID: 8300000, guid: 4c887349addf19d439afa175064c1713, type: 3}
+  - {fileID: 8300000, guid: 6536ed3d718ecb943b36deffef08490f, type: 3}
+  - {fileID: 8300000, guid: 2d72869052c7b26418365770ce4ec6e4, type: 3}
+  - {fileID: 8300000, guid: fac7cf8e419869b4894c3f602d945ed2, type: 3}
+  - {fileID: 8300000, guid: 1b815a6f69147f840b1328f4bba4e4ee, type: 3}
+  - {fileID: 8300000, guid: a5a789c2f801fe2459a32bc252dc376f, type: 3}
   volumeMinMax: {x: 1, y: 1}
   pitchMinMax: {x: 0.9, y: 1.1}
   attenuation: {fileID: 11400000, guid: 1f9d8f4fe7fe80044bb383ee68015e6c, type: 2}

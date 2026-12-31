@@ -1377,7 +1377,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DungeonCrawler
   walkDuration: 5
-  decisionPointDuration: 0
+  decisionPointDuration: 3
   positionOffset: {x: 0, y: 5, z: 0}
   rotationOffset: {x: 20, y: 0, z: 0}
   rotationRemap: {x: 0.5, y: 0.6}
