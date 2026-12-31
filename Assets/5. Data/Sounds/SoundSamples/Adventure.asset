@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 527e325fac995fb46b5c874512e133d2, type: 3}
+  m_Name: Adventure
+  m_EditorClassIdentifier: Assembly-CSharp::SoundSample
+  soundName: Adventure
+  clips:
+  - {fileID: 8300000, guid: 2b84c63b7a15ddd45ac729b716b664d1, type: 3}
+  - {fileID: 8300000, guid: eef74898fb7ffa346b56958ee3ef14b6, type: 3}
+  - {fileID: 8300000, guid: 0e65d80031d99814a896703f7daa9472, type: 3}
+  - {fileID: 8300000, guid: 77ab687811a1d8342b36b2278211979a, type: 3}
+  - {fileID: 8300000, guid: 7d3c1109dac48f64783fc6aadaa825fe, type: 3}
+  - {fileID: 8300000, guid: 25e987ac7181ed84a869617cccf231c0, type: 3}
+  volumeMinMax: {x: 1, y: 1}
+  pitchMinMax: {x: 0.9, y: 1.1}
+  attenuation: {fileID: 11400000, guid: 1f9d8f4fe7fe80044bb383ee68015e6c, type: 2}
+  source: {fileID: 0}

@@ -42,6 +42,7 @@ public class QuizMenu : MonoBehaviour
     public Action<string> SubmitButtonPressed;
     public bool Initialized { get; private set; }
     private PlayerInventory playerInventory;
+    private IAudioManagerService audioService;
 
     private void Start()
     {
@@ -60,7 +61,7 @@ public class QuizMenu : MonoBehaviour
         QuestionTextElement = quizMenuRoot.MQ<VisualElement>("QuestionText");
         QuestionImageElement = quizMenuRoot.MQ<VisualElement>("QuestionImage");
         hintButton = quizMenuRoot.MQ<Button>("Hint");
-        hintButton.clicked += ToggleHint;
+        hintButton.clicked += OnPressHint;
 
         textConverter = quizMenu.GetComponent<KanaRomajiTranslator>();
         textConverter.InputChanged += OnInputChanged;
@@ -88,6 +89,9 @@ public class QuizMenu : MonoBehaviour
         TextAnswer = quizMenuRoot.MQ<VisualElement>("TextAnswer");
 
         SetInformationText("");
+        audioService = ServiceLocator.Instance.Get<IAudioManagerService>();
+
+
         Initialized = true;
     }
 
@@ -170,7 +174,7 @@ public class QuizMenu : MonoBehaviour
         if (Initialized)
         {
             submitButton.clicked -= OnPressSubmit;
-            hintButton.clicked -= ToggleHint;
+            hintButton.clicked -= OnPressHint;
             textConverter.InputChanged -= OnInputChanged;
             textField.UnregisterCallback<NavigationSubmitEvent>(OnPressEnterToSubmit, TrickleDown.TrickleDown);
             Initialized = false;
@@ -222,6 +226,7 @@ public class QuizMenu : MonoBehaviour
         {
             ToggleHint();
         }
+        audioService.Play("HeavyButton");
 
         SetHintButtonVisibility();
 
@@ -317,6 +322,12 @@ public class QuizMenu : MonoBehaviour
         textField.value = "";
         textField.Focus();
         this.question = question;
+    }
+
+    private void OnPressHint()
+    {
+        audioService.Play("HeavyButton");
+        ToggleHint();
     }
 
     public void ToggleHint()

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 527e325fac995fb46b5c874512e133d2, type: 3}
+  m_Name: TitleScreen
+  m_EditorClassIdentifier: Assembly-CSharp::SoundSample
+  soundName: TitleScreen
+  clips:
+  - {fileID: 8300000, guid: 0f66f20049863504f964e496c22841a1, type: 3}
+  - {fileID: 8300000, guid: 4cff8ad79888e574391e8733fe594531, type: 3}
+  - {fileID: 8300000, guid: a45e083ed85b7fb4eaac78c9ffa5e0a7, type: 3}
+  - {fileID: 8300000, guid: 9c190f911725e8945ad2663ca9b0801f, type: 3}
+  - {fileID: 8300000, guid: e7c4af9983527494cac953bf4ce58651, type: 3}
+  - {fileID: 8300000, guid: 361943adf07805342b845f339b80f4da, type: 3}
+  volumeMinMax: {x: 1, y: 1}
+  pitchMinMax: {x: 0.9, y: 1.1}
+  attenuation: {fileID: 11400000, guid: 1f9d8f4fe7fe80044bb383ee68015e6c, type: 2}
+  source: {fileID: 0}

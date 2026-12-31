@@ -8,6 +8,7 @@ public class TitleScreen : MonoBehaviour
     private VisualElement tapToContinue;
 
     [SerializeField] private UIDocument mainMenu;
+    IAudioManagerService audioService;
     private void Awake()
     {
         PlayerInventory playerInventory = new PlayerInventory();
@@ -17,6 +18,7 @@ public class TitleScreen : MonoBehaviour
     {
         titleScreen = GetComponent<UIDocument>();
         root = titleScreen.rootVisualElement;
+        audioService = ServiceLocator.Instance.Get<IAudioManagerService>();
         root.MQ<Button>("Continue").clicked += OnTouched;
         SetupYoyo();
     }
@@ -31,7 +33,7 @@ public class TitleScreen : MonoBehaviour
     private void OnTouched()
     {
         titleScreen.rootVisualElement.MandatoryQ<VisualElement>("Background").AddToClassList("SlowFadeOut");
-
+        audioService.Play("TitleScreen");
         mainMenu.rootVisualElement.MQ<Button>("Adventure").Focus();
         Invoke("TurnOff", 1);
     }

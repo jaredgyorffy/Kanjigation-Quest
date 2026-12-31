@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 527e325fac995fb46b5c874512e133d2, type: 3}
+  m_Name: MediumMonster
+  m_EditorClassIdentifier: Assembly-CSharp::SoundSample
+  soundName: MediumMonster
+  clips:
+  - {fileID: 8300000, guid: 9ea9c6ee6a9868e4da8bb06ec0156aee, type: 3}
+  - {fileID: 8300000, guid: 4bb5cddf19602004db84d8553e08ed6b, type: 3}
+  - {fileID: 8300000, guid: 5c332d8c4b44dff4f95648767e3d41b4, type: 3}
+  volumeMinMax: {x: 1, y: 1}
+  pitchMinMax: {x: 0.9, y: 1.1}
+  attenuation: {fileID: 11400000, guid: 1f9d8f4fe7fe80044bb383ee68015e6c, type: 2}
+  source: {fileID: 0}

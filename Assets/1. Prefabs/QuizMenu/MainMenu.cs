@@ -21,6 +21,8 @@ public class MainMenu : MonoBehaviour
     private List<List<Toggle>> contentToggles = new();
     private List<Toggle> optionsToggles = new();
 
+    IAudioManagerService audioService;
+
     void Start()
     {
         GetReferences();
@@ -38,6 +40,7 @@ public class MainMenu : MonoBehaviour
         adventureButton = root.MQ<Button>("Adventure");
         adventureButton.clicked += Adventure;
         warningText.visible = false;
+        audioService = ServiceLocator.Instance.Get<IAudioManagerService>();
     }
 
     private void Adventure()
@@ -68,6 +71,7 @@ public class MainMenu : MonoBehaviour
         }
 
         adventure.InitializeAdventure(startingHealth, config, Restart);
+        audioService.Play("Adventure");
         SetVisible(false);
     }
     private void SetVisible(bool visible)
@@ -169,6 +173,7 @@ public class MainMenu : MonoBehaviour
                 label.text = title;
                 label.name = globalVariables.WordLists[i] + globalVariables.WordLists[i].QuestionTypes[j].Title;
                 var toggle = subject.MQ<Toggle>();
+                toggle.RegisterValueChangedCallback(ToggleSound);
 
                 if (j + 1 >= items.Count)
                 {
@@ -182,6 +187,18 @@ public class MainMenu : MonoBehaviour
                 subjectToggles.Add(toggle);
                 section.contentContainer.Add(subject);
             }
+        }
+    }
+
+    private void ToggleSound(ChangeEvent<bool> evt)
+    {
+        if (evt.newValue == true)
+        {
+            audioService.Play("ToggleOn");
+        }
+        else
+        {
+            audioService.Play("ToggleOff");
         }
     }
 
@@ -218,7 +235,7 @@ public class MainMenu : MonoBehaviour
         var togglePrefab = this.togglePrefab.Instantiate();
         togglePrefab.MQ<Label>().text = optionName;
         Toggle toggle = togglePrefab.MQ<Toggle>();
-
+        toggle.RegisterValueChangedCallback(ToggleSound);
         int startingValue = PlayerPrefs.GetInt(playerPrefsID, 1);
         bool initialValue = startingValue == 1 ? true : false;
         toggle.value = initialValue;

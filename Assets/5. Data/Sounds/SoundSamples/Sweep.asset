@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 527e325fac995fb46b5c874512e133d2, type: 3}
+  m_Name: Sweep
+  m_EditorClassIdentifier: Assembly-CSharp::SoundSample
+  soundName: Sweep
+  clips:
+  - {fileID: 8300000, guid: e4137bf48dc79664ba6f790ee2a2b334, type: 3}
+  - {fileID: 8300000, guid: 066e31cf05093ba4ba40647c4d54e3d6, type: 3}
+  - {fileID: 8300000, guid: dcb5f34ec2c74a5498451d5e9df2f654, type: 3}
+  - {fileID: 8300000, guid: b8262423bef092842b1873cbc1633ee2, type: 3}
+  - {fileID: 8300000, guid: 393b65959858f0a47a1fb7967353b87d, type: 3}
+  - {fileID: 8300000, guid: a0af1b98b913fab44a829be9c6cd4ae2, type: 3}
+  volumeMinMax: {x: 1, y: 1}
+  pitchMinMax: {x: 0.9, y: 1.1}
+  attenuation: {fileID: 11400000, guid: 1f9d8f4fe7fe80044bb383ee68015e6c, type: 2}
+  source: {fileID: 0}

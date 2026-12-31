@@ -504,6 +504,7 @@ public class AdventureMode : MonoBehaviour
         else
         {
             SetBattleUIVisibility(false);
+            audioManager.Play("Victory");
             SetDialogueBoxText($"You are the Conjugation Master!");
             Invoke("VictoryCondition", inputDelay);
             return;
@@ -523,8 +524,10 @@ public class AdventureMode : MonoBehaviour
         SetDialogueBoxText ($"Waiting for Input");
 
         currentDirectionInput = DungeonDirection.None;
+        audioManager.Play("Sweep");
         yield return new WaitUntil(() => IsValidDirectionChoice(directions, currentDirectionInput));
         SetDialogueBoxText($"");
+        audioManager.Play("SceneTransition");
         SetDirectionButtonVisibility(false);
         int currentQuestionTypeIndex = GetSelectedDirectionIndex(currentDirectionInput, dungeonGenerator.CurrentTile.Endpoints);
         SetQuizQuestionType(questionTypes[currentQuestionTypeIndex]);
@@ -817,6 +820,7 @@ public class AdventureMode : MonoBehaviour
         SetBattleUIVisibility(true);
         SetMonsterVisible(true);
 
+        audioManager.Play(currentMonster.MonsterDifficulty + "Monster");
         StartCoroutine("WaitForInputBeforeProceeding");
     }
 
@@ -903,6 +907,7 @@ public class AdventureMode : MonoBehaviour
         if (playerCurrentHP <= 0)
         {
             SetDialogueBoxText($"Defeat: You have been Conjugated. The correct answer was {answer}.");
+            audioManager.Play("Failure");
         }
 
         StartCoroutine("WaitForInputBeforeProceeding");
