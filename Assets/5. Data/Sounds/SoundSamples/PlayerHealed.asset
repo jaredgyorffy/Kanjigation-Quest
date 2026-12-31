@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 527e325fac995fb46b5c874512e133d2, type: 3}
+  m_Name: PlayerHealed
+  m_EditorClassIdentifier: Assembly-CSharp::SoundSample
+  soundName: PlayerHealed
+  clips:
+  - {fileID: 8300000, guid: 6e942709d27aa2244967165bc3187cc1, type: 3}
+  - {fileID: 8300000, guid: ef0ff7ab4b762794dbe5fa3393c490e7, type: 3}
+  - {fileID: 8300000, guid: 754c5e36b0cde1b4fab86ad7a7ad2713, type: 3}
+  - {fileID: 8300000, guid: 2f88f64ffc0de1541a01e40f30be2a6b, type: 3}
+  - {fileID: 8300000, guid: e3dea51b547b4a84fa4d6261fb2cdcd1, type: 3}
+  - {fileID: 8300000, guid: 822a82df02fbf2f438b1c89fcf068244, type: 3}
+  volumeMinMax: {x: 1, y: 1}
+  pitchMinMax: {x: 0.9, y: 1.1}
+  attenuation: {fileID: 11400000, guid: 1f9d8f4fe7fe80044bb383ee68015e6c, type: 2}
+  source: {fileID: 0}

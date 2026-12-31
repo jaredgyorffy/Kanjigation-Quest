@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 527e325fac995fb46b5c874512e133d2, type: 3}
+  m_Name: PlayerDamaged
+  m_EditorClassIdentifier: Assembly-CSharp::SoundSample
+  soundName: PlayerDamaged
+  clips:
+  - {fileID: 8300000, guid: 55e2fb5ce95bf484da8f71cb7279a955, type: 3}
+  - {fileID: 8300000, guid: 2ae2f772ead83a446a282f484ba312aa, type: 3}
+  - {fileID: 8300000, guid: f0edba7b587446f49b836963011042f6, type: 3}
+  - {fileID: 8300000, guid: cded4cf946e9c9946964a90b3d0f7c2d, type: 3}
+  - {fileID: 8300000, guid: c8c4ad939e9118d40a57c440495997a0, type: 3}
+  - {fileID: 8300000, guid: 60a4c9727b89f034b97b5a573bbe5049, type: 3}
+  volumeMinMax: {x: 1, y: 1}
+  pitchMinMax: {x: 0.9, y: 1.1}
+  attenuation: {fileID: 11400000, guid: 1f9d8f4fe7fe80044bb383ee68015e6c, type: 2}
+  source: {fileID: 0}

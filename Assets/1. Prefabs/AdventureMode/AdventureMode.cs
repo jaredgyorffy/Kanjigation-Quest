@@ -77,6 +77,7 @@ public class AdventureMode : MonoBehaviour
 
     private PlayerInventory inventory;
     [SerializeField] private InputManager inputManager;
+    IAudioManagerService audioManager;
     public bool Initialized { get; private set; }
 
     void Start()
@@ -93,6 +94,8 @@ public class AdventureMode : MonoBehaviour
         enemyHealth = battleMenuRoot.MQ<VisualElement>("EnemyHP").MQ<VisualElement>("HealthBarBackground"); ;
         enemyHealthbarFlash = enemyHealth.MQ<VisualElement>("Flash");
         playerHealthbarFlash = playerHealth.MQ<VisualElement>("Flash");
+
+        audioManager = ServiceLocator.Instance.Get<IAudioManagerService>();
 
         playerHealth.RegisterCallback<TransitionEndEvent>(evt => playerHealth.RemoveFromClassList("Jump"));
         playerHealthbarFlash.RegisterCallback<TransitionEndEvent>(evt => playerHealthbarFlash.RemoveFromClassList("Flash"));
@@ -480,8 +483,16 @@ public class AdventureMode : MonoBehaviour
     private void ModifyPlayerHealth(int health)
     {
         playerCurrentHP = Mathf.Clamp(playerCurrentHP + health, 0, playerMaxHP);
-        playerHealth.AddToClassList("Jump");
-        playerHealthbarFlash.AddToClassList("Flash");
+        if (health < 0)
+        {
+            playerHealth.AddToClassList("Jump");
+            playerHealthbarFlash.AddToClassList("Flash");
+            audioManager.Play("PlayerDamaged");
+        }
+        else
+        {
+            audioManager.Play("PlayerHealed");
+        }
     }
 
     private void StartVictorySequence()
@@ -900,16 +911,20 @@ public class AdventureMode : MonoBehaviour
     private void HurtEnemy()
     {
         animator.SetTrigger("Hurt");
+        audioManager.Play("EnemyHit");
     }
 
     private void AttackPlayer()
     {
         animator.SetTrigger("Attack");
+        audioManager.Play("EnemyAttack");
     }
 
     private void EnemyDeath()
     {
         animator.SetBool("Death", true);
+        audioManager.Play("EnemyHit");
+        audioManager.Play("EnemyDeath");
     }
 
     private void OnDestroy()

@@ -6,4 +6,5 @@ using UnityEngine;
 public class GlobalVariables : ScriptableObject
 {
     [field: SerializeField] public List<DataSource> WordLists { get; private set; }
+    [field: SerializeField] public SoundSampleLibrary SoundLibrary { get; private set; }
 }

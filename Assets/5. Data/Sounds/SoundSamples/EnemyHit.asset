@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 527e325fac995fb46b5c874512e133d2, type: 3}
+  m_Name: EnemyHit
+  m_EditorClassIdentifier: Assembly-CSharp::SoundSample
+  soundName: EnemyHit
+  clips:
+  - {fileID: 8300000, guid: 186ad0643d2331448836571516b8dba0, type: 3}
+  - {fileID: 8300000, guid: b39d2bacb9a9bfa4d8f8214e55530dfd, type: 3}
+  - {fileID: 8300000, guid: 1ed7249549956804eb6cf4a0cfd02037, type: 3}
+  - {fileID: 8300000, guid: ace123a9411619749bc7b5c5cf6474b9, type: 3}
+  - {fileID: 8300000, guid: f9035b3c533617849ad2fad64a0257b5, type: 3}
+  volumeMinMax: {x: 1, y: 1}
+  pitchMinMax: {x: 0.9, y: 1.1}
+  attenuation: {fileID: 11400000, guid: 1f9d8f4fe7fe80044bb383ee68015e6c, type: 2}
+  source: {fileID: 0}
