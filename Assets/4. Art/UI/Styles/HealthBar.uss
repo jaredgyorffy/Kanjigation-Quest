@@ -1,22 +1,6 @@
-.unity-progress-bar__progress {
-    background-color: rgb(255, 251, 20);
-    transition-duration: 1s;
-}
 
-.unity-base-field__input {
-    color: rgb(0, 0, 0);
-}
 
-.unity-progress-bar {
-}
 
-.unity-progress-bar__progress {
-    background-color: rgb(255, 45, 0);
-    transition-duration: 1s;
-}
-
-:root {
-}
 
 .LaggingDamage {
     background-color: rgb(255, 249, 0);

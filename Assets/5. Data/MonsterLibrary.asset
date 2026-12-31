@@ -18,16 +18,16 @@ MonoBehaviour:
     MaxHP: 3
     Tint: {r: 1, g: 1, b: 1, a: 1}
     Scale: 5
-    MonsterType: 10
+    MonsterType: 8
     MonsterDifficulty: 0
-  - Name: "\u3059\u308A\u3080"
+  - Name: "\u30B0\u30E9\u30D6 "
     Description: 
     MaxHP: 3
     Tint: {r: 1, g: 1, b: 1, a: 1}
     Scale: 4.96
-    MonsterType: 10
+    MonsterType: 6
     MonsterDifficulty: 0
-  - Name: "\u30B0\u30E9\u30D6 "
+  - Name: "\u305F\u306C\u304D"
     Description: 
     MaxHP: 3
     Tint: {r: 1, g: 1, b: 1, a: 1}

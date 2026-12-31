@@ -64,3 +64,9 @@
 .unity-toggle__text {
     color: rgb(255, 255, 255);
 }
+
+
+
+.unity-base-field__input {
+    color: rgb(0, 0, 0);
+}

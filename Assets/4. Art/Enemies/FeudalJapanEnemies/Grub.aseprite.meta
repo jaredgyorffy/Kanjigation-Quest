@@ -7,37 +7,37 @@ ScriptedImporter:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Grub_Attack
-    second: {fileID: 7400000, guid: 098bdc1a812d3b44685e4a8d4b3b253b, type: 2}
+    second: {fileID: 7400000, guid: 0b368a12cb92a3d428cd0c30c76021df, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Grub_Death
-    second: {fileID: 7400000, guid: f04e449f7b9b9d640bf7ab97df5b51af, type: 2}
+    second: {fileID: 7400000, guid: d1b824bf1d6f4c948b0583e83755d926, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Grub_Fade_In
-    second: {fileID: 7400000, guid: 6ff83059b94cb7145a7db2f578bc33d8, type: 2}
+    second: {fileID: 7400000, guid: f7318c93f901e7c43baaeb6f32e9f06d, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Grub_Fade_Out
-    second: {fileID: 7400000, guid: 527d27834f672584ab09fa15d6730139, type: 2}
-  - first:
-      type: UnityEngine:AnimationClip
-      assembly: UnityEngine.AnimationModule
-      name: Grub_Fade_out
     second: {fileID: 7400000, guid: 3631491d5bbd2294b89add98802f9d60, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
+      name: Grub_Fade_out
+    second: {instanceID: 0}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
       name: Grub_Hit
-    second: {fileID: 7400000, guid: dac63ec9742cf0f45bb2177d8715cb3c, type: 2}
+    second: {fileID: 7400000, guid: 56ed9c2019c974f46b827b52a6a85d13, type: 2}
   - first:
       type: UnityEngine:AnimationClip
       assembly: UnityEngine.AnimationModule
       name: Grub_Idle
-    second: {fileID: 7400000, guid: 2430de5fc35d6434b8aaa9204813eebb, type: 2}
+    second: {fileID: 7400000, guid: 33c891ddeada6974e9166cfb351bf954, type: 2}
   serializedVersion: 2
   userData: 
   assetBundleName: 
@@ -137,7 +137,7 @@ ScriptedImporter:
     generateIndividualEvents: 1
     generateSpriteAtlas: 1
   importFileNodeState: 1
-  platformSettingsDirtyTick: 639342391340476505
+  platformSettingsDirtyTick: 639342538667235214
   textureAssetName: 
   singleSpriteImportData:
   - name: 
