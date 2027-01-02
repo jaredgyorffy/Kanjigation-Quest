@@ -181,14 +181,13 @@ public class AdventureMode : MonoBehaviour
         uiMonsterSprite.style.unityBackgroundImageTintColor = Color.HSVToRGB((Time.time / 2) % 1, 1, 1);
     }
 
-    public void InitializeAdventure(float playerMaxHP, QuizConfiguration config, Action restartAction = null)
+    public void InitializeAdventure(QuizConfiguration config, Action restartAction = null)
     {
         this.config = config;
         quizMediator.SetQuizType(QuestionCategory.Vocab);
         quizMediator.InitializeQuiz(config);
         learningMenu.InitializeQuiz(config);
         debugEnemyHealth = config.DebugEnemyHealth;
-        this.playerMaxHP = playerMaxHP;
         playerCurrentHP = playerMaxHP;
 
 
@@ -236,11 +235,37 @@ public class AdventureMode : MonoBehaviour
 
     private void StartAdventure()
     {
-        campaignOrder = GenerateMonsterOrder(config.AdventureLength);
+        campaignOrder = CampaignMonsters.GenerateCampaign(config.AdventureDifficulty, config.AdventureLength);
+        SetPlayerHealth(config.AdventureDifficulty);
+
         TryGenerateRandomMonster();
         DeployMonster();
         monsterSprite.enabled = true;
         animator.SetBool("Spawned", true);
+    }
+
+    private void SetPlayerHealth(AdventureDifficulty adventureDifficulty)
+    {
+        switch (adventureDifficulty)
+        {
+        case AdventureDifficulty.Easy:
+            playerCurrentHP = 6;
+            playerMaxHP = 6;
+            break;
+        case AdventureDifficulty.Medium:
+            playerCurrentHP = 5;
+            playerMaxHP = 5;
+            break;
+        case AdventureDifficulty.Hard:
+            playerCurrentHP = 4;
+            playerMaxHP = 4;
+            break;
+        default:
+            Debug.LogError("Somehow selected invalid difficulty?");
+            playerCurrentHP = 6;
+            playerMaxHP = 6;
+            break;
+        }
     }
 
     private void SetQuizQuestionType(QuestionType questionType)
@@ -272,36 +297,6 @@ public class AdventureMode : MonoBehaviour
             forwardText = "";
             rightText = "";
         }
-    }
-
-    private Queue<MonsterDifficulty> GenerateMonsterOrder(int monsterCount)
-    {
-        Queue<MonsterDifficulty> monsters = new Queue<MonsterDifficulty>();
-        for (int i = 1; i <= monsterCount; i++)
-        {
-            if (i <= Mathf.Floor(monsterCount * 0.34f))
-            {
-                Debug.Log($"{i}: easy");
-                monsters.Enqueue(MonsterDifficulty.Easy);
-            }
-            else if (i <= Mathf.Floor(monsterCount * 0.67f))
-            {
-                Debug.Log($"{i}: medium");
-                monsters.Enqueue(MonsterDifficulty.Medium);
-            }
-            else if (i < monsterCount)
-            {
-                Debug.Log($"{i}: hard");
-                monsters.Enqueue(MonsterDifficulty.Hard);
-            }
-            else if (i == monsterCount)
-            {
-                Debug.Log($"{i}: boss");
-                monsters.Enqueue(MonsterDifficulty.Boss);
-            }
-        }
-
-        return monsters;
     }
 
     public void Unsubscribe()
@@ -788,6 +783,7 @@ public class AdventureMode : MonoBehaviour
         currentMonster.MaxHP = 1;
         currentMonster.MonsterType = MonsterType.Kodama;
         currentMonster.MonsterDifficulty = MonsterDifficulty.Easy;
+        campaignOrder.Dequeue();
     }
 
     private void NextLearning(QuestionCategory category)

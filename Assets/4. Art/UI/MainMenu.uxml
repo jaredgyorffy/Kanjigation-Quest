@@ -15,8 +15,8 @@
                 <ui:Label text="Adventure Options" name="OptionsText" class="Title white" style="flex-wrap: nowrap; color: rgb(255, 255, 255);"/>
                 <ui:VisualElement name="Line" style="flex-grow: 1; width: 100%; background-color: rgb(255, 255, 255); height: 2px; -unity-background-image-tint-color: rgb(255, 255, 255); flex-shrink: 0;"/>
                 <ui:VisualElement name="AdventureOptions" style="flex-grow: 1; flex-shrink: 0; width: 100%;">
-                    <ui:IntegerField label="Adventure Length&#10;" value="4" name="AdventureLength" keyboard-type="NumberPad" focusable="true" class="WhiteText" style="width: 100%; align-self: center; -unity-font-definition: url(&quot;project://database/Assets/4.%20Art/Fonts/EnkaDotGothic24.ttf?fileID=12800000&amp;guid=3f1f45f3d7e637345b21c4ce748e2d38&amp;type=3#EnkaDotGothic24&quot;);"/>
-                    <ui:IntegerField label="Starting Health&#10;" value="3" name="StartingHealth" keyboard-type="NumberPad" select-word-by-double-click="true" select-line-by-triple-click="true" focusable="true" class="WhiteText" style="width: 100%; align-self: center; -unity-font-definition: url(&quot;project://database/Assets/4.%20Art/Fonts/EnkaDotGothic24.ttf?fileID=12800000&amp;guid=3f1f45f3d7e637345b21c4ce748e2d38&amp;type=3#EnkaDotGothic24&quot;);"/>
+                    <ui:EnumField label="Length" value="Short" type="AdventureLength, Assembly-CSharp" name="Length" class="WhiteText Paragraph" style="-unity-text-generator: advanced; -unity-text-auto-size: best-fit 20px 30px;"/>
+                    <ui:EnumField label="Difficulty" value="Medium" type="AdventureDifficulty, Assembly-CSharp" name="Difficulty" class="WhiteText Paragraph" style="-unity-text-auto-size: best-fit 20px 30px; -unity-text-generator: advanced;"/>
                 </ui:VisualElement>
             </ui:VisualElement>
             <ui:VisualElement name="Test" style="flex-grow: 1; width: 100%; flex-shrink: 0;"/>

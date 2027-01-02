@@ -168,7 +168,6 @@ public static class QuizUtility
 
     public static Question GetVocabQuestion(ref WordLists wordlist, QuestionDifficulty questionDifficulty = QuestionDifficulty.Medium)
     {
-        Debug.Log(questionDifficulty);
         string questionType = "Meaning";
         string hint = "No hints are available for meaning questions";
 

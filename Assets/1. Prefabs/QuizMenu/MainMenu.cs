@@ -14,8 +14,8 @@ public class MainMenu : MonoBehaviour
     private UIDocument uiDocument;
     private VisualElement root;
     private Button adventureButton;
-    private IntegerField AdventureLength;
-    private IntegerField StartingHealth;
+    private EnumField AdventureLength;
+    private EnumField AdventureDifficulty;
     private Label warningText;
 
     private List<List<Toggle>> contentToggles = new();
@@ -34,8 +34,8 @@ public class MainMenu : MonoBehaviour
         uiDocument = GetComponent<UIDocument>();
         root = uiDocument.rootVisualElement;
         root.dataSource = this;
-        AdventureLength = root.MQ<IntegerField>("AdventureLength");
-        StartingHealth = root.MQ<IntegerField>("StartingHealth");
+        AdventureLength = root.MQ<EnumField>("Length");
+        AdventureDifficulty = root.MQ<EnumField>("Difficulty");
         warningText = root.MQ<Label>("Warning");
         adventureButton = root.MQ<Button>("Adventure");
         adventureButton.clicked += Adventure;
@@ -47,31 +47,15 @@ public class MainMenu : MonoBehaviour
     {
         QuizConfiguration config = InitializeQuiz();
         SetPlayerPrefs();
-        int adventureLength = PlayerPrefs.GetInt("AdventureLength", 4);
-        config.AdventureLength = adventureLength;
-        int startingHealth = PlayerPrefs.GetInt("StartingHealth", 6);
-        if (startingHealth <= 0 || adventureLength <= 0)
-        {
-            warningText.visible = true;
-            warningText.style.display = DisplayStyle.Flex;
-            warningText.text = "Invalid Adventure Configuration, both health and length must be > 0";
-            return;
-        }
-        if (config.questionTypes.Count <= 0)
-        {
-            warningText.visible = true;
-            warningText.style.display = DisplayStyle.Flex;
-            warningText.text = "Not enough question types selected to start an adventure";
-            return;
-        }
-        else
-        {
-            warningText.visible = false;
-            warningText.style.display = DisplayStyle.None;
-        }
+        AdventureLength adventureLength = (AdventureLength)AdventureLength.value;
 
-        adventure.InitializeAdventure(startingHealth, config, Restart);
+        config.AdventureLength = adventureLength;
+        AdventureDifficulty adventureDifficulty = (AdventureDifficulty)AdventureLength.value;
+        config.AdventureDifficulty = adventureDifficulty;
+
+        adventure.InitializeAdventure(config, Restart);
         audioService.Play("Adventure");
+        Debug.Log($"{config.AdventureDifficulty}, {config.AdventureLength}.");
         SetVisible(false);
     }
     private void SetVisible(bool visible)
@@ -106,11 +90,11 @@ public class MainMenu : MonoBehaviour
 
         InitializeToggles();
 
-        int adventureLength = PlayerPrefs.GetInt("AdventureLength", 4);
+        AdventureLength adventureLength = (AdventureLength)PlayerPrefs.GetInt("AdventureLength", 0);
         AdventureLength.value = adventureLength;
         config.AdventureLength = adventureLength;
-        int startingHealth = PlayerPrefs.GetInt("StartingHealth", 6);
-        StartingHealth.value = startingHealth;
+        AdventureDifficulty adventureDifficulty = (AdventureDifficulty)PlayerPrefs.GetInt("AdventureDifficulty", 1);
+        AdventureDifficulty.value = adventureDifficulty;
 
 
         VisualElement option = root.MQ<VisualElement>("Options");
@@ -320,8 +304,8 @@ public class MainMenu : MonoBehaviour
             PlayerPrefs.SetString($"Source.{globalVariables.WordLists[i].SourceName}", packedData);
         }
 
-        PlayerPrefs.SetInt("AdventureLength", AdventureLength.value);
-        PlayerPrefs.SetInt("StartingHealth", StartingHealth.value);
+        PlayerPrefs.SetInt("AdventureLength", Convert.ToInt32(AdventureLength.value));
+        PlayerPrefs.SetInt("StartingHealth", Convert.ToInt32(AdventureDifficulty.value));
 
         PlayerPrefs.SetInt("PracticeMode", optionsToggles[0].value ? 1 : 0);
         PlayerPrefs.SetInt("PlacementTest", optionsToggles[1].value ? 1 : 0);
@@ -342,8 +326,8 @@ public class QuizConfiguration
     public bool AdventureMode;
     public bool DebugEnemyHealth;
 
-    public int AdventureLength;
-    public int StartingHealth;
+    public AdventureLength AdventureLength;
+    public AdventureDifficulty AdventureDifficulty;
 
     public bool PracticeMode = false;
     public bool UseKanaKeyboard = false;

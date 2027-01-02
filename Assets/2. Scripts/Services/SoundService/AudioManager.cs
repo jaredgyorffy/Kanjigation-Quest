@@ -240,7 +240,6 @@ public class AudioManager : IAudioManagerService
         else
         {
             audioSource.volume = volume;
-            //Debug.Log(ss.name + " " + volume);
         }
 
         if (pitch <= 0 || pitch >= 3.01f)
